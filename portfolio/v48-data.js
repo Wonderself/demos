@@ -1379,7 +1379,7 @@ export const COPY=Object.freeze({
     "servicesTitle": "Du cadrage au suivi.",
     "servicesIntro": "Je reste votre interlocuteur du premier échange au suivi en production. Nous convenons ensemble de ce que la solution doit améliorer et de la façon de le vérifier.",
     "serviceBuildTitle": "Concevoir et tester la solution",
-    "serviceBuildBody": "Je transforme un cas d’usage en démo ou en pilote sur des données représentatives. Votre équipe teste le parcours complet, y compris les étapes de validation humaine. Je corrige les écarts avant la livraison.",
+    "serviceBuildBody": "Je développe une solution sur mesure à partir d’un cas d’usage concret. Votre équipe teste le parcours complet sur des données représentatives, y compris les étapes de validation humaine. Je corrige les écarts avant la livraison.",
     "serviceSupportTitle": "Déployer un modèle de langage privé",
     "serviceSupportBody": "Je déploie sur votre infrastructure un grand modèle de langage (LLM) open source que j’adapte à vos usages. Grâce à la génération augmentée par recherche (RAG), il peut répondre à partir de vos documents. J’optimise l’inférence pour réduire le temps de réponse et la mémoire nécessaire.",
     "serviceTrainingTitle": "Déployer et accompagner les utilisateurs",
@@ -1387,7 +1387,6 @@ export const COPY=Object.freeze({
     "servicesAction": "Parlons ensemble",
     "enlargeImage": "Agrandir l’image",
     "editorialImagesTitle": "Photos d’illustration",
-    "headerRole": "Consultant en solutions IA · Avant-vente grands comptes",
     "heroPrimary": "Voir le détail des services",
     "heroSecondary": "Découvrir les projets",
     "navigation": "Navigation principale",
@@ -1427,7 +1426,7 @@ export const COPY=Object.freeze({
     "newTabHint": "s’ouvre dans un nouvel onglet",
     "missions": [
       "Piloter votre projet IA de bout en bout",
-      "Créer une démo sur mesure ou livrer un pilote ciblé en quelques jours",
+      "Créer une solution sur mesure ou livrer un pilote ciblé en quelques jours",
       "Déployer un LLM privé et open source, adapté à votre métier"
     ],
     "serviceDiscoveryTitle": "Comprendre le besoin et analyser l’existant",
@@ -1581,7 +1580,7 @@ export const COPY=Object.freeze({
     "servicesTitle": "From discovery to ongoing support.",
     "servicesIntro": "I stay involved from the first conversation through day-to-day use. Together we agree on what the solution should improve and how we will know it is working.",
     "serviceBuildTitle": "Design and test the solution",
-    "serviceBuildBody": "I turn a use case into a demo or pilot using representative data. Your team tests the full workflow, including the steps that need human review. I address gaps before delivery.",
+    "serviceBuildBody": "I build a tailored solution around a real use case. Your team tests the full workflow with representative data, including the steps that need human review. I address gaps before delivery.",
     "serviceSupportTitle": "Deploy a private language model",
     "serviceSupportBody": "I deploy an open-source large language model (LLM) on your infrastructure and adapt it to your workflows. With retrieval-augmented generation (RAG), it can answer questions using your documents. I optimize inference for faster responses and lower memory use.",
     "serviceTrainingTitle": "Roll out the solution and support users",
@@ -1589,7 +1588,6 @@ export const COPY=Object.freeze({
     "servicesAction": "Let’s talk",
     "enlargeImage": "Enlarge image",
     "editorialImagesTitle": "Illustrative photos",
-    "headerRole": "AI solutions consultant · Enterprise presales",
     "heroPrimary": "Explore my services",
     "heroSecondary": "See the projects",
     "navigation": "Main navigation",
@@ -1629,7 +1627,7 @@ export const COPY=Object.freeze({
     "newTabHint": "opens in a new tab",
     "missions": [
       "Lead your AI project from discovery through rollout and support",
-      "Build a tailored demo or deliver a focused pilot in days",
+      "Build a tailored solution or deliver a focused pilot in days",
       "Deploy a private, open-source LLM tailored to your business"
     ],
     "serviceDiscoveryTitle": "Understand the need and assess your systems",
@@ -1783,7 +1781,7 @@ export const COPY=Object.freeze({
     "servicesTitle": "מאפיון ועד תמיכה שוטפת.",
     "servicesIntro": "אני מלווה אתכם מהשיחה הראשונה ועד לשימוש היומיומי בפתרון. יחד נגדיר מה הוא אמור לשפר ואיך נבדוק אם השיפור אכן הושג.",
     "serviceBuildTitle": "תכנון הפתרון ובדיקתו",
-    "serviceBuildBody": "אני בונה הדגמה או פיילוט על בסיס תרחיש עבודה ונתונים מייצגים. הצוות שלכם בודק את התהליך מתחילתו ועד סופו, כולל השלבים שדורשים אישור אנושי. אני מטפל בפערים לפני המסירה.",
+    "serviceBuildBody": "אני מפתח פתרון מותאם לתרחיש עבודה אמיתי. הצוות שלכם בודק את התהליך כולו בעזרת נתונים מייצגים, כולל השלבים שדורשים אישור אנושי. אני מטפל בפערים לפני המסירה.",
     "serviceSupportTitle": "הטמעת מודל שפה פרטי",
     "serviceSupportBody": "אני מתקין בתשתית שלכם מודל שפה גדול (LLM) בקוד פתוח ומתאים אותו לתהליכי העבודה שלכם. המודל יכול לענות על שאלות על סמך מידע שהוא מאחזר מהמסמכים שלכם (RAG). אני מייעל את הרצת המודל כדי לקצר את זמני התגובה ולצמצם את צריכת הזיכרון.",
     "serviceTrainingTitle": "הטמעה וליווי המשתמשים",
@@ -1791,7 +1789,6 @@ export const COPY=Object.freeze({
     "servicesAction": "בואו נדבר",
     "enlargeImage": "להגדיל את התמונה",
     "editorialImagesTitle": "תמונות להמחשה",
-    "headerRole": "יועץ פתרונות AI · קדם־מכירה לארגונים גדולים",
     "heroPrimary": "פירוט השירותים",
     "heroSecondary": "לפרויקטים",
     "navigation": "ניווט ראשי",
@@ -1831,7 +1828,7 @@ export const COPY=Object.freeze({
     "newTabHint": "נפתח בלשונית חדשה",
     "missions": [
       "ליווי פרויקט ה‑AI מהאפיון ועד לתמיכה לאחר ההשקה",
-      "בניית הדגמה מותאמת או מסירת פיילוט ממוקד בתוך ימים",
+      "פיתוח פתרון מותאם או מסירת פיילוט ממוקד בתוך ימים",
       "הטמעת מודל שפה פרטי (LLM) בקוד פתוח המותאם לארגון שלכם"
     ],
     "serviceDiscoveryTitle": "הבנת הצרכים ובחינת המערכות הקיימות",
