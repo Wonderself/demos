@@ -250,3 +250,22 @@ html[lang=he] :is([data-game-choice="eternal-jew"],#game-eternal-jew [data-game-
 .demo-request{max-width:32rem;margin:1.5rem auto;scroll-margin-top:6rem}
 .demo-request h3{margin:0;font-size:clamp(1.5rem,4vw,2rem);line-height:1.15}
 .demo-request .contact-status:empty{display:none}
+
+.mission-list{margin:0 0 1rem;padding:0;list-style:none;display:grid;gap:.38rem}
+.mission-list li{display:flex;align-items:baseline;gap:.65rem;line-height:1.4}
+.mission-list li::before{content:"";width:.4rem;height:.4rem;flex:none;border-radius:50%;background:var(--accent);align-self:start;margin-top:.56em}
+.mission-list a{text-decoration:underline;text-decoration-thickness:1px;text-decoration-color:var(--line);text-underline-offset:.24em;font-weight:550}
+.mission-list a:hover{color:var(--accent);text-decoration-color:currentColor}
+.service-card[id],.capture-tile[id]{scroll-margin-block-start:2rem}
+.capture-gallery{display:grid;grid-template-columns:1fr 1fr .67fr;align-items:start;max-width:59rem;gap:clamp(.75rem,2vw,1.5rem);margin:1.15rem 0 2rem}
+.capture-tile{min-width:0;margin:0}
+.capture-tile .capture-link{display:flex;position:relative;align-items:center;justify-content:center;width:100%;aspect-ratio:1.6;background:#f3f3f1;border:1px solid var(--line);border-radius:6px;overflow:hidden;cursor:zoom-in}
+.capture-tile .capture-link img{display:block;height:100%;width:100%;object-fit:contain}
+.capture-tile[data-device=mobile] .capture-link{aspect-ratio:1.072}
+.capture-tile .capture-zoom{position:absolute;inset-inline-end:.4rem;inset-block-end:.4rem;border:1px solid #ccc;border-radius:50%;background:#fff;color:#222;width:1.55rem;height:1.55rem;display:grid;place-items:center}
+.capture-zoom svg{width:.9rem;height:.9rem}
+.capture-link:hover,.capture-link:focus-visible{border-color:var(--ink)}
+.capture-tile figcaption{display:grid;gap:.16rem;line-height:1.38;font-size:.94rem;padding-top:.42rem}
+.capture-device{font-size:.78rem;color:var(--muted)}
+[data-lightbox-content] img.original-image[data-tall-original]{width:auto;height:auto;max-height:calc(100dvh - 9rem);margin-inline:auto}
+@media(max-width:600px){.capture-gallery{gap:.5rem;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,.68fr)}.capture-tile figcaption{font-size:.85rem;overflow-wrap:break-word}.capture-tile .capture-zoom{width:1.25rem;height:1.25rem;inset-inline-end:.15rem;inset-block-end:.15rem}.capture-device{font-size:.75rem}}

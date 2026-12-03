@@ -1,0 +1,246 @@
+{
+  "projects": {
+    "aismad": {
+      "localizedForPortfolio": [
+        "fr",
+        "he"
+      ],
+      "captureContext": "Isolated local AISmad / Atelier frontend and FastAPI, source 927665058d76c0b929f3475cc5b86860a14892ec. Ordinary demo accounts only. Fictional team training documents uploaded through the native documents API; sample conversation history was seeded locally, not generated during capture. Desktop private chat, desktop personal project library, mobile chat. English uses the app's English labels. French supplements remaining English chrome, and Hebrew translates the existing screen and its native uploader label with right-to-left layout. These two are localized demonstration views, not evidence of full native language support. Chromium at 1280x800 and 390x844. No live customer information or operational credentials."
+    },
+    "regis": {
+      "localizedForPortfolio": {
+        "en": [
+          2,
+          3
+        ],
+        "he": [
+          1,
+          2,
+          3
+        ]
+      },
+      "captureContext": "Actual public DIGITUP demonstration at https://regis.flash-ai.pro/demo and /fr/demo, December 3, 2026. The product supplies synthetic beneficiary dossiers and a catalogue of aid. No login or access to personal records. First two views at 1440×900, third at 390×844. Native French and English. French-only sample aid names/descriptions in the English catalogue or dossiers are translated for EN images 2 and 3. Hebrew editorial translation; the language buttons remain the native EN/FR choices."
+    },
+    "cinegeny": {
+      "localizedForPortfolio": [],
+      "captureContext": "Local rendering of CineGeny Studio's actual NewProjectFlow, HomePage, StudioHeader and ProjectList React components, official visual-style assets, Tailwind stylesheet and native English, French and Hebrew dictionaries at source 1b90138a34b488c134b00856584acd940e9862fb. Fictional sample films and a demo user session supply ordinary-user data through a local fixture; platform admin components are not rendered. Desktop style selection, ordinary creator's own projects, and responsive mobile format selection. No content generation, live account information or external provider calls. 1280x800 and 390x844."
+    },
+    "apptiv": {
+      "localizedForPortfolio": {
+        "fr": [
+          1,
+          2,
+          3
+        ],
+        "he": [
+          1,
+          2,
+          3
+        ]
+      },
+      "captureContext": "Actual APPTIV candidate workspace component from the private local demo build (2026-10-16 checkout), with ordinary user role, project seed employers and two fictional opportunities marked recently reviewed. No real individual, account, or application was loaded. Views 1–2 desktop 1440×900, view 3 mobile 390×844. English native. French native UI with sample English job labels and CV vocabulary localized. Hebrew editorial translation of the same screens with RTL."
+    },
+    "mmax": {
+      "localizedForPortfolio": {
+        "en": [
+          1
+        ],
+        "fr": [
+          1
+        ],
+        "he": [
+          1,
+          2,
+          3
+        ]
+      },
+      "captureContext": "Images 1 and 3 are the public MMAX fight card and event calendar from https://mmax.flash-ai.pro/events on December 3, 2026. Image 2 renders the actual member profile in a local Expo build of source commit 1b7e418214fe691e2c058da1280406c99541e908 (December 1). The member and email are fictional, all external connections were blocked, and the profile component was unmodified. First two views at 1440×900, third at 390×844. English and French are native, with single-language calendar, category and broadcast labels in the desktop fight card. Hebrew is an editorial translation of the same screens, preserving the official event titles, names and source credits."
+    },
+    "kodkod": {
+      "localizedForPortfolio": [],
+      "captureContext": "Authentic Kodkod app from its owner repository, release 13. Native English, French and Hebrew with corresponding Israeli driving question banks. Private browser profile with fictional local progress and unlocked vehicles. Mobile practice was verified using the public release with its original scenery service and a fictional device-local profile."
+    },
+    "trapeze": {
+      "localizedForPortfolio": [
+        "fr",
+        "he"
+      ],
+      "captureContext": "Trapeze Stars Deluxe, real Canvas game rendered from its source in an isolated browser. The level grid uses a fictional local save. English is native. French and Hebrew game labels are translated for the portfolio screenshots. No platform administrator or personal data."
+    },
+    "eternal-jew": {
+      "localizedForPortfolio": [],
+      "captureContext": "Authentic 100 Battles in History app from its owner repository. Native English, French and Hebrew locale resources; Hebrew is selected via the game’s supported stored language preference. Museum uses fictional local game progress. Native mobile history reader."
+    },
+    "storia": {
+      "localizedForPortfolio": [
+        "en",
+        "he"
+      ],
+      "captureContext": "Storia source bc3114e from its owner repository, real illustrated episodes and native personal list populated by using the favorite controls. French is the native reader. English and Hebrew are editorial translations of the actual sample passages, interface labels and titles in these portfolio images. They do not indicate that translated editions of the stories are offered in the game."
+    }
+  },
+  "files": {
+    "assets/v49-23/views/aismad/en-1.webp": "489fa91bae815843a74766543f74e18ef968e71227e7360d1b1ef57afcbdd781",
+    "assets/v49-23/views/aismad/en-1-thumb.webp": "1a51d797954e680a2349067f5d78f615183e54ed588e4eb68c1a288ba899990e",
+    "assets/v49-23/views/aismad/fr-1.webp": "a9e1e3c66f6ee69c4df7b463888e8d5e1fb23386132e4a68aa262dcaec5d939c",
+    "assets/v49-23/views/aismad/fr-1-thumb.webp": "6181a5b45511b644944da374bb31ce5956ed7542cf74a5d5402154fae4ba9e59",
+    "assets/v49-23/views/aismad/he-1.webp": "d51e2f61bebcda23d5d644c0eea1aa4bddb1cb45e7f265ba8aa74de2603255bd",
+    "assets/v49-23/views/aismad/he-1-thumb.webp": "e7590efd471622bce7adae2363fe7082f38ec4589578b1c133a2f430ee1d2896",
+    "assets/v49-23/views/aismad/en-2.webp": "e700da62b8bb002dcfc48f6ace4155e07b12a4e5018c4561b6559e5e4f2c6b86",
+    "assets/v49-23/views/aismad/en-2-thumb.webp": "fad80523392e289c8b2de1ab16a387dd19219ac324dcc23f2d4f10cdceda7eca",
+    "assets/v49-23/views/aismad/fr-2.webp": "b3427acdfa5502bc93dbce0852e29cc17e2cdf0f4640a4deb444cb06f23f8eab",
+    "assets/v49-23/views/aismad/fr-2-thumb.webp": "7eca451e21a0fe9a6570ff17844270b433ef97227d466ae060f2a666a08785f7",
+    "assets/v49-23/views/aismad/he-2.webp": "4b64734344b5d17538aefbb4bef71fb9ee2b1ab6766e2f952979acfa2e5f1d85",
+    "assets/v49-23/views/aismad/he-2-thumb.webp": "5b541baf6575ff9996211404664da18d30d598f1d7f3bc9fda5ccf90a4ed9492",
+    "assets/v49-23/views/aismad/en-3.webp": "c35e580258a45ce3f13238111f3660bf74649ee4031335515b08fca68c457a00",
+    "assets/v49-23/views/aismad/en-3-thumb.webp": "b0665a82ca5e8c682487e3476000c7b3be0fd385125513c7a4fb3078f2c426f5",
+    "assets/v49-23/views/aismad/fr-3.webp": "ffda08be68ecb5f63dfd5d375f0fa0e83259babf41cf6640480add677259804c",
+    "assets/v49-23/views/aismad/fr-3-thumb.webp": "165fada09d59bcb931abe05c50fc59b0e22347720c7837b6d44850b24ba05ab9",
+    "assets/v49-23/views/aismad/he-3.webp": "1a22ace3000f75f6cfe2bcc73eb803c5f45dc6791903bfdda3484fe1b69adcc2",
+    "assets/v49-23/views/aismad/he-3-thumb.webp": "aaa212dfa2ef5c4306a690677a18e600ab452b948290d2f8cfd3324ce4f6ef0d",
+    "assets/v49-23/views/regis/en-1.webp": "9a5913e829561f726119f21f0d4e09f1593cd3d14544701a9dc633cf3434491a",
+    "assets/v49-23/views/regis/en-1-thumb.webp": "13b1028a5fb3dcf1aeed9745fce9930181fd9dbfba1b7ff3cc05b7965aaf2e60",
+    "assets/v49-23/views/regis/fr-1.webp": "68dc976a2b14536d7586e24cc19304f2d4ecef76e5dc8d149e5f5068194953ec",
+    "assets/v49-23/views/regis/fr-1-thumb.webp": "b68727de399469b437da1676c72bcef15d0240a89bb2c9f75fc886201b48c19f",
+    "assets/v49-23/views/regis/he-1.webp": "699668d3c5ecc5d327677b4159c4046edfb5761803031ef2494aceb0b889562d",
+    "assets/v49-23/views/regis/he-1-thumb.webp": "a807cde29009714fa5606dcdeb5800b23da595d9dc150338f4d30f1e79427d43",
+    "assets/v49-23/views/regis/en-2.webp": "89eb46ce46adcd5b321139fee6dd5958d92e00bf63d7df3b5cbe650096002a41",
+    "assets/v49-23/views/regis/en-2-thumb.webp": "c7e1a7231ae2a7558b0ad515c30e8da790936eec9562fdc914ea0e3a62f45757",
+    "assets/v49-23/views/regis/fr-2.webp": "47daae619b5e5825aacd387d2b61518d64f4ff1829d8b76d3fce540b842dd5f2",
+    "assets/v49-23/views/regis/fr-2-thumb.webp": "7b42f11a59e33946488bb2898594e742aafa3195833893422bb67f887c18c9b9",
+    "assets/v49-23/views/regis/he-2.webp": "7f98b4c8189ec45dbe1464d24f3efc3174f1cc4485d0910b4928fa54a0a8d37f",
+    "assets/v49-23/views/regis/he-2-thumb.webp": "1aceb5e4fbb6029d08bba06b0ae85ee5755411b09d4666a1254d590602d7e6e0",
+    "assets/v49-23/views/regis/en-3.webp": "12f56f42047546e3545cfd0b3b3379bf30c78664995eeacd3f3353bce321c77e",
+    "assets/v49-23/views/regis/en-3-thumb.webp": "0ae243a1e7b1ccb8d3acb899d752a6d35d700b935039b086c9e3a2796d30865d",
+    "assets/v49-23/views/regis/fr-3.webp": "a75d7adc4e1940092dd5fe9a9d828ceba38c12cf840513d8a565b4f9b5b797cf",
+    "assets/v49-23/views/regis/fr-3-thumb.webp": "ef24a64ae23567d5b4489379d42667e90a987f04b5e83911754799d6b431e64b",
+    "assets/v49-23/views/regis/he-3.webp": "f92d0a53d1e325dd7d805bc023d92b9d4b368d32a85a1b8f6787b4fa298618d9",
+    "assets/v49-23/views/regis/he-3-thumb.webp": "d8229f0504b6c92d9029718e52380c1781cfda6bba53b0c9f78712cd8616eec8",
+    "assets/v49-23/views/cinegeny/en-1.webp": "9bb1f14f389e090b3478c5b7f419ec5bf42ff260dc04adb9dfe49e770f68deb4",
+    "assets/v49-23/views/cinegeny/en-1-thumb.webp": "baa074028e256848e828b0ff81762bef082113495fe1907784a5f1e453f0e2c6",
+    "assets/v49-23/views/cinegeny/fr-1.webp": "bd6ef9ef9d1299c7d8dbf841a89c54e6e12b7db7daec9438d1563083e55cef51",
+    "assets/v49-23/views/cinegeny/fr-1-thumb.webp": "e13254ee4296f96dee9ced335e529062eac62fad9c891ddd699712e1dd4528bf",
+    "assets/v49-23/views/cinegeny/he-1.webp": "f73d71f4a1df97ada4422553545319c74d2356c2609c0a6c86170c3ffdc80319",
+    "assets/v49-23/views/cinegeny/he-1-thumb.webp": "103e809bf347674470e766c6cce16b4d49cb343eeb5cd0a8020a412e2ed2ddb4",
+    "assets/v49-23/views/cinegeny/en-2.webp": "ccafca967dbc65ace3b58554307bbc8f238350d8f80f50c889d4775209be3685",
+    "assets/v49-23/views/cinegeny/en-2-thumb.webp": "7879d8dfb6e3022dcd36b97095ebdc7335fff46af3fd09923baf8aea6a0ca389",
+    "assets/v49-23/views/cinegeny/fr-2.webp": "7745a0ebe82d720933f0a4349f0ab12d7a846db7b9d8504d8e7c47dbc6b9b34b",
+    "assets/v49-23/views/cinegeny/fr-2-thumb.webp": "944238bbdd9efe047d5d79ff46d2665afde3809a48be93aa5dd3b549382e2312",
+    "assets/v49-23/views/cinegeny/he-2.webp": "3e027659c2cfe9b5254391e74698cff2856b56f035c468c0412a7718bed46671",
+    "assets/v49-23/views/cinegeny/he-2-thumb.webp": "65450f593f77259628079549bd0842b0df5da0eee55355cbfa49b16c20b65374",
+    "assets/v49-23/views/cinegeny/en-3.webp": "6753ad3da0b0ad152f6a9232b7e31d40c1d3453a65d420823387dbe57498b09f",
+    "assets/v49-23/views/cinegeny/en-3-thumb.webp": "6c4fe89ae908dc440fd6ce7025b0a37122e157285a288a43aff35eafd2086b07",
+    "assets/v49-23/views/cinegeny/fr-3.webp": "fba5aa8e40fcb43956bc765a8855b9b9ec084a14304e1f7cb17c0cb8ea7697e5",
+    "assets/v49-23/views/cinegeny/fr-3-thumb.webp": "439b633f4ccef41ed2a48b3a3f725ea06ec67ff2856fa8f99c60820d3999a004",
+    "assets/v49-23/views/cinegeny/he-3.webp": "5e26ff30be5dc657e6a4b4cc8404fdf001b70e29e7e53ff3e658b9f8ff1a8bcf",
+    "assets/v49-23/views/cinegeny/he-3-thumb.webp": "c9a0e77999aad26117684e9cd70a4c5a9c8f1bf006c3a0e797ebafb3ec043c3a",
+    "assets/v49-23/views/apptiv/en-1.webp": "7e3dc2041cd506e4628bb5b599dd52fdd8dbd587ef283342dff5158fe131cdec",
+    "assets/v49-23/views/apptiv/en-1-thumb.webp": "ad89515955d9ae94c963712e43aef3ef5e161a1654d92c62d0ad5ca309d9f019",
+    "assets/v49-23/views/apptiv/fr-1.webp": "38e83ee82bd1e3a32a485f11578f567eb3a0e963cb8ba6b27ddd642595599950",
+    "assets/v49-23/views/apptiv/fr-1-thumb.webp": "f4ce57be2f7608f73e2575fb91f36beb827470bc483a470fcf26fb5fa407bbdf",
+    "assets/v49-23/views/apptiv/he-1.webp": "eccb7d62c8c754ad851317821400206f46a7978c89cc9c8b2282ff3527c5e4da",
+    "assets/v49-23/views/apptiv/he-1-thumb.webp": "066215ad7ca9be2b4b6954e47493b635d3347b0aad8c310d2af8a58762010bdf",
+    "assets/v49-23/views/apptiv/en-2.webp": "7a58c3258976524d2c870bbac86568d96dc65eb3f00de06723f40fe91630f691",
+    "assets/v49-23/views/apptiv/en-2-thumb.webp": "47ca7387f126f9455dad23809d8a99098bfe8cef777e7008a42471fa123961f5",
+    "assets/v49-23/views/apptiv/fr-2.webp": "40a7ce15ec77609f5d2ea2ad9d040b20b38075ab69835734efa060f469c05840",
+    "assets/v49-23/views/apptiv/fr-2-thumb.webp": "b86464d55c8dca76e09aed99e47a13f5c41ed636540c79727e2bdbe858c6d4ae",
+    "assets/v49-23/views/apptiv/he-2.webp": "1190a4bf75b30228f329a428fcb36c101bbe30367174c3493e18bdf9572ff56d",
+    "assets/v49-23/views/apptiv/he-2-thumb.webp": "625aa7cdd78ca6d22b66fb64001b051506b08af74ea09f9f88d9985ff5d03479",
+    "assets/v49-23/views/apptiv/en-3.webp": "4bf6382cec8fed763823cac2af8d41c00e71dc7df02e3e20b68879931feb2120",
+    "assets/v49-23/views/apptiv/en-3-thumb.webp": "f724aef4dcd625a4ed453e9fc5f661138dd36bde070d25c8ce5a23d983fbaac0",
+    "assets/v49-23/views/apptiv/fr-3.webp": "51b28d9a1e0a8b6cdd93b11345cc587378c053932251520ecc25ed6f57153164",
+    "assets/v49-23/views/apptiv/fr-3-thumb.webp": "86bda79f57389355d565e9735e580f2d687e82c5c11118d0faa39ad540d7b110",
+    "assets/v49-23/views/apptiv/he-3.webp": "76f59a6ee4e674ca84714c6aa7162104dff8e0e7e6c041bbcb085d07574311f3",
+    "assets/v49-23/views/apptiv/he-3-thumb.webp": "29f8ab1f5f9b52b48b15715787d90fa6fe49183338452de1384b5c80cca73ebc",
+    "assets/v49-23/views/mmax/en-1.webp": "667fb73c3df86cb8bd74dbaec51fd4b0039a185a60826d62790e9da57dab231e",
+    "assets/v49-23/views/mmax/en-1-thumb.webp": "ee15a3c66be82e28386d53d8e1835f6f76a151128b15d189a196b21cc12020e3",
+    "assets/v49-23/views/mmax/fr-1.webp": "1c4b8b6dd30aaf0fa4b2e9914eddfb9cee36448ccb8935eb77a1ccbf69d93a39",
+    "assets/v49-23/views/mmax/fr-1-thumb.webp": "5d86b5b9e8edf9e669eb3ba7e3332f896b3af539a6205102aaef88d6cd3493bd",
+    "assets/v49-23/views/mmax/he-1.webp": "3ef5312981f5bb7ed436215c985133b3637478800c4104a4e51673a6273bd0c4",
+    "assets/v49-23/views/mmax/he-1-thumb.webp": "ab29d46cf5307541045be9bc9d40a937c970c92590efb29843ae429e9bb3703b",
+    "assets/v49-23/views/mmax/en-2.webp": "bb65be0a8da8f24caeb71005db26e7bd2b76bfa83d91819ac27d99bea1696353",
+    "assets/v49-23/views/mmax/en-2-thumb.webp": "5a05aeabb5856821d1aac9f0a10b3bf647faee0921ad86e2de8562b0670fd297",
+    "assets/v49-23/views/mmax/fr-2.webp": "27cc57c9540fa105a05d11f169572c7ccfe02f16e00fce6e92c69237ba6de5e8",
+    "assets/v49-23/views/mmax/fr-2-thumb.webp": "54fd1ae8cf97fc9b11b80117fa9db414f10f578a97164f17310cdef3cf8d64b8",
+    "assets/v49-23/views/mmax/he-2.webp": "e676289ce6aeef5f2dad1652112a49aaf88fe7b6bcf970183c16d3ed7284e3c7",
+    "assets/v49-23/views/mmax/he-2-thumb.webp": "7b55b6d5ef7d974c9f05891a0219069429bf5481cb72ef27ada10e0e277be150",
+    "assets/v49-23/views/mmax/en-3.webp": "f408111fa31c6b36645acefa5f2bf65239e9d46f9dca238781e27c0a2f9c37ce",
+    "assets/v49-23/views/mmax/en-3-thumb.webp": "d1b629fcca14ef2ce35115d1577a75cdeba75ce515c380fcec69012a8fd9ea01",
+    "assets/v49-23/views/mmax/fr-3.webp": "925a67660772a91a939ce25a61a5a8d5829891231aee02fe503d420245d2386e",
+    "assets/v49-23/views/mmax/fr-3-thumb.webp": "ef24227388570d3907e2b887ede0356105411e65420d6b33a25c8d2239b1d428",
+    "assets/v49-23/views/mmax/he-3.webp": "bff1a9b185cba2252c8bf776b5c4a5a1b3dcca4a5ab4f02992bd40c874bbf8dc",
+    "assets/v49-23/views/mmax/he-3-thumb.webp": "680ead9677a495c7dc722c82f2a316734a58d73213e8ae1c586eaeeed78aafbb",
+    "assets/v49-23/views/kodkod/en-1.webp": "abe1e5d23126eefb6e991e38f002f3d4bae1ad475d45ddf8fcb39ef90ecead49",
+    "assets/v49-23/views/kodkod/en-1-thumb.webp": "13744a94b2ccce0b00e1c049f06c2eea0079e99cf8f883784eae4dced5dbed39",
+    "assets/v49-23/views/kodkod/fr-1.webp": "f12ed0bda3a70f52dfc965f17c32b0269b1e4676b6df2535dfe3f79b993f2ef7",
+    "assets/v49-23/views/kodkod/fr-1-thumb.webp": "c319b5df4df9fa56db3af5c1ab83a95bf72fcefc2791660c979029b790747ac3",
+    "assets/v49-23/views/kodkod/he-1.webp": "58fe1d9d5d331fcdfdd94eeee549b0e67e39aa64815120bed29cb6b74e8c5f7d",
+    "assets/v49-23/views/kodkod/he-1-thumb.webp": "d0bb9975e23cd039f6a2f2e1f44c166943ee946a81b3e105b3843a65e56c9408",
+    "assets/v49-23/views/kodkod/en-2.webp": "a8c9f2f00fbb5ffe270388c3128564b81ab8691767978a7a164b51b9ccd0cc42",
+    "assets/v49-23/views/kodkod/en-2-thumb.webp": "d24a08d500754972b73f8135261926995c3d4e53329d6f96bdd5b21b96cccb81",
+    "assets/v49-23/views/kodkod/fr-2.webp": "763a7e2edf340cff9738ebf5bf9c4d771d9c147401fad199e558941adc1f042c",
+    "assets/v49-23/views/kodkod/fr-2-thumb.webp": "341070489318cc856520d73349695fc29fd341703f7d042bcd0c6f379ed68498",
+    "assets/v49-23/views/kodkod/he-2.webp": "4ec7a5f76b4f289f29f5078360b9e1590cdb3ae6cec8501f091fa377feaa9dfd",
+    "assets/v49-23/views/kodkod/he-2-thumb.webp": "27d2fbea85ab3495141df0f24f1f919a7a86675affcbadb35525f2dc8edbe2b8",
+    "assets/v49-23/views/kodkod/en-3.webp": "3d5b759d752154749d3440d951d3233019d9fac573c63424634e05c9f803f7a7",
+    "assets/v49-23/views/kodkod/en-3-thumb.webp": "5775bd77f23431611e68762493561d78879ed1365bb2c38ac245692ed51dcf7b",
+    "assets/v49-23/views/kodkod/fr-3.webp": "1268b016110c567d24faece7f0f2696e1c36c9fdccffe8b1ec1a51d3ab395aad",
+    "assets/v49-23/views/kodkod/fr-3-thumb.webp": "05b0544c33809c67f010d40350c6a9b304995b5cb4de57fa6c0ba3ef38edbd4c",
+    "assets/v49-23/views/kodkod/he-3.webp": "ca98454065a1f82f581230ecdf2b74fda2bef3f30966eba962781432cfe50524",
+    "assets/v49-23/views/kodkod/he-3-thumb.webp": "217589f259a78a882eedf8e88358871afca0e82f429463fb76d8f5177bb8deab",
+    "assets/v49-23/views/trapeze/en-1.webp": "cfdd1f0b8947d65d07f1af947478db75552973fc09aa464350e49b6468473058",
+    "assets/v49-23/views/trapeze/en-1-thumb.webp": "a55f2ad111f732e74d6c998f00e1f6505887675ed5d02dfa540dcf1360be511c",
+    "assets/v49-23/views/trapeze/fr-1.webp": "f1382c26609617e8aef1ebe870325b4b850973f192a56765e2ad74d0f154051a",
+    "assets/v49-23/views/trapeze/fr-1-thumb.webp": "2649d2a70566cf0d9ff08f11544b4269373ecd5b7d2e3dfc2c008a49b677b1f4",
+    "assets/v49-23/views/trapeze/he-1.webp": "c56a79e41a48d00af3a1bf33c16c31aef595cbf773856a9c7520670b5f68ae43",
+    "assets/v49-23/views/trapeze/he-1-thumb.webp": "28f645112b7f9bf80e296d4123b32786b5c2f2898209f50c64e055433f88f321",
+    "assets/v49-23/views/trapeze/en-2.webp": "8cbbacde228fcfd5f077f28d0fa97c47dd921962143ec625a935a89dc93df829",
+    "assets/v49-23/views/trapeze/en-2-thumb.webp": "9568a6045f65ec21ea0b7e999c970c29db2b51b3ec62945ac679d42bbc4693a6",
+    "assets/v49-23/views/trapeze/fr-2.webp": "dee1c0c663389a26e2056e350d3c8fd754630531e90b44beb3e98dfba75b237b",
+    "assets/v49-23/views/trapeze/fr-2-thumb.webp": "714a420b410f674f39622461a20a921fb2e433a0fea8308333d6c14664d66dcb",
+    "assets/v49-23/views/trapeze/he-2.webp": "934e3bd0d99fe7914797715915ef4a3b20aff4a521ed338e47f877e1590a73ca",
+    "assets/v49-23/views/trapeze/he-2-thumb.webp": "d561b1e340b7c49fe8c32f3ecec0fae13877dd3c43e63a3245a61125ddafb2e3",
+    "assets/v49-23/views/trapeze/en-3.webp": "e574e3877d99dad31b399a2073a4b3d7e34e790a997cf37db975a0a96cc5ddeb",
+    "assets/v49-23/views/trapeze/en-3-thumb.webp": "4bf8b0157c24166d53d48cf24a9164c73a700f5e2409a3e4590a14be0c0e925f",
+    "assets/v49-23/views/trapeze/fr-3.webp": "3d8303c90a2952963f332e447ab9f4c1bc46acf038d030b426a627b8ce75b7f3",
+    "assets/v49-23/views/trapeze/fr-3-thumb.webp": "4b122400f6c60652e4d8c58aa15db2e0d6c4c486052761a40f402235b26447f4",
+    "assets/v49-23/views/trapeze/he-3.webp": "0b96ee7271e0e5c1a901f1959acff65bfb11ac942dffbd36b029cc0c6e0328c6",
+    "assets/v49-23/views/trapeze/he-3-thumb.webp": "f1132cff56ee8731afba50a486db7f3932d29609e97dd745cceeeaccaa27d05e",
+    "assets/v49-23/views/eternal-jew/en-1.webp": "13db9770fd09af891d21ceb3004535946c643b66a50e5cb6fe7406d217788bf7",
+    "assets/v49-23/views/eternal-jew/en-1-thumb.webp": "a33687f3f89cc99c5d5cc3de1d40a2424279a61a227fccee638dfa35a5d2088f",
+    "assets/v49-23/views/eternal-jew/fr-1.webp": "b5781a1c2c79be7c863f8cd4254decf09b41265a969478468890d862e18bfcf2",
+    "assets/v49-23/views/eternal-jew/fr-1-thumb.webp": "f16771c92ba9096093fbb0a956ecad40b6891584552fa13fa700ac19a35985fa",
+    "assets/v49-23/views/eternal-jew/he-1.webp": "1881482a81c9c37f38ad33d222c301d0903b5f78a5fd755f280938c05d24240c",
+    "assets/v49-23/views/eternal-jew/he-1-thumb.webp": "ec1f372c7d0a67987b0eae099418a6d62b501ab47268cf96bb712d4e89d626a8",
+    "assets/v49-23/views/eternal-jew/en-2.webp": "ab5550924eb9cf01833d4ad649716bc5dc30b4f881f9f7211288cdd814d894e2",
+    "assets/v49-23/views/eternal-jew/en-2-thumb.webp": "c405329c8254d9ec5db782f6e2e86873e2d8607527619770d739943376173620",
+    "assets/v49-23/views/eternal-jew/fr-2.webp": "c7d7b2e133a2222a5afaa8aa9d259a19476ca4deebb4b0044e79eb2d4552c367",
+    "assets/v49-23/views/eternal-jew/fr-2-thumb.webp": "2e9c8fabd596bfc0f14576fe2d6985dadf95a868fb1b27a2b67fd20c2c3cd816",
+    "assets/v49-23/views/eternal-jew/he-2.webp": "3a30d05984e261dac2c0a30677011c2ad4557b2537113e21f88bcdc805890f6f",
+    "assets/v49-23/views/eternal-jew/he-2-thumb.webp": "5fdc09817ef7cd378994da493235c587401d80173ef0ed4032227f1797bee332",
+    "assets/v49-23/views/eternal-jew/en-3.webp": "2a0cf87ee398d74177e8b6370765b3b129fac009c5c7b6260ee211c3ddf5a201",
+    "assets/v49-23/views/eternal-jew/en-3-thumb.webp": "842ad646a30f564acec1706d1717a62ab8193530bb8e25a545c63649fc8eb8b5",
+    "assets/v49-23/views/eternal-jew/fr-3.webp": "60340f5aedfaf2791aea374de155a214a58c132fbf03c5088b43f37ce4422f1b",
+    "assets/v49-23/views/eternal-jew/fr-3-thumb.webp": "54524ba9f12a284d3c62b9ab3541efc411504fd52c8461594697ff998cc180e2",
+    "assets/v49-23/views/eternal-jew/he-3.webp": "137ff8f349e64546b969c3e38086f2b9dadfa8d17952efeeab0e109e55155350",
+    "assets/v49-23/views/eternal-jew/he-3-thumb.webp": "205b9987cbaa7448f4a25fa858b922df8fd4f74676036cd6af6ac4b88470e882",
+    "assets/v49-23/views/storia/en-1.webp": "68faec874b8bfc6619a3cc45db858094382a52ba8de8498adbafafd3e9bdb4de",
+    "assets/v49-23/views/storia/en-1-thumb.webp": "5ffd85647ce397241af7554f6e0c9a32a679b2b0cb528c3a39c5a44e7ac04118",
+    "assets/v49-23/views/storia/fr-1.webp": "17fe41a3099ca45ca4773330837279b6358333af93bce5532c70bc0613554387",
+    "assets/v49-23/views/storia/fr-1-thumb.webp": "0b6538b4eb732c59d536e4b9304ef1261693a17445854f07f2a12ef1a284c892",
+    "assets/v49-23/views/storia/he-1.webp": "599ce03cf9794940ee5f4744fa4b63fa484db930aca655c488829c0e648f7c0c",
+    "assets/v49-23/views/storia/he-1-thumb.webp": "a326fbd718fbe249e4aeb7872e30c4eb6a3cf8ac3f60a403932e216698f72dfc",
+    "assets/v49-23/views/storia/en-2.webp": "623439018a618c28c89bfc2cf9c8d1123b95907ef16ece2d2659d1a7545abecc",
+    "assets/v49-23/views/storia/en-2-thumb.webp": "6f9253181033734636002a910e006d1b937cb983f5dc5fbd2a1f2b4b78a3b6bd",
+    "assets/v49-23/views/storia/fr-2.webp": "629c7045ce1dc4cbab8a1d9f969a6f2bd41ee33c9869c0f36458f6a7871dad87",
+    "assets/v49-23/views/storia/fr-2-thumb.webp": "b2ee8e69320d51b06eba07014b4f966bc603061c82e9311f02f98c7ceeaa56fb",
+    "assets/v49-23/views/storia/he-2.webp": "6c0c78b2eace8f7b847061104edb6701b68a4c9527b7d00962e38aa7c879d5bb",
+    "assets/v49-23/views/storia/he-2-thumb.webp": "0baed03d87f9cda50e15d87bab401e0ef5f522e6559a7edcdb13383f4789541c",
+    "assets/v49-23/views/storia/en-3.webp": "1e9e17f4751f7bef3dc181a2680b1f67c5766835704aece882576551b92e028f",
+    "assets/v49-23/views/storia/en-3-thumb.webp": "4b808007603d6b88a4184879fc96ffa2588805f7c42a570a141c259d06df6a83",
+    "assets/v49-23/views/storia/fr-3.webp": "ca0927fc234e57ea9b5c0916b858a7f38903d8180445e035a7cbe46badd81b38",
+    "assets/v49-23/views/storia/fr-3-thumb.webp": "f216f1843418aa3719540b42eb6525d130695b38ac609dfe7be3ab59d46c7bda",
+    "assets/v49-23/views/storia/he-3.webp": "861463a02d322d35f4fc1424ad210ba27033fef7b2672761919143bb954a9468",
+    "assets/v49-23/views/storia/he-3-thumb.webp": "09c845a864d1b61b5725dbb65c130520f7c3c67cc9a787905f3935a98167abe1"
+  }
+}

@@ -11,157 +11,120 @@ export const PROJECTS=Object.freeze([
     "access": "sign-in-required",
     "screenshots": [
       {
-        "id": "aismad-document-context",
-        "src": "assets/v41/screenshots/aismad-document-context-preview.webp",
-        "width": 1440,
-        "height": 800,
-        "sha256": "2aa1dd3a10b61c215748c1d14273e33887535fbf784c55fec9544bfba1bb3084",
-        "fullSrc": "assets/v41/screenshots/aismad-document-context.webp",
-        "fullWidth": 1440,
-        "fullHeight": 800,
-        "fullSha256": "81762ed858c038f455a9329f0e9fa0a227762dba0f036e666c349f46244c01a6",
-        "bytes": 60726,
-        "fullBytes": 42404,
-        "originalEvidencePath": "research/v41/captures/aismad-document-context.png",
-        "originalSha256": "427227a68d00b066ba1e654ddda24cedfa9fb29a2f1e1035938ebc366bd7164b",
+        "functionalRole": "workflow",
         "type": "actual-screenshot",
-        "functionalRole": "conversation-with-document-sources",
-        "captureLanguage": "fr-en-native-mixed",
-        "caption": {
-          "fr": "Conversation et sources · démo locale",
-          "en": "Conversation and sources · local demo",
-          "he": "שיחה ומקורות · הדגמה מקומית"
-        },
-        "alt": {
-          "fr": "AISmad : une vraie réponse du modèle local sur le programme fictif de formation, avec les sources documentaires sélectionnées.",
-          "en": "AISmad: a real local-model answer about a fictional training programme, with selected document sources.",
-          "he": "AISmad: תשובה אמיתית של מודל מקומי על תוכנית הדרכה לדוגמה, עם מקורות המסמכים שנבחרו."
-        },
-        "source": {
-          "kind": "native-application-browser-test",
-          "repo": "Wonderself/AISmad",
-          "repository": "Wonderself/AISmad",
-          "commit": "781ea11c7debea526bfba0760ef09d130e00864d",
-          "branch": "main",
-          "date": "2026-11-29T15:28:28.974859+00:00",
-          "url": "https://github.com/Wonderself/AISmad/tree/781ea11c7debea526bfba0760ef09d130e00864d",
-          "sourceRoute": "/?lang=fr",
-          "route": "/?lang=fr",
-          "version": "781ea11c7debea526bfba0760ef09d130e00864d",
-          "dateKind": "actual-capture",
-          "status": "local-demonstration",
-          "language": "fr-en-native-mixed",
-          "evidence": "assets/v41/screenshots/AISMAD-PROVENANCE.json#aismad-document-context",
-          "pageErrors": [],
-          "originalPath": "research/v41/captures/aismad-document-context.png",
-          "originalSha256": "427227a68d00b066ba1e654ddda24cedfa9fb29a2f1e1035938ebc366bd7164b",
-          "originalBytes": 99222,
-          "runtimeOrigin": "http://127.0.0.1:8765",
-          "sourceIsFullPageScreenshot": false,
-          "originalDimensions": {
-            "width": 1440,
-            "height": 800
+        "locales": {
+          "en": {
+            "src": "assets/v49-23/views/aismad/en-1-thumb.webp",
+            "fullSrc": "assets/v49-23/views/aismad/en-1.webp",
+            "width": 576,
+            "height": 360,
+            "fullWidth": 1280,
+            "fullHeight": 800,
+            "caption": "Review a team document in a private chat",
+            "alt": "AISmad · Review a team document in a private chat · Desktop",
+            "translated": false
           },
-          "crop": null,
-          "captureTool": "Native pytest/Playwright browser fixture; existing system Chromium 156.0.8078.79",
-          "captureOrigin": "Native application browser test extended from AISmad tests/conftest.py and tests/test_cycle42_launch_acceptance_ui.py; real FastAPI, SQLite, documents and local Ollama with no UI/API/model doubles. No portfolio QA.",
-          "captureScript": "research/v41/captures/aismad-native-capture-test.py",
-          "captureScriptSha256": "bda3c9426b44e91fe86ec57bc4d83df9a878ea807238a37dcb18587f63c05de6",
-          "parentScripts": [
-            "tests/conftest.py::browser",
-            "tests/conftest.py::fill_exact",
-            "tests/test_cycle42_launch_acceptance_ui.py::_login_ui",
-            "tests/test_cycle42_launch_acceptance_ui.py::_open_projects",
-            "tests/test_cycle42_launch_acceptance_ui.py::_ask_project_question"
-          ],
-          "access": "isolated-demo-account",
-          "stage": "Local real FastAPI backend and unmodified frontend with synthetic documents; no production availability claim. Native product displays Atelier.",
-          "sourceModified": false,
-          "uiOrApiMocks": false,
-          "AIResponseFabricated": false,
-          "verifiedAt": "2026-11-29"
-        },
-        "derivatives": {
-          "full": "WebP lossless, RGB pixels checked equal to original PNG",
-          "preview": "WebP quality 92, same intrinsic dimensions",
-          "crop": null
+          "fr": {
+            "src": "assets/v49-23/views/aismad/fr-1-thumb.webp",
+            "fullSrc": "assets/v49-23/views/aismad/fr-1.webp",
+            "width": 576,
+            "height": 360,
+            "fullWidth": 1280,
+            "fullHeight": 800,
+            "caption": "Interroger un document dans un espace privé",
+            "alt": "AISmad · Interroger un document dans un espace privé · Ordinateur",
+            "translated": true
+          },
+          "he": {
+            "src": "assets/v49-23/views/aismad/he-1-thumb.webp",
+            "fullSrc": "assets/v49-23/views/aismad/he-1.webp",
+            "width": 576,
+            "height": 360,
+            "fullWidth": 1280,
+            "fullHeight": 800,
+            "caption": "שיחה פרטית על מסמך של הצוות",
+            "alt": "AISmad · שיחה פרטית על מסמך של הצוות · מחשב",
+            "translated": true
+          }
         }
       },
       {
-        "id": "aismad-document-library",
-        "src": "assets/v41/screenshots/aismad-document-library-preview.webp",
-        "width": 760,
-        "height": 1080,
-        "sha256": "6917f18b3ceb35328d3f2e6d224f4d8a9e6bf90dabe1799c72d53bb88c7b0971",
-        "fullSrc": "assets/v41/screenshots/aismad-document-library.webp",
-        "fullWidth": 760,
-        "fullHeight": 1080,
-        "fullSha256": "0c7175a5cca5da239ce9928dfd02cb156a8609dd86655b9af799818699033241",
-        "bytes": 30612,
-        "fullBytes": 20022,
-        "originalEvidencePath": "research/v41/captures/aismad-document-library.png",
-        "originalSha256": "2c2ece1781aee7b3e36d171ba951b24bba854b9d0e399eff30596f0653affcdf",
+        "functionalRole": "workspace",
         "type": "actual-screenshot",
-        "functionalRole": "project-document-library",
-        "captureLanguage": "fr-en-native-mixed",
-        "caption": {
-          "fr": "Documents du projet · démo locale",
-          "en": "Project documents · local demo",
-          "he": "מסמכי הפרויקט · הדגמה מקומית"
-        },
-        "alt": {
-          "fr": "AISmad : bibliothèque du projet de démonstration avec trois documents fictifs importés et leurs commandes de téléchargement et de remplacement.",
-          "en": "AISmad: the demo project library with three imported fictional documents and download and replace controls.",
-          "he": "AISmad: ספריית פרויקט ההדגמה עם שלושה מסמכים לדוגמה ופעולות הורדה והחלפה."
-        },
-        "source": {
-          "kind": "native-application-browser-test",
-          "repo": "Wonderself/AISmad",
-          "repository": "Wonderself/AISmad",
-          "commit": "781ea11c7debea526bfba0760ef09d130e00864d",
-          "branch": "main",
-          "date": "2026-11-29T15:22:21.462702+00:00",
-          "url": "https://github.com/Wonderself/AISmad/tree/781ea11c7debea526bfba0760ef09d130e00864d",
-          "sourceRoute": "/?lang=fr",
-          "route": "/?lang=fr",
-          "version": "781ea11c7debea526bfba0760ef09d130e00864d",
-          "dateKind": "actual-capture",
-          "status": "local-demonstration",
-          "language": "fr-en-native-mixed",
-          "evidence": "assets/v41/screenshots/AISMAD-PROVENANCE.json#aismad-document-library",
-          "pageErrors": [],
-          "originalPath": "research/v41/captures/aismad-document-library.png",
-          "originalSha256": "2c2ece1781aee7b3e36d171ba951b24bba854b9d0e399eff30596f0653affcdf",
-          "originalBytes": 57642,
-          "runtimeOrigin": "http://127.0.0.1:8765",
-          "sourceIsFullPageScreenshot": false,
-          "originalDimensions": {
-            "width": 760,
-            "height": 1080
+        "locales": {
+          "en": {
+            "src": "assets/v49-23/views/aismad/en-2-thumb.webp",
+            "fullSrc": "assets/v49-23/views/aismad/en-2.webp",
+            "width": 576,
+            "height": 360,
+            "fullWidth": 1280,
+            "fullHeight": 800,
+            "caption": "Manage the project’s document library",
+            "alt": "AISmad · Manage the project’s document library · Desktop",
+            "translated": false
           },
-          "crop": null,
-          "captureTool": "Native pytest/Playwright browser fixture; existing system Chromium 156.0.8078.79",
-          "captureOrigin": "Native application browser test extended from AISmad tests/conftest.py and tests/test_cycle42_launch_acceptance_ui.py; real FastAPI, SQLite, documents and local Ollama with no UI/API/model doubles. No portfolio QA.",
-          "captureScript": "research/v41/captures/aismad-native-capture-test.py",
-          "captureScriptSha256": "bda3c9426b44e91fe86ec57bc4d83df9a878ea807238a37dcb18587f63c05de6",
-          "parentScripts": [
-            "tests/conftest.py::browser",
-            "tests/conftest.py::fill_exact",
-            "tests/test_cycle42_launch_acceptance_ui.py::_login_ui",
-            "tests/test_cycle42_launch_acceptance_ui.py::_open_projects",
-            "tests/test_cycle42_launch_acceptance_ui.py::_ask_project_question"
-          ],
-          "access": "isolated-demo-account",
-          "stage": "Local real FastAPI backend and unmodified frontend with synthetic documents; no production availability claim. Native product displays Atelier.",
-          "sourceModified": false,
-          "uiOrApiMocks": false,
-          "AIResponseFabricated": false,
-          "verifiedAt": "2026-11-29"
-        },
-        "derivatives": {
-          "full": "WebP lossless, RGB pixels checked equal to original PNG",
-          "preview": "WebP quality 92, same intrinsic dimensions",
-          "crop": null
+          "fr": {
+            "src": "assets/v49-23/views/aismad/fr-2-thumb.webp",
+            "fullSrc": "assets/v49-23/views/aismad/fr-2.webp",
+            "width": 576,
+            "height": 360,
+            "fullWidth": 1280,
+            "fullHeight": 800,
+            "caption": "Gérer les documents de son projet",
+            "alt": "AISmad · Gérer les documents de son projet · Ordinateur",
+            "translated": true
+          },
+          "he": {
+            "src": "assets/v49-23/views/aismad/he-2-thumb.webp",
+            "fullSrc": "assets/v49-23/views/aismad/he-2.webp",
+            "width": 576,
+            "height": 360,
+            "fullWidth": 1280,
+            "fullHeight": 800,
+            "caption": "ניהול ספריית המסמכים של הפרויקט",
+            "alt": "AISmad · ניהול ספריית המסמכים של הפרויקט · מחשב",
+            "translated": true
+          }
+        }
+      },
+      {
+        "functionalRole": "mobile",
+        "type": "actual-screenshot",
+        "locales": {
+          "en": {
+            "src": "assets/v49-23/views/aismad/en-3-thumb.webp",
+            "fullSrc": "assets/v49-23/views/aismad/en-3.webp",
+            "width": 185,
+            "height": 400,
+            "fullWidth": 390,
+            "fullHeight": 844,
+            "caption": "Continue the conversation on mobile",
+            "alt": "AISmad · Continue the conversation on mobile · Mobile",
+            "translated": false
+          },
+          "fr": {
+            "src": "assets/v49-23/views/aismad/fr-3-thumb.webp",
+            "fullSrc": "assets/v49-23/views/aismad/fr-3.webp",
+            "width": 185,
+            "height": 400,
+            "fullWidth": 390,
+            "fullHeight": 844,
+            "caption": "Poursuivre la conversation sur mobile",
+            "alt": "AISmad · Poursuivre la conversation sur mobile · Téléphone",
+            "translated": true
+          },
+          "he": {
+            "src": "assets/v49-23/views/aismad/he-3-thumb.webp",
+            "fullSrc": "assets/v49-23/views/aismad/he-3.webp",
+            "width": 185,
+            "height": 400,
+            "fullWidth": 390,
+            "fullHeight": 844,
+            "caption": "המשך השיחה בטלפון",
+            "alt": "AISmad · המשך השיחה בטלפון · טלפון",
+            "translated": true
+          }
         }
       }
     ],
@@ -183,204 +146,121 @@ export const PROJECTS=Object.freeze([
     "access": "public-website",
     "screenshots": [
       {
-        "id": "digitup-us-20261130",
+        "functionalRole": "workflow",
         "type": "actual-screenshot",
-        "functionalRole": "funding-search-us",
-        "src": "assets/v49-19/screenshots/digitup-us-20261130.png",
-        "width": 1440,
-        "height": 2638,
-        "bytes": 431095,
-        "sha256": "964f2d90e084d6728dff7d2a74bb477b7d49ff06e944f168a3e4831bdce9fbeb",
-        "fullSrc": "assets/v49-19/screenshots/digitup-us-20261130.png",
-        "fullWidth": 1440,
-        "fullHeight": 2638,
-        "fullBytes": 431095,
-        "fullSha256": "964f2d90e084d6728dff7d2a74bb477b7d49ff06e944f168a3e4831bdce9fbeb",
-        "caption": {
-          "en": "United States · funding search (29 Nov 2026)",
-          "fr": "États-Unis · recherche de financements (29/11/2026)",
-          "he": "ארצות הברית · חיפוש מימון (29.11.2026)"
-        },
-        "alt": {
-          "en": "DIGITUP interface in English: country selector, funding search, category filters and US opportunity cards linked to their original sources.",
-          "fr": "Interface DIGITUP en anglais : choix du pays, recherche de financements, filtres par catégorie et opportunités américaines avec liens vers les sources originales.",
-          "he": "ממשק DIGITUP באנגלית: בחירת מדינה, חיפוש מימון, סינון לפי סוג וכרטיסי הזדמנויות בארצות הברית עם קישורים למקורות המקוריים."
-        },
-        "source": {
-          "kind": "existing-github-actions-qa-browser-capture",
-          "repo": "Wonderself/Regis",
-          "repositoryCommit": "9f68ae8d8b9908eda5e9da2d1647b91746389994",
-          "commit": "9f68ae8d8b9908eda5e9da2d1647b91746389994",
-          "commitMeaning": "Exact source commit of the retained CI capture; anonymous /api/release independently confirms the same commit is currently online on 2 Dec 2026. Not a new live browser capture.",
-          "date": "2026-11-29",
-          "retrievedDateUTC": "2026-11-30",
-          "capturedDuringUTC": {
-            "startedAt": "2026-11-29T22:15:59.837Z",
-            "completedAt": "2026-11-29T22:16:55.195Z"
+        "locales": {
+          "en": {
+            "src": "assets/v49-23/views/regis/en-1-thumb.webp",
+            "fullSrc": "assets/v49-23/views/regis/en-1.webp",
+            "width": 576,
+            "height": 360,
+            "fullWidth": 1440,
+            "fullHeight": 900,
+            "caption": "Aid workspace overview",
+            "alt": "DIGITUP · Aid workspace overview · Desktop",
+            "translated": false
           },
-          "language": "en-US",
-          "status": "ci-capture-of-current-online-source",
-          "captureOrigin": "Existing upstream GitHub Actions QA capture, retrieved through the connected GitHub artifact API. No browser or screenshot creation in this task.",
-          "sourcePath": "visual-audit/funding-us-1440.png",
-          "gitBlob": null,
-          "gitBlobMeaning": "PNG is stored in a GitHub Actions artifact, not a committed repository blob.",
-          "url": "https://regis.flash-ai.pro/funding/us",
-          "route": "/funding/us",
-          "captureBaseURL": "http://localhost:3500",
-          "viewport": {
-            "width": 1440,
-            "height": 1000
+          "fr": {
+            "src": "assets/v49-23/views/regis/fr-1-thumb.webp",
+            "fullSrc": "assets/v49-23/views/regis/fr-1.webp",
+            "width": 576,
+            "height": 360,
+            "fullWidth": 1440,
+            "fullHeight": 900,
+            "caption": "Vue d’ensemble des aides",
+            "alt": "DIGITUP · Vue d’ensemble des aides · Ordinateur",
+            "translated": false
           },
-          "fullPage": true,
-          "runtimeVersion": "9f68ae8d8b9908eda5e9da2d1647b91746389994",
-          "version": "9f68ae8d8b9908eda5e9da2d1647b91746389994",
-          "browser": "Chromium through Playwright; exact browser version not recorded in the retained report.",
-          "workflowRunId": 46316005430,
-          "workflowRunURL": "https://github.com/Wonderself/Regis/actions/runs/46316005430",
-          "workflowConclusion": "success",
-          "artifactId": 15332445833,
-          "artifactArchivePath": "visual-audit/funding-us-1440.png",
-          "artifactArchiveSHA256": "42deaf2d8600c9fa0fcd35695a7685768723ab51eb3bbd3312568b4cbf65b959",
-          "captureScriptPath": "scripts/visual-audit.mjs",
-          "captureScriptGitBlob": "f3d77b52a76cc339a53b759c0f918cf724c62b02",
-          "captureScriptURL": "https://github.com/Wonderself/Regis/blob/9f68ae8d8b9908eda5e9da2d1647b91746389994/scripts/visual-audit.mjs",
-          "evidence": "visual-audit/report.json inside the same artifact",
-          "evidenceSHA256": "97802818398ca2fa75dc0305b6c4e7126e3982f3ba7cb5c668005b256a8e815d",
-          "reportedChecks": {
-            "status": 200,
-            "overflow": 0,
-            "heading": "Find financial support.",
-            "mainCount": 1,
-            "h1Count": 1,
-            "url": "/funding/us",
-            "language": "en-US",
-            "missingStylesheets": [],
-            "brokenImages": [],
-            "privateWorkspaceCount": 0,
-            "operatorKeyCount": 0,
-            "errors": []
-          },
-          "transport": "Isolated local production build; anonymous discovery; no sign-in, private workspace or real credentials; external integrations disabled.",
-          "limitations": "Retained unchanged native CI screenshot of the exact source currently online. Capture was made 29 Nov 2026, release identity rechecked 2 Dec. Environment and catalog data at capture time can differ; no new browser screenshot was possible.",
-          "currentOnlineReleaseCheck": {
-            "url": "https://regis.flash-ai.pro/api/release",
-            "checkedAtUTC": "2026-12-02T18:56:05.533548+00:00",
-            "release": {
-              "schemaVersion": 1,
-              "commit": "9f68ae8d8b9908eda5e9da2d1647b91746389994",
-              "builtAt": "2026-11-29T22:21:15.022Z"
-            },
-            "exactCommitMatchesCapture": true
+          "he": {
+            "src": "assets/v49-23/views/regis/he-1-thumb.webp",
+            "fullSrc": "assets/v49-23/views/regis/he-1.webp",
+            "width": 576,
+            "height": 360,
+            "fullWidth": 1440,
+            "fullHeight": 900,
+            "caption": "סקירת הסיוע במרחב האישי",
+            "alt": "DIGITUP · סקירת הסיוע במרחב האישי · מחשב",
+            "translated": true
           }
-        },
-        "processing": {
-          "transform": "None — exact original PNG bytes",
-          "crop": false,
-          "resized": false,
-          "contentEdited": false,
-          "generatedUI": false
-        },
-        "selectionReason": "Full-width coherent native funding interface, no synthetic profile or mock provider response. Source identity matches the current online release exactly."
+        }
       },
       {
-        "id": "digitup-fr-20261130",
+        "functionalRole": "workspace",
         "type": "actual-screenshot",
-        "functionalRole": "funding-search-fr",
-        "src": "assets/v49-19/screenshots/digitup-fr-20261130.png",
-        "width": 1440,
-        "height": 2526,
-        "bytes": 380372,
-        "sha256": "07adaca30533933804b435e9f26f802383723b75bf4a94e9b781ca9516124b2b",
-        "fullSrc": "assets/v49-19/screenshots/digitup-fr-20261130.png",
-        "fullWidth": 1440,
-        "fullHeight": 2526,
-        "fullBytes": 380372,
-        "fullSha256": "07adaca30533933804b435e9f26f802383723b75bf4a94e9b781ca9516124b2b",
-        "caption": {
-          "en": "France · funding search in French (29 Nov 2026)",
-          "fr": "France · recherche de financements en français (29/11/2026)",
-          "he": "צרפת · חיפוש מימון בצרפתית (29.11.2026)"
-        },
-        "alt": {
-          "en": "DIGITUP interface in French: France selected, funding search, six funding categories and cards showing providers, eligibility disclosures and original-source links.",
-          "fr": "Interface DIGITUP en français : pays France sélectionné, recherche, six catégories de financements et fiches avec organismes, critères repliables et liens vers les sources.",
-          "he": "ממשק DIGITUP בצרפתית: צרפת נבחרת, חיפוש, שש קטגוריות מימון וכרטיסים עם הגופים המציעים, תנאי זכאות נפתחים וקישורים למקורות."
-        },
-        "source": {
-          "kind": "existing-github-actions-qa-browser-capture",
-          "repo": "Wonderself/Regis",
-          "repositoryCommit": "9f68ae8d8b9908eda5e9da2d1647b91746389994",
-          "commit": "9f68ae8d8b9908eda5e9da2d1647b91746389994",
-          "commitMeaning": "Exact source commit of the retained CI capture; anonymous /api/release independently confirms the same commit is currently online on 2 Dec 2026. Not a new live browser capture.",
-          "date": "2026-11-29",
-          "retrievedDateUTC": "2026-11-30",
-          "capturedDuringUTC": {
-            "startedAt": "2026-11-29T22:15:59.837Z",
-            "completedAt": "2026-11-29T22:16:55.195Z"
+        "locales": {
+          "en": {
+            "src": "assets/v49-23/views/regis/en-2-thumb.webp",
+            "fullSrc": "assets/v49-23/views/regis/en-2.webp",
+            "width": 576,
+            "height": 360,
+            "fullWidth": 1440,
+            "fullHeight": 900,
+            "caption": "Beneficiary’s application tracker",
+            "alt": "DIGITUP · Beneficiary’s application tracker · Desktop",
+            "translated": true
           },
-          "language": "fr-FR",
-          "status": "ci-capture-of-current-online-source",
-          "captureOrigin": "Existing upstream GitHub Actions QA capture, retrieved through the connected GitHub artifact API. No browser or screenshot creation in this task.",
-          "sourcePath": "visual-audit/catalogue-fr-1440.png",
-          "gitBlob": null,
-          "gitBlobMeaning": "PNG is stored in a GitHub Actions artifact, not a committed repository blob.",
-          "url": "https://regis.flash-ai.pro/fr/aides",
-          "route": "/fr/aides",
-          "captureBaseURL": "http://localhost:3500",
-          "viewport": {
-            "width": 1440,
-            "height": 1000
+          "fr": {
+            "src": "assets/v49-23/views/regis/fr-2-thumb.webp",
+            "fullSrc": "assets/v49-23/views/regis/fr-2.webp",
+            "width": 576,
+            "height": 360,
+            "fullWidth": 1440,
+            "fullHeight": 900,
+            "caption": "Suivi des dossiers du bénéficiaire",
+            "alt": "DIGITUP · Suivi des dossiers du bénéficiaire · Ordinateur",
+            "translated": false
           },
-          "fullPage": true,
-          "runtimeVersion": "9f68ae8d8b9908eda5e9da2d1647b91746389994",
-          "version": "9f68ae8d8b9908eda5e9da2d1647b91746389994",
-          "browser": "Chromium through Playwright; exact browser version not recorded in the retained report.",
-          "workflowRunId": 46316005430,
-          "workflowRunURL": "https://github.com/Wonderself/Regis/actions/runs/46316005430",
-          "workflowConclusion": "success",
-          "artifactId": 15332445833,
-          "artifactArchivePath": "visual-audit/catalogue-fr-1440.png",
-          "artifactArchiveSHA256": "42deaf2d8600c9fa0fcd35695a7685768723ab51eb3bbd3312568b4cbf65b959",
-          "captureScriptPath": "scripts/visual-audit.mjs",
-          "captureScriptGitBlob": "f3d77b52a76cc339a53b759c0f918cf724c62b02",
-          "captureScriptURL": "https://github.com/Wonderself/Regis/blob/9f68ae8d8b9908eda5e9da2d1647b91746389994/scripts/visual-audit.mjs",
-          "evidence": "visual-audit/report.json inside the same artifact",
-          "evidenceSHA256": "97802818398ca2fa75dc0305b6c4e7126e3982f3ba7cb5c668005b256a8e815d",
-          "reportedChecks": {
-            "status": 200,
-            "overflow": 0,
-            "heading": "Trouvez un financement.",
-            "mainCount": 1,
-            "h1Count": 1,
-            "url": "/fr/aides",
-            "language": "fr-FR",
-            "missingStylesheets": [],
-            "brokenImages": [],
-            "privateWorkspaceCount": 0,
-            "operatorKeyCount": 0,
-            "errors": []
-          },
-          "transport": "Isolated local production build; anonymous discovery; no sign-in, private workspace or real credentials; external integrations disabled.",
-          "limitations": "Retained unchanged native CI screenshot of the exact source currently online. Capture was made 29 Nov 2026, release identity rechecked 2 Dec. Environment and catalog data at capture time can differ; no new browser screenshot was possible.",
-          "currentOnlineReleaseCheck": {
-            "url": "https://regis.flash-ai.pro/api/release",
-            "checkedAtUTC": "2026-12-02T18:56:05.533548+00:00",
-            "release": {
-              "schemaVersion": 1,
-              "commit": "9f68ae8d8b9908eda5e9da2d1647b91746389994",
-              "builtAt": "2026-11-29T22:21:15.022Z"
-            },
-            "exactCommitMatchesCapture": true
+          "he": {
+            "src": "assets/v49-23/views/regis/he-2-thumb.webp",
+            "fullSrc": "assets/v49-23/views/regis/he-2.webp",
+            "width": 576,
+            "height": 360,
+            "fullWidth": 1440,
+            "fullHeight": 900,
+            "caption": "מעקב אחר הבקשות של מקבל הסיוע",
+            "alt": "DIGITUP · מעקב אחר הבקשות של מקבל הסיוע · מחשב",
+            "translated": true
           }
-        },
-        "processing": {
-          "transform": "None — exact original PNG bytes",
-          "crop": false,
-          "resized": false,
-          "contentEdited": false,
-          "generatedUI": false
-        },
-        "selectionReason": "Full-width coherent native funding interface, no synthetic profile or mock provider response. Source identity matches the current online release exactly."
+        }
+      },
+      {
+        "functionalRole": "mobile",
+        "type": "actual-screenshot",
+        "locales": {
+          "en": {
+            "src": "assets/v49-23/views/regis/en-3-thumb.webp",
+            "fullSrc": "assets/v49-23/views/regis/en-3.webp",
+            "width": 185,
+            "height": 400,
+            "fullWidth": 390,
+            "fullHeight": 844,
+            "caption": "Finding financial assistance on mobile",
+            "alt": "DIGITUP · Finding financial assistance on mobile · Mobile",
+            "translated": true
+          },
+          "fr": {
+            "src": "assets/v49-23/views/regis/fr-3-thumb.webp",
+            "fullSrc": "assets/v49-23/views/regis/fr-3.webp",
+            "width": 185,
+            "height": 400,
+            "fullWidth": 390,
+            "fullHeight": 844,
+            "caption": "Recherche d’aides sur mobile",
+            "alt": "DIGITUP · Recherche d’aides sur mobile · Téléphone",
+            "translated": false
+          },
+          "he": {
+            "src": "assets/v49-23/views/regis/he-3-thumb.webp",
+            "fullSrc": "assets/v49-23/views/regis/he-3.webp",
+            "width": 185,
+            "height": 400,
+            "fullWidth": 390,
+            "fullHeight": 844,
+            "caption": "חיפוש סיוע כספי בטלפון",
+            "alt": "DIGITUP · חיפוש סיוע כספי בטלפון · טלפון",
+            "translated": true
+          }
+        }
       }
     ],
     "href": "https://regis.flash-ai.pro/",
@@ -402,112 +282,121 @@ export const PROJECTS=Object.freeze([
     "access": "public-website",
     "screenshots": [
       {
-        "id": "cinegeny-catalogue",
-        "src": "assets/v41/screenshots/cinegeny-catalogue-20261129-preview.webp",
-        "width": 1280,
-        "height": 889,
-        "fullSrc": "assets/v41/screenshots/cinegeny-catalogue-20261129.webp",
-        "fullWidth": 1440,
-        "fullHeight": 1000,
+        "functionalRole": "workflow",
         "type": "actual-screenshot",
-        "functionalRole": "trailer-catalogue",
-        "caption": {
-          "fr": "Bandes-annonces · catalogue (29/11/2026)",
-          "en": "Trailers · catalogue (29 Nov 2026)",
-          "he": "קדימונים · קטלוג (29.11.2026)"
-        },
-        "alt": {
-          "fr": "CineGeny : catalogue des six bandes-annonces, noms des créateurs et commandes de découverte ; les votes sont verrouillés dans cette vue en anglais.",
-          "en": "CineGeny: six-trailer catalogue with creator names and discovery controls; voting is locked in this English-language view.",
-          "he": "CineGeny: קטלוג של שישה קדימונים עם שמות היוצרים ואפשרויות גילוי; ההצבעה נעולה בתצוגה זו באנגלית."
-        },
-        "source": {
-          "kind": "live-production-browser-capture",
-          "url": "https://cinegeny.com/bandes-annonces",
-          "route": "/bandes-annonces",
-          "status": "production",
-          "date": "2026-11-29T15:22:26.177Z",
-          "language": "en",
-          "browser": "System Chromium 156.0.8078.79 via existing Playwright",
-          "viewport": {
-            "width": 1440,
-            "height": 1000,
-            "deviceScaleFactor": 1
+        "locales": {
+          "en": {
+            "src": "assets/v49-23/views/cinegeny/en-1-thumb.webp",
+            "fullSrc": "assets/v49-23/views/cinegeny/en-1.webp",
+            "width": 576,
+            "height": 360,
+            "fullWidth": 1280,
+            "fullHeight": 800,
+            "caption": "Choose a visual style for a film",
+            "alt": "CineGeny · Choose a visual style for a film · Desktop",
+            "translated": false
           },
-          "version": "Live deployment observed on 2026-11-29; repository commit not inferred. Public webpack fingerprint: webpack-2639e365e6b79da6.js.",
-          "captureOrigin": "Native product QA screenshot loop adapted from Wonderself/cinegeny-site/scripts/qa.mjs, source blob d03b1d5d0e8202e909db5783608df3e3e3a42533. No portfolio browser QA.",
-          "session": "Anonymous; essential cookies selected using the real consent button. No credentials, account, personal data or fixture injection.",
-          "httpStatus": 200,
-          "pageTitle": "Festival trailers — CINEGENY",
-          "pageErrors": [],
-          "evidence": "assets/v41/screenshots/CINEGENY-PROVENANCE.json#cinegeny-catalogue",
-          "originalPath": "research/v41/cinegeny/raw/cinegeny-catalogue-20261129.png",
-          "originalDimensions": [
-            1440,
-            1000
-          ],
-          "originalSHA256": "185a8b4dce98b667278a7cc545f27e19c5850f316b8b331ed71d2219e89c0f65",
-          "crop": null,
-          "transform": "Full WebP lossless, RGB pixel-identical to native PNG. Preview reduced to width1280 using Lanczos and WebP quality90; no crop, overlay, reconstruction or color filter."
-        },
-        "sha256": "d3f0e1adaebfd0da768de0cb6b7edbe23508f5e9241ecd8e0ccc7e62b74ade79",
-        "fullSha256": "93bcf3e89fbe5b22b29ad62e33da4aeda8ffe9357029aa53a63549b246f4a62d",
-        "bytes": 126272,
-        "fullBytes": 501150
+          "fr": {
+            "src": "assets/v49-23/views/cinegeny/fr-1-thumb.webp",
+            "fullSrc": "assets/v49-23/views/cinegeny/fr-1.webp",
+            "width": 576,
+            "height": 360,
+            "fullWidth": 1280,
+            "fullHeight": 800,
+            "caption": "Choisir l’esthétique d’un film",
+            "alt": "CineGeny · Choisir l’esthétique d’un film · Ordinateur",
+            "translated": false
+          },
+          "he": {
+            "src": "assets/v49-23/views/cinegeny/he-1-thumb.webp",
+            "fullSrc": "assets/v49-23/views/cinegeny/he-1.webp",
+            "width": 576,
+            "height": 360,
+            "fullWidth": 1280,
+            "fullHeight": 800,
+            "caption": "בחירת סגנון חזותי לסרט",
+            "alt": "CineGeny · בחירת סגנון חזותי לסרט · מחשב",
+            "translated": false
+          }
+        }
       },
       {
-        "id": "cinegeny-create",
-        "src": "assets/v41/screenshots/cinegeny-create-20261129-preview.webp",
-        "width": 1280,
-        "height": 978,
-        "fullSrc": "assets/v41/screenshots/cinegeny-create-20261129.webp",
-        "fullWidth": 1440,
-        "fullHeight": 1100,
+        "functionalRole": "workspace",
         "type": "actual-screenshot",
-        "functionalRole": "studio-entry-and-path-selection",
-        "caption": {
-          "fr": "Studio · choisir son parcours (29/11/2026)",
-          "en": "Studio · choose a starting point (29 Nov 2026)",
-          "he": "סטודיו · בחירת מסלול (29.11.2026)"
-        },
-        "alt": {
-          "fr": "CineGeny : entrée du studio avec les choix commencer une bande-annonce, utiliser une bande-annonce existante ou consulter l’option film complet à venir ; vue en anglais.",
-          "en": "CineGeny: Studio entry with choices to start a trailer, use an existing trailer, or review the forthcoming full-film option; English-language view.",
-          "he": "CineGeny: הכניסה לסטודיו מציגה התחלת קדימון, שימוש בקדימון קיים ואפשרות עתידית לסרט מלא; התצוגה באנגלית."
-        },
-        "source": {
-          "kind": "live-production-browser-capture",
-          "url": "https://cinegeny.com/create",
-          "route": "/create",
-          "status": "production",
-          "date": "2026-11-29T15:23:09.289Z",
-          "language": "en",
-          "browser": "System Chromium 156.0.8078.79 via existing Playwright",
-          "viewport": {
-            "width": 1440,
-            "height": 1100,
-            "deviceScaleFactor": 1
+        "locales": {
+          "en": {
+            "src": "assets/v49-23/views/cinegeny/en-2-thumb.webp",
+            "fullSrc": "assets/v49-23/views/cinegeny/en-2.webp",
+            "width": 576,
+            "height": 360,
+            "fullWidth": 1280,
+            "fullHeight": 800,
+            "caption": "Manage films in the creator workspace",
+            "alt": "CineGeny · Manage films in the creator workspace · Desktop",
+            "translated": false
           },
-          "version": "Live deployment observed on 2026-11-29; repository commit not inferred. Public webpack fingerprint: webpack-2639e365e6b79da6.js.",
-          "captureOrigin": "Native product QA screenshot loop adapted from Wonderself/cinegeny-site/scripts/qa.mjs, source blob d03b1d5d0e8202e909db5783608df3e3e3a42533. No portfolio browser QA.",
-          "session": "Anonymous; essential cookies selected using the real consent button. No credentials, account, personal data or fixture injection.",
-          "httpStatus": 200,
-          "pageTitle": "Creative studio — CineGeny — CINEGENY",
-          "pageErrors": [],
-          "evidence": "assets/v41/screenshots/CINEGENY-PROVENANCE.json#cinegeny-create",
-          "originalPath": "research/v41/cinegeny/raw/cinegeny-create-20261129.png",
-          "originalDimensions": [
-            1440,
-            1100
-          ],
-          "originalSHA256": "e93b7de1a99f43d52370a1c99edd6b5fc85512bdebb5ba94744f8201ae7d5982",
-          "crop": null,
-          "transform": "Full WebP lossless, RGB pixel-identical to native PNG. Preview reduced to width1280 using Lanczos and WebP quality90; no crop, overlay, reconstruction or color filter."
-        },
-        "sha256": "92b6a1e5abf01e2ce5ba0d57f1eb7d5e8a7148e0d4e8c042b7e767b8e9ce3f95",
-        "fullSha256": "791232be152763306ad52d501f59be66d8f86add223c9000bf95e21fd96f8c59",
-        "bytes": 72902,
-        "fullBytes": 176410
+          "fr": {
+            "src": "assets/v49-23/views/cinegeny/fr-2-thumb.webp",
+            "fullSrc": "assets/v49-23/views/cinegeny/fr-2.webp",
+            "width": 576,
+            "height": 360,
+            "fullWidth": 1280,
+            "fullHeight": 800,
+            "caption": "Gérer ses films dans l’espace créateur",
+            "alt": "CineGeny · Gérer ses films dans l’espace créateur · Ordinateur",
+            "translated": false
+          },
+          "he": {
+            "src": "assets/v49-23/views/cinegeny/he-2-thumb.webp",
+            "fullSrc": "assets/v49-23/views/cinegeny/he-2.webp",
+            "width": 576,
+            "height": 360,
+            "fullWidth": 1280,
+            "fullHeight": 800,
+            "caption": "ניהול הסרטים בסביבת העבודה של היוצר",
+            "alt": "CineGeny · ניהול הסרטים בסביבת העבודה של היוצר · מחשב",
+            "translated": false
+          }
+        }
+      },
+      {
+        "functionalRole": "mobile",
+        "type": "actual-screenshot",
+        "locales": {
+          "en": {
+            "src": "assets/v49-23/views/cinegeny/en-3-thumb.webp",
+            "fullSrc": "assets/v49-23/views/cinegeny/en-3.webp",
+            "width": 185,
+            "height": 400,
+            "fullWidth": 390,
+            "fullHeight": 844,
+            "caption": "Choose a film format on mobile",
+            "alt": "CineGeny · Choose a film format on mobile · Mobile",
+            "translated": false
+          },
+          "fr": {
+            "src": "assets/v49-23/views/cinegeny/fr-3-thumb.webp",
+            "fullSrc": "assets/v49-23/views/cinegeny/fr-3.webp",
+            "width": 185,
+            "height": 400,
+            "fullWidth": 390,
+            "fullHeight": 844,
+            "caption": "Choisir un format de film sur mobile",
+            "alt": "CineGeny · Choisir un format de film sur mobile · Téléphone",
+            "translated": false
+          },
+          "he": {
+            "src": "assets/v49-23/views/cinegeny/he-3-thumb.webp",
+            "fullSrc": "assets/v49-23/views/cinegeny/he-3.webp",
+            "width": 185,
+            "height": 400,
+            "fullWidth": 390,
+            "fullHeight": 844,
+            "caption": "בחירת פורמט לסרט בטלפון",
+            "alt": "CineGeny · בחירת פורמט לסרט בטלפון · טלפון",
+            "translated": false
+          }
+        }
       }
     ],
     "hrefByLanguage": {
@@ -527,231 +416,120 @@ export const PROJECTS=Object.freeze([
     "access": "private-application",
     "screenshots": [
       {
-        "id": "apptiv-search-preferences-20261201",
-        "width": 390,
-        "height": 844,
-        "fullWidth": 390,
-        "fullHeight": 844,
-        "bytes": 68454,
-        "fullBytes": 68454,
-        "sha256": "15e525c79f8c7328cb6ce8024d1734cbc587d946eaffa43c3839ab29538c9220",
-        "fullSha256": "15e525c79f8c7328cb6ce8024d1734cbc587d946eaffa43c3839ab29538c9220",
+        "functionalRole": "workflow",
         "type": "actual-screenshot",
-        "functionalRole": "search-preference-review",
-        "caption": {
-          "fr": "Préparer sa recherche · démonstration mobile (01/12/2026)",
-          "en": "Prepare a search · mobile demonstration (1 Dec 2026)",
-          "he": "הכנת חיפוש · הדגמה בנייד (1.12.2026)"
-        },
-        "alt": {
-          "fr": "APPTIV : récapitulatif mobile des préférences de recherche, langues, lieu, métier et date de publication, avec critères à confirmer.",
-          "en": "APPTIV: mobile search-preference summary with languages, location, role and publication window, before confirming the search.",
-          "he": "APPTIV: סיכום העדפות חיפוש בנייד עם שפות, מיקום, תפקיד וטווח פרסום, לפני אישור החיפוש."
-        },
-        "source": {
-          "kind": "existing-github-actions-isolated-browser-fixture",
-          "repository": "Wonderself/Apptiv",
-          "repo": "Wonderself/Apptiv",
-          "commit": "12f42300952ed4337c788932320352ff5c97a8bb",
-          "branch": "main",
-          "version": "12f42300952ed4337c788932320352ff5c97a8bb",
-          "date": "2026-12-01",
-          "dateMeaning": "Workflow artifact created at 18:46:58Z; report observes screenshot scenario execution during 18:46:23–18:46:54Z. Individual screenshot timestamp not recorded.",
-          "language": "en",
-          "status": "latest-source-isolated-browser-demonstration",
-          "url": "https://apptiv.flash-ai.pro/workspace?lang=en&view=discover",
-          "route": "/tests/harness-local/search.html?journey=onboarding&lang=en",
-          "captureBaseURL": "http://127.0.0.1:33405",
-          "captureOrigin": "Existing native upstream Chromium QA screenshot retrieved through the connected GitHub artifact API; no new browser capture or workflow run.",
-          "workflowRunId": 46717382125,
-          "workflowRunURL": "https://github.com/Wonderself/Apptiv/actions/runs/46717382125",
-          "workflowConclusion": "success",
-          "artifactId": 15526621668,
-          "artifactArchiveSHA256": "8def8830adfb1b73feae9a12809ad6242831e925106a4c6c303b4d399a819d3a",
-          "artifactArchivePath": "search-setup-mobile.png",
-          "captureScriptPath": "scripts/smoke-search-browser.mjs",
-          "captureScriptGitBlob": "e3de425e2b0f7450c5f4f068a840ee7d9e4b11a2",
-          "captureScriptURL": "https://github.com/Wonderself/Apptiv/blob/12f42300952ed4337c788932320352ff5c97a8bb/scripts/smoke-search-browser.mjs",
-          "reportPath": "artifact/report.json",
-          "reportSHA256": "3d5dd54ed72ae6d523b295fabffc1215de1061721b351f134f57a0569cc089d7",
-          "limitations": "Real latest-source Chromium/React UI retained from CI, not captured from the online app. Isolated APIs/local profile. No synthetic employer or AI response is visible in this selected pair. First image shows explicitly prepared demo preferences. Second replays unchanged real public Wolt source rows captured 1 Dec13:42:49Z; missing work arrangement remains unknown. No live listing availability promise.",
-          "processing": "None — original upstream PNG bytes unchanged.",
-          "review": "Inspected original full image with view_image. Clean product UI, no SMOKE employer/test tokens, no private contacts, no fake AI answer; mobile viewport screenshot remains naturally scrolled.",
-          "liveOriginCheckedAtUTC": "2026-12-02T18:56:05.533548+00:00",
-          "liveOriginHTTPStatus": 200,
-          "onlineRuntimeIdentity": "Unverified; /api/release is not available. Public origin frontend responds, but no signed-in browser capture or source-to-live hash binding was obtained.",
-          "data": "Explicit local demonstration search profile with no private account data.",
-          "deployedSourceEvidence": {
-            "checkedAtUTC": "2026-12-02T19:05:04.597130+00:00",
-            "latestObservedProductionWorkflow": {
-              "url": "https://github.com/Wonderself/Apptiv/actions/runs/46718903606",
-              "id": 46718903606,
-              "sourceSha": "12f42300952ed4337c788932320352ff5c97a8bb",
-              "conclusion": "success",
-              "createdAt": "2026-12-01T18:47:50Z"
-            },
-            "artifact": {
-              "id": 15525852703,
-              "name": "apptiv-release-proofs-20261201-cv-search-12f4230",
-              "sha256": "4c341497cbc64504333b7b0fab8f93ce865db895dc80c93216c3ba99951fb4e6",
-              "member": "release-proof.json"
-            },
-            "verifiedRelease": {
-              "kind": "APPTIV_VERIFIED_RELEASE",
-              "sourceSha": "12f42300952ed4337c788932320352ff5c97a8bb",
-              "verified": true,
-              "verifiedAt": "2026-12-01T18:51:53.893Z",
-              "imageId": "sha256:524288905534ac0d595899036c88afe5e2072c21a01c22e5b97bd5f0b97107c9",
-              "deploymentUuid": "ei3mbps40bqeq5nmmd9gzbmk",
-              "autoRollbackPerformed": false
-            },
-            "postReleaseQA": {
-              "kind": "APPTIV_POST_RELEASE_QA",
-              "ok": true,
-              "sourceSha": "12f42300952ed4337c788932320352ff5c97a8bb",
-              "verifiedAt": "2026-12-01T18:52:00.729Z"
-            },
-            "currentPublicHTTP": {
-              "url": "https://apptiv.flash-ai.pro/",
-              "status": 200,
-              "scripts": [
-                "/_next/static/chunks/rolldown-runtime-XKyaHtl9.js",
-                "/_next/static/chunks/framework-CZYbymlE.js",
-                "/_next/static/chunks/vinext-BOUSJgJR.js",
-                "/_next/static/chunks/index-rHOOxWYk.js"
-              ],
-              "readinessURL": "https://apptiv.flash-ai.pro/api/health/ready",
-              "readinessStatus": 200,
-              "readinessBody": {
-                "status": "ready"
-              }
-            },
-            "scope": "A successful retained controlled-release receipt verifies that exact source12f4230 was deployed Dec1, with post-release checks. No later controlled-production workflow was observed in the recent100runs checked Dec2. Public site and readiness still HTTP200. Public readiness exposes no current commit stamp, so this is a deployment-receipt binding plus current reachability, not a newly authenticated live runtime probe. Screenshots remain original isolated local QA of that deployed source with API fixtures; they are not live-origin screenshots."
+        "locales": {
+          "en": {
+            "src": "assets/v49-23/views/apptiv/en-1-thumb.webp",
+            "fullSrc": "assets/v49-23/views/apptiv/en-1.webp",
+            "width": 576,
+            "height": 360,
+            "fullWidth": 1440,
+            "fullHeight": 900,
+            "caption": "Candidate dashboard and daily priorities",
+            "alt": "APPTIV · Candidate dashboard and daily priorities · Desktop",
+            "translated": false
+          },
+          "fr": {
+            "src": "assets/v49-23/views/apptiv/fr-1-thumb.webp",
+            "fullSrc": "assets/v49-23/views/apptiv/fr-1.webp",
+            "width": 576,
+            "height": 360,
+            "fullWidth": 1440,
+            "fullHeight": 900,
+            "caption": "Tableau de bord candidat et priorités du jour",
+            "alt": "APPTIV · Tableau de bord candidat et priorités du jour · Ordinateur",
+            "translated": true
+          },
+          "he": {
+            "src": "assets/v49-23/views/apptiv/he-1-thumb.webp",
+            "fullSrc": "assets/v49-23/views/apptiv/he-1.webp",
+            "width": 576,
+            "height": 360,
+            "fullWidth": 1440,
+            "fullHeight": 900,
+            "caption": "לוח הבקרה של המועמד וסדר העדיפויות היומי",
+            "alt": "APPTIV · לוח הבקרה של המועמד וסדר העדיפויות היומי · מחשב",
+            "translated": true
           }
-        },
-        "selectionReason": "Cleanest available latest-source UI views: illustrates explicit search preferences and honest missing-data review without cluttered SMOKE fixture strings or fabricated provider output. Both are narrow mobile views; a new authorized live workspace capture would be better.",
-        "src": "assets/v49-19/screenshots/apptiv-search-preferences-20261201.png",
-        "fullSrc": "assets/v49-19/screenshots/apptiv-search-preferences-20261201.png",
-        "processing": {
-          "transform": "None — exact original PNG bytes",
-          "crop": false,
-          "resized": false,
-          "contentEdited": false,
-          "generatedUI": false
         }
       },
       {
-        "id": "apptiv-real-listing-replay-20261201",
-        "width": 390,
-        "height": 844,
-        "fullWidth": 390,
-        "fullHeight": 844,
-        "bytes": 61016,
-        "fullBytes": 61016,
-        "sha256": "079444decd8737a78a5bdae42947d62e3c7eca3deccb6c0becfa8799b643b86c",
-        "fullSha256": "079444decd8737a78a5bdae42947d62e3c7eca3deccb6c0becfa8799b643b86c",
+        "functionalRole": "workspace",
         "type": "actual-screenshot",
-        "functionalRole": "real-public-listing-replay",
-        "caption": {
-          "fr": "Examiner une offre · démonstration (01/12/2026)",
-          "en": "Review a listing · demonstration (1 Dec 2026)",
-          "he": "בדיקת משרה · הדגמה (1.12.2026)"
-        },
-        "alt": {
-          "fr": "APPTIV : annonce publique Wolt Supply Chain Planner, informations manquantes signalées et actions pour ouvrir la source ou préparer son ajout ; rejeu local de l’annonce originale.",
-          "en": "APPTIV: public Wolt Supply Chain Planner listing, missing information and actions to view the source or prepare import; local replay of the original listing.",
-          "he": "APPTIV: משרת Supply Chain Planner ציבורית של Wolt, מידע חסר ואפשרויות לפתיחת המקור או הכנה להוספה; שחזור מקומי של המודעה המקורית."
-        },
-        "source": {
-          "kind": "existing-github-actions-isolated-browser-fixture",
-          "repository": "Wonderself/Apptiv",
-          "repo": "Wonderself/Apptiv",
-          "commit": "12f42300952ed4337c788932320352ff5c97a8bb",
-          "branch": "main",
-          "version": "12f42300952ed4337c788932320352ff5c97a8bb",
-          "date": "2026-12-01",
-          "dateMeaning": "Workflow artifact created at 18:46:58Z; report observes screenshot scenario execution during 18:46:23–18:46:54Z. Individual screenshot timestamp not recorded.",
-          "language": "en",
-          "status": "latest-source-isolated-browser-demonstration",
-          "url": "https://apptiv.flash-ai.pro/workspace?lang=en&view=discover",
-          "route": "/workspace?lang=en&view=discover",
-          "captureBaseURL": "http://127.0.0.1:33405",
-          "captureOrigin": "Existing native upstream Chromium QA screenshot retrieved through the connected GitHub artifact API; no new browser capture or workflow run.",
-          "workflowRunId": 46717382125,
-          "workflowRunURL": "https://github.com/Wonderself/Apptiv/actions/runs/46717382125",
-          "workflowConclusion": "success",
-          "artifactId": 15526621668,
-          "artifactArchiveSHA256": "8def8830adfb1b73feae9a12809ad6242831e925106a4c6c303b4d399a819d3a",
-          "artifactArchivePath": "public-wolt-replay-mobile.png",
-          "captureScriptPath": "scripts/smoke-search-browser.mjs",
-          "captureScriptGitBlob": "e3de425e2b0f7450c5f4f068a840ee7d9e4b11a2",
-          "captureScriptURL": "https://github.com/Wonderself/Apptiv/blob/12f42300952ed4337c788932320352ff5c97a8bb/scripts/smoke-search-browser.mjs",
-          "reportPath": "artifact/report.json",
-          "reportSHA256": "3d5dd54ed72ae6d523b295fabffc1215de1061721b351f134f57a0569cc089d7",
-          "limitations": "Real latest-source Chromium/React UI retained from CI, not captured from the online app. Isolated APIs/local profile. No synthetic employer or AI response is visible in this selected pair. First image shows explicitly prepared demo preferences. Second replays unchanged real public Wolt source rows captured 1 Dec13:42:49Z; missing work arrangement remains unknown. No live listing availability promise.",
-          "processing": "None — original upstream PNG bytes unchanged.",
-          "review": "Inspected original full image with view_image. Clean product UI, no SMOKE employer/test tokens, no private contacts, no fake AI answer; mobile viewport screenshot remains naturally scrolled.",
-          "liveOriginCheckedAtUTC": "2026-12-02T18:56:05.533548+00:00",
-          "liveOriginHTTPStatus": 200,
-          "onlineRuntimeIdentity": "Unverified; /api/release is not available. Public origin frontend responds, but no signed-in browser capture or source-to-live hash binding was obtained.",
-          "data": "Unmodified excerpt of a real Wolt public snapshot, captured2026-12-01T13:42:49Z, rendered by the latest actual frontend using isolated backend fixtures.",
-          "deployedSourceEvidence": {
-            "checkedAtUTC": "2026-12-02T19:05:04.597130+00:00",
-            "latestObservedProductionWorkflow": {
-              "url": "https://github.com/Wonderself/Apptiv/actions/runs/46718903606",
-              "id": 46718903606,
-              "sourceSha": "12f42300952ed4337c788932320352ff5c97a8bb",
-              "conclusion": "success",
-              "createdAt": "2026-12-01T18:47:50Z"
-            },
-            "artifact": {
-              "id": 15525852703,
-              "name": "apptiv-release-proofs-20261201-cv-search-12f4230",
-              "sha256": "4c341497cbc64504333b7b0fab8f93ce865db895dc80c93216c3ba99951fb4e6",
-              "member": "release-proof.json"
-            },
-            "verifiedRelease": {
-              "kind": "APPTIV_VERIFIED_RELEASE",
-              "sourceSha": "12f42300952ed4337c788932320352ff5c97a8bb",
-              "verified": true,
-              "verifiedAt": "2026-12-01T18:51:53.893Z",
-              "imageId": "sha256:524288905534ac0d595899036c88afe5e2072c21a01c22e5b97bd5f0b97107c9",
-              "deploymentUuid": "ei3mbps40bqeq5nmmd9gzbmk",
-              "autoRollbackPerformed": false
-            },
-            "postReleaseQA": {
-              "kind": "APPTIV_POST_RELEASE_QA",
-              "ok": true,
-              "sourceSha": "12f42300952ed4337c788932320352ff5c97a8bb",
-              "verifiedAt": "2026-12-01T18:52:00.729Z"
-            },
-            "currentPublicHTTP": {
-              "url": "https://apptiv.flash-ai.pro/",
-              "status": 200,
-              "scripts": [
-                "/_next/static/chunks/rolldown-runtime-XKyaHtl9.js",
-                "/_next/static/chunks/framework-CZYbymlE.js",
-                "/_next/static/chunks/vinext-BOUSJgJR.js",
-                "/_next/static/chunks/index-rHOOxWYk.js"
-              ],
-              "readinessURL": "https://apptiv.flash-ai.pro/api/health/ready",
-              "readinessStatus": 200,
-              "readinessBody": {
-                "status": "ready"
-              }
-            },
-            "scope": "A successful retained controlled-release receipt verifies that exact source12f4230 was deployed Dec1, with post-release checks. No later controlled-production workflow was observed in the recent100runs checked Dec2. Public site and readiness still HTTP200. Public readiness exposes no current commit stamp, so this is a deployment-receipt binding plus current reachability, not a newly authenticated live runtime probe. Screenshots remain original isolated local QA of that deployed source with API fixtures; they are not live-origin screenshots."
+        "locales": {
+          "en": {
+            "src": "assets/v49-23/views/apptiv/en-2-thumb.webp",
+            "fullSrc": "assets/v49-23/views/apptiv/en-2.webp",
+            "width": 576,
+            "height": 360,
+            "fullWidth": 1440,
+            "fullHeight": 900,
+            "caption": "Personal opportunity tracker",
+            "alt": "APPTIV · Personal opportunity tracker · Desktop",
+            "translated": false
+          },
+          "fr": {
+            "src": "assets/v49-23/views/apptiv/fr-2-thumb.webp",
+            "fullSrc": "assets/v49-23/views/apptiv/fr-2.webp",
+            "width": 576,
+            "height": 360,
+            "fullWidth": 1440,
+            "fullHeight": 900,
+            "caption": "Suivi personnel des opportunités",
+            "alt": "APPTIV · Suivi personnel des opportunités · Ordinateur",
+            "translated": true
+          },
+          "he": {
+            "src": "assets/v49-23/views/apptiv/he-2-thumb.webp",
+            "fullSrc": "assets/v49-23/views/apptiv/he-2.webp",
+            "width": 576,
+            "height": 360,
+            "fullWidth": 1440,
+            "fullHeight": 900,
+            "caption": "מעקב אישי אחר הזדמנויות",
+            "alt": "APPTIV · מעקב אישי אחר הזדמנויות · מחשב",
+            "translated": true
           }
-        },
-        "selectionReason": "Cleanest available latest-source UI views: illustrates explicit search preferences and honest missing-data review without cluttered SMOKE fixture strings or fabricated provider output. Both are narrow mobile views; a new authorized live workspace capture would be better.",
-        "src": "assets/v49-19/screenshots/apptiv-real-listing-replay-20261201.png",
-        "fullSrc": "assets/v49-19/screenshots/apptiv-real-listing-replay-20261201.png",
-        "processing": {
-          "transform": "None — exact original PNG bytes",
-          "crop": false,
-          "resized": false,
-          "contentEdited": false,
-          "generatedUI": false
+        }
+      },
+      {
+        "functionalRole": "mobile",
+        "type": "actual-screenshot",
+        "locales": {
+          "en": {
+            "src": "assets/v49-23/views/apptiv/en-3-thumb.webp",
+            "fullSrc": "assets/v49-23/views/apptiv/en-3.webp",
+            "width": 185,
+            "height": 400,
+            "fullWidth": 390,
+            "fullHeight": 844,
+            "caption": "Daily job search on mobile",
+            "alt": "APPTIV · Daily job search on mobile · Mobile",
+            "translated": false
+          },
+          "fr": {
+            "src": "assets/v49-23/views/apptiv/fr-3-thumb.webp",
+            "fullSrc": "assets/v49-23/views/apptiv/fr-3.webp",
+            "width": 185,
+            "height": 400,
+            "fullWidth": 390,
+            "fullHeight": 844,
+            "caption": "Recherche d’emploi sur mobile",
+            "alt": "APPTIV · Recherche d’emploi sur mobile · Téléphone",
+            "translated": true
+          },
+          "he": {
+            "src": "assets/v49-23/views/apptiv/he-3-thumb.webp",
+            "fullSrc": "assets/v49-23/views/apptiv/he-3.webp",
+            "width": 185,
+            "height": 400,
+            "fullWidth": 390,
+            "fullHeight": 844,
+            "caption": "חיפוש עבודה בטלפון",
+            "alt": "APPTIV · חיפוש עבודה בטלפון · טלפון",
+            "translated": true
+          }
         }
       }
     ],
@@ -774,155 +552,120 @@ export const PROJECTS=Object.freeze([
     "access": "public-capture",
     "screenshots": [
       {
-        "id": "mmax-rankings-current",
-        "src": "assets/v49-19/screenshots/mmax-rankings-top-20261201.png",
-        "fullSrc": "assets/v49-19/screenshots/mmax-rankings-top-20261201.png",
-        "width": 1440,
-        "height": 1000,
-        "fullWidth": 1440,
-        "fullHeight": 1000,
-        "bytes": 85882,
-        "fullBytes": 85882,
-        "sha256": "a2737be4a33412ffffec32506b05f6c86c09a13be9781c457d56affac60f5bd6",
-        "fullSha256": "a2737be4a33412ffffec32506b05f6c86c09a13be9781c457d56affac60f5bd6",
+        "functionalRole": "workflow",
         "type": "actual-screenshot",
-        "functionalRole": "ufc-ranking-browser-and-current-categories",
-        "caption": {
-          "fr": "Classements UFC · aperçu (01/12/2026)",
-          "en": "UFC rankings · preview (1 Dec 2026)",
-          "he": "דירוגי UFC · תצוגה (1.12.2026)"
-        },
-        "alt": {
-          "fr": "MMAX : interface anglaise des classements UFC, choix de l’année et de la catégorie de poids, liste de combattants et portraits sourcés lorsqu’une fiche est disponible.",
-          "en": "MMAX: English UFC rankings interface, year and weight-category selection, fighter list and sourced portraits when a linked profile is available.",
-          "he": "MMAX: ממשק דירוגי UFC באנגלית, בחירת שנה וקטגוריית משקל, רשימת לוחמים ודיוקנאות עם מקור כשקיים פרופיל מקושר."
-        },
-        "source": {
-          "kind": "existing-qa-browser-capture-with-current-live-bundle-match",
-          "repo": "Wonderself/mma",
-          "repository": "Wonderself/mma",
-          "repositoryCommit": "1b7e418214fe691e2c058da1280406c99541e908",
-          "commit": "bf3bc4173cdde81d24a1618d7bf92c1423752789",
-          "commitMeaning": "Exact source of the compiled frontend served locally during the retained native browser capture. The deployed merge source b2ac548f has an identical entry bundle, verified from the public origin on Dec2. This is not a new live-origin screenshot.",
-          "date": "2026-12-01",
-          "capturedDuringUTC": {
-            "startedAt": "2026-12-01T18:41:29.307Z",
-            "completedAt": "2026-12-01T18:44:02.940Z"
+        "locales": {
+          "en": {
+            "src": "assets/v49-23/views/mmax/en-1-thumb.webp",
+            "fullSrc": "assets/v49-23/views/mmax/en-1.webp",
+            "width": 576,
+            "height": 360,
+            "fullWidth": 1440,
+            "fullHeight": 900,
+            "caption": "Fight card and athlete matchups",
+            "alt": "MMAX · Fight card and athlete matchups · Desktop",
+            "translated": true
           },
-          "status": "local-current-frontend-with-real-public-api",
-          "url": "https://mmax.flash-ai.pro/",
-          "version": "MMAX web58; entry-12e3752390dc5c6f5d99619cd1b43493.js",
-          "runtimeVersion": "entry-12e3752390dc5c6f5d99619cd1b43493.js",
-          "bundleSHA256": "58248efeef3d8a613055a27b71137d5eeaca702c84132489b85166c221cefc1f",
-          "currentOnlineCheck": {
-            "url": "https://mmax.flash-ai.pro/_expo/static/js/web/entry-12e3752390dc5c6f5d99619cd1b43493.js",
-            "status": 200,
-            "bytes": 3482924,
-            "sha256": "58248efeef3d8a613055a27b71137d5eeaca702c84132489b85166c221cefc1f",
-            "checkedAtUTC": "2026-12-02T18:57:04.924294+00:00"
+          "fr": {
+            "src": "assets/v49-23/views/mmax/fr-1-thumb.webp",
+            "fullSrc": "assets/v49-23/views/mmax/fr-1.webp",
+            "width": 576,
+            "height": 360,
+            "fullWidth": 1440,
+            "fullHeight": 900,
+            "caption": "Carte des combats et affiches par catégorie",
+            "alt": "MMAX · Carte des combats et affiches par catégorie · Ordinateur",
+            "translated": true
           },
-          "deployedSourceCommit": "b2ac548f37826ea12cf99d968c669f5cf4cfcc04",
-          "captureOrigin": "Existing upstream read-only native-browser QA of the exact compiled current frontend with real public API data. No reconstructed interface, new browser, source mutation, fixture data or screenshot editing.",
-          "transport": "Anonymous. Frontend files served locally under the simulated product origin; real public API GET/HEAD reads only. No private sessions, production writes or Auth.",
-          "browser": "Upstream Chromium/Playwright native browser; no new browser capture in this portfolio update.",
-          "evidence": "https://github.com/Wonderself/mma/blob/1b7e418214fe691e2c058da1280406c99541e908/docs/qa/visual-refresh-2026-12-01/gallery/README.md",
-          "limitations": "The overall gallery retains FAIL_OR_INCOMPLETE because other pages encountered provider/Mapbox telemetry guards. These two selected cases have no provider failures or page errors. The captures are original Dec1 QA, not newly taken on Dec2. Sports values are displayed product data, not independently verified facts.",
-          "language": "en",
-          "sourcePath": "docs/qa/visual-refresh-2026-12-01/gallery/selected-captures/1440-en-rankings-top.png",
-          "route": "/rankings",
-          "routeIsTemplate": false,
-          "viewport": {
-            "width": 1440,
-            "height": 1000,
-            "deviceScaleFactor": 1
-          },
-          "case": "1440-en-rankings",
-          "selectedCaseStatus": "PASS_VISUAL_READ_ONLY_LOCAL_CLIENT",
-          "selectedCaseProviderFailures": [],
-          "selectedCasePageErrors": []
-        },
-        "processing": {
-          "transform": "None — exact original PNG bytes",
-          "crop": false,
-          "resized": false,
-          "contentEdited": false,
-          "generatedUI": false
+          "he": {
+            "src": "assets/v49-23/views/mmax/he-1-thumb.webp",
+            "fullSrc": "assets/v49-23/views/mmax/he-1.webp",
+            "width": 576,
+            "height": 360,
+            "fullWidth": 1440,
+            "fullHeight": 900,
+            "caption": "כרטיס הקרבות והמפגשים בין הלוחמים",
+            "alt": "MMAX · כרטיס הקרבות והמפגשים בין הלוחמים · מחשב",
+            "translated": true
+          }
         }
       },
       {
-        "id": "mmax-fighter-mobile-current",
-        "src": "assets/v49-19/screenshots/mmax-fighter-mobile-20261201.png",
-        "fullSrc": "assets/v49-19/screenshots/mmax-fighter-mobile-20261201.png",
-        "width": 320,
-        "height": 844,
-        "fullWidth": 320,
-        "fullHeight": 844,
-        "bytes": 42704,
-        "fullBytes": 42704,
-        "sha256": "5f0b0391cb1011e770cb17d452cfab7e46b5ad6815c3948cf1ab254474662c83",
-        "fullSha256": "5f0b0391cb1011e770cb17d452cfab7e46b5ad6815c3948cf1ab254474662c83",
+        "functionalRole": "workspace",
         "type": "actual-screenshot",
-        "functionalRole": "mobile-public-fighter-profile-and-source-credit",
-        "caption": {
-          "fr": "Fiche combattant mobile · aperçu (01/12/2026)",
-          "en": "Mobile fighter profile · preview (1 Dec 2026)",
-          "he": "פרופיל לוחם בנייד · תצוגה (1.12.2026)"
-        },
-        "alt": {
-          "fr": "MMAX : fiche mobile d’Ilia Topuria en français, en-tête complet, portrait chargé crédité à ESPN, catégorie et palmarès affichés par le produit.",
-          "en": "MMAX: French mobile Ilia Topuria profile, complete header, loaded portrait credited to ESPN, division and record displayed by the product.",
-          "he": "MMAX: פרופיל איליה טופוריה בצרפתית בנייד, כותרת מלאה, דיוקן טעון עם קרדיט ל־ESPN, קטגוריה ומאזן שמציג המוצר."
-        },
-        "source": {
-          "kind": "existing-qa-browser-capture-with-current-live-bundle-match",
-          "repo": "Wonderself/mma",
-          "repository": "Wonderself/mma",
-          "repositoryCommit": "1b7e418214fe691e2c058da1280406c99541e908",
-          "commit": "bf3bc4173cdde81d24a1618d7bf92c1423752789",
-          "commitMeaning": "Exact source of the compiled frontend served locally during the retained native browser capture. The deployed merge source b2ac548f has an identical entry bundle, verified from the public origin on Dec2. This is not a new live-origin screenshot.",
-          "date": "2026-12-01",
-          "capturedDuringUTC": {
-            "startedAt": "2026-12-01T18:41:29.307Z",
-            "completedAt": "2026-12-01T18:44:02.940Z"
+        "locales": {
+          "en": {
+            "src": "assets/v49-23/views/mmax/en-2-thumb.webp",
+            "fullSrc": "assets/v49-23/views/mmax/en-2.webp",
+            "width": 576,
+            "height": 360,
+            "fullWidth": 1440,
+            "fullHeight": 900,
+            "caption": "Member profile and saved posts",
+            "alt": "MMAX · Member profile and saved posts · Desktop",
+            "translated": false
           },
-          "status": "local-current-frontend-with-real-public-api",
-          "url": "https://mmax.flash-ai.pro/",
-          "version": "MMAX web58; entry-12e3752390dc5c6f5d99619cd1b43493.js",
-          "runtimeVersion": "entry-12e3752390dc5c6f5d99619cd1b43493.js",
-          "bundleSHA256": "58248efeef3d8a613055a27b71137d5eeaca702c84132489b85166c221cefc1f",
-          "currentOnlineCheck": {
-            "url": "https://mmax.flash-ai.pro/_expo/static/js/web/entry-12e3752390dc5c6f5d99619cd1b43493.js",
-            "status": 200,
-            "bytes": 3482924,
-            "sha256": "58248efeef3d8a613055a27b71137d5eeaca702c84132489b85166c221cefc1f",
-            "checkedAtUTC": "2026-12-02T18:57:04.924294+00:00"
+          "fr": {
+            "src": "assets/v49-23/views/mmax/fr-2-thumb.webp",
+            "fullSrc": "assets/v49-23/views/mmax/fr-2.webp",
+            "width": 576,
+            "height": 360,
+            "fullWidth": 1440,
+            "fullHeight": 900,
+            "caption": "Profil membre et publications enregistrées",
+            "alt": "MMAX · Profil membre et publications enregistrées · Ordinateur",
+            "translated": false
           },
-          "deployedSourceCommit": "b2ac548f37826ea12cf99d968c669f5cf4cfcc04",
-          "captureOrigin": "Existing upstream read-only native-browser QA of the exact compiled current frontend with real public API data. No reconstructed interface, new browser, source mutation, fixture data or screenshot editing.",
-          "transport": "Anonymous. Frontend files served locally under the simulated product origin; real public API GET/HEAD reads only. No private sessions, production writes or Auth.",
-          "browser": "Upstream Chromium/Playwright native browser; no new browser capture in this portfolio update.",
-          "evidence": "https://github.com/Wonderself/mma/blob/1b7e418214fe691e2c058da1280406c99541e908/docs/qa/visual-refresh-2026-12-01/gallery/README.md",
-          "limitations": "The overall gallery retains FAIL_OR_INCOMPLETE because other pages encountered provider/Mapbox telemetry guards. These two selected cases have no provider failures or page errors. The captures are original Dec1 QA, not newly taken on Dec2. Sports values are displayed product data, not independently verified facts.",
-          "language": "fr",
-          "sourcePath": "docs/qa/visual-refresh-2026-12-01/gallery/selected-captures/320-fr-fighter-top.png",
-          "route": "/fighter/[id]",
-          "routeIsTemplate": true,
-          "viewport": {
-            "width": 320,
-            "height": 844,
-            "deviceScaleFactor": 1
+          "he": {
+            "src": "assets/v49-23/views/mmax/he-2-thumb.webp",
+            "fullSrc": "assets/v49-23/views/mmax/he-2.webp",
+            "width": 576,
+            "height": 360,
+            "fullWidth": 1440,
+            "fullHeight": 900,
+            "caption": "פרופיל החבר והפוסטים שנשמרו",
+            "alt": "MMAX · פרופיל החבר והפוסטים שנשמרו · מחשב",
+            "translated": true
+          }
+        }
+      },
+      {
+        "functionalRole": "mobile",
+        "type": "actual-screenshot",
+        "locales": {
+          "en": {
+            "src": "assets/v49-23/views/mmax/en-3-thumb.webp",
+            "fullSrc": "assets/v49-23/views/mmax/en-3.webp",
+            "width": 185,
+            "height": 400,
+            "fullWidth": 390,
+            "fullHeight": 844,
+            "caption": "Upcoming MMA events on mobile",
+            "alt": "MMAX · Upcoming MMA events on mobile · Mobile",
+            "translated": false
           },
-          "case": "320-fr-fighter",
-          "selectedCaseStatus": "PASS_VISUAL_READ_ONLY_LOCAL_CLIENT",
-          "selectedCaseProviderFailures": [],
-          "selectedCasePageErrors": []
-        },
-        "processing": {
-          "transform": "None — exact original PNG bytes",
-          "crop": false,
-          "resized": false,
-          "contentEdited": false,
-          "generatedUI": false
+          "fr": {
+            "src": "assets/v49-23/views/mmax/fr-3-thumb.webp",
+            "fullSrc": "assets/v49-23/views/mmax/fr-3.webp",
+            "width": 185,
+            "height": 400,
+            "fullWidth": 390,
+            "fullHeight": 844,
+            "caption": "Calendrier des événements MMA sur mobile",
+            "alt": "MMAX · Calendrier des événements MMA sur mobile · Téléphone",
+            "translated": false
+          },
+          "he": {
+            "src": "assets/v49-23/views/mmax/he-3-thumb.webp",
+            "fullSrc": "assets/v49-23/views/mmax/he-3.webp",
+            "width": 185,
+            "height": 400,
+            "fullWidth": 390,
+            "fullHeight": 844,
+            "caption": "לוח אירועי MMA בטלפון",
+            "alt": "MMAX · לוח אירועי MMA בטלפון · טלפון",
+            "translated": true
+          }
         }
       }
     ],
@@ -953,54 +696,121 @@ export const PROJECTS=Object.freeze([
     "demoAvailable": false,
     "screenshots": [
       {
-        "id": "kodkod-home",
-        "src": "assets/v48/screenshots/kodkod-home-preview.webp",
-        "width": 600,
-        "height": 375,
-        "fullSrc": "assets/v48/screenshots/kodkod-home.jpg",
-        "fullWidth": 1200,
-        "fullHeight": 750,
+        "functionalRole": "workflow",
         "type": "actual-screenshot",
-        "functionalRole": "driving-theory-game-home-and-personal-garage",
-        "caption": {
-          "fr": "Accueil du jeu · interface en français",
-          "en": "Game home · French interface",
-          "he": "מסך הבית של המשחק · ממשק בצרפתית"
-        },
-        "alt": {
-          "fr": "Écran d’accueil de Kodkod : New York de nuit, avatar illustré, voiture turquoise et bouton pour lancer une série de questions.",
-          "en": "Kodkod home screen: New York at night, illustrated avatar, turquoise car and a button to start a set of questions.",
-          "he": "מסך הבית של Kodkod: ניו יורק בלילה, דמות מאוירת, מכונית טורקיז וכפתור להתחלת סדרת שאלות."
-        },
-        "source": {
-          "kind": "sites-production-deployment-capture",
-          "url": "https://tete-au-volant.smadja99.chatgpt.site/",
-          "route": "/",
-          "status": "production",
-          "date": "2026-11-29T21:02:29.355763+00:00",
-          "dateKind": "Deployment completion timestamp; exact screenshot capture time not exposed by Sites.",
-          "commit": "fea720323afae8acae1996f8fd4e656758515b00",
-          "version": "Kodkod V13",
-          "language": "fr",
-          "viewport": {
-            "width": 1200,
-            "height": 750
+        "locales": {
+          "en": {
+            "src": "assets/v49-23/views/kodkod/en-1-thumb.webp",
+            "fullSrc": "assets/v49-23/views/kodkod/en-1.webp",
+            "width": 576,
+            "height": 360,
+            "fullWidth": 1280,
+            "fullHeight": 800,
+            "caption": "Driving theory practice",
+            "alt": "Kodkod · Driving theory practice · Desktop",
+            "translated": false
           },
-          "evidence": "assets/v48/screenshots/KODKOD-PROVENANCE.json#kodkod-home",
-          "captureOrigin": "Native Sites deployment screenshot returned by the completed V13 publication.",
-          "captureAsset": "sediment://file_000000003c888212b4dcd68f674ee15f",
-          "session": "Session details are not exposed by Sites. Image visually reviewed: illustrated default face; no player photo, personal identity or account details visible.",
-          "originalDimensions": [
-            1200,
-            750
-          ],
-          "originalSHA256": "d9a0384a07a23c8e111b74db00ccbcada77ea43f5928204abddb93d05490690f",
-          "transform": "Full JPEG copied byte for byte. Preview resized to600×375 and encoded as WebP quality60 from the same JPEG; no crop, overlay or editorial content change."
-        },
-        "sha256": "2b149e9a6a422ef36f1dc93e6873e4d8de6a2381708ec316b2753e4bac6d096a",
-        "fullSha256": "d9a0384a07a23c8e111b74db00ccbcada77ea43f5928204abddb93d05490690f",
-        "bytes": 19004,
-        "fullBytes": 123260
+          "fr": {
+            "src": "assets/v49-23/views/kodkod/fr-1-thumb.webp",
+            "fullSrc": "assets/v49-23/views/kodkod/fr-1.webp",
+            "width": 576,
+            "height": 360,
+            "fullWidth": 1280,
+            "fullHeight": 800,
+            "caption": "Entraînement au code de la route",
+            "alt": "Kodkod · Entraînement au code de la route · Ordinateur",
+            "translated": false
+          },
+          "he": {
+            "src": "assets/v49-23/views/kodkod/he-1-thumb.webp",
+            "fullSrc": "assets/v49-23/views/kodkod/he-1.webp",
+            "width": 576,
+            "height": 360,
+            "fullWidth": 1280,
+            "fullHeight": 800,
+            "caption": "תרגול תאוריה בנהיגה",
+            "alt": "Kodkod · תרגול תאוריה בנהיגה · מחשב",
+            "translated": false
+          }
+        }
+      },
+      {
+        "functionalRole": "workspace",
+        "type": "actual-screenshot",
+        "locales": {
+          "en": {
+            "src": "assets/v49-23/views/kodkod/en-2-thumb.webp",
+            "fullSrc": "assets/v49-23/views/kodkod/en-2.webp",
+            "width": 576,
+            "height": 360,
+            "fullWidth": 1280,
+            "fullHeight": 800,
+            "caption": "My garage and unlocked cars",
+            "alt": "Kodkod · My garage and unlocked cars · Desktop",
+            "translated": false
+          },
+          "fr": {
+            "src": "assets/v49-23/views/kodkod/fr-2-thumb.webp",
+            "fullSrc": "assets/v49-23/views/kodkod/fr-2.webp",
+            "width": 576,
+            "height": 360,
+            "fullWidth": 1280,
+            "fullHeight": 800,
+            "caption": "Mon garage et mes véhicules débloqués",
+            "alt": "Kodkod · Mon garage et mes véhicules débloqués · Ordinateur",
+            "translated": false
+          },
+          "he": {
+            "src": "assets/v49-23/views/kodkod/he-2-thumb.webp",
+            "fullSrc": "assets/v49-23/views/kodkod/he-2.webp",
+            "width": 576,
+            "height": 360,
+            "fullWidth": 1280,
+            "fullHeight": 800,
+            "caption": "המוסך שלי וכלי הרכב שפתחתי",
+            "alt": "Kodkod · המוסך שלי וכלי הרכב שפתחתי · מחשב",
+            "translated": false
+          }
+        }
+      },
+      {
+        "functionalRole": "mobile",
+        "type": "actual-screenshot",
+        "locales": {
+          "en": {
+            "src": "assets/v49-23/views/kodkod/en-3-thumb.webp",
+            "fullSrc": "assets/v49-23/views/kodkod/en-3.webp",
+            "width": 185,
+            "height": 400,
+            "fullWidth": 390,
+            "fullHeight": 844,
+            "caption": "A driving question on mobile",
+            "alt": "Kodkod · A driving question on mobile · Mobile",
+            "translated": false
+          },
+          "fr": {
+            "src": "assets/v49-23/views/kodkod/fr-3-thumb.webp",
+            "fullSrc": "assets/v49-23/views/kodkod/fr-3.webp",
+            "width": 185,
+            "height": 400,
+            "fullWidth": 390,
+            "fullHeight": 844,
+            "caption": "Une question de conduite sur mobile",
+            "alt": "Kodkod · Une question de conduite sur mobile · Téléphone",
+            "translated": false
+          },
+          "he": {
+            "src": "assets/v49-23/views/kodkod/he-3-thumb.webp",
+            "fullSrc": "assets/v49-23/views/kodkod/he-3.webp",
+            "width": 185,
+            "height": 400,
+            "fullWidth": 390,
+            "fullHeight": 844,
+            "caption": "שאלת תאוריה בטלפון",
+            "alt": "Kodkod · שאלת תאוריה בטלפון · טלפון",
+            "translated": false
+          }
+        }
       }
     ],
     "screenshotsState": "verified-pair",
@@ -1024,149 +834,120 @@ export const PROJECTS=Object.freeze([
     "access": "public-game",
     "screenshots": [
       {
-        "id": "trapeze-menu-20261201",
-        "src": "assets/v49-17/screenshots/trapeze-menu-20261201.png",
-        "fullSrc": "assets/v49-17/screenshots/trapeze-menu-20261201.png",
-        "width": 1280,
-        "height": 800,
-        "fullWidth": 1280,
-        "fullHeight": 800,
-        "bytes": 935956,
-        "fullBytes": 935956,
-        "sha256": "592222d2c855810fe6d9bc90b47285cbf4572e9d918b201d5387c33dcf3c5204",
-        "fullSha256": "592222d2c855810fe6d9bc90b47285cbf4572e9d918b201d5387c33dcf3c5204",
+        "functionalRole": "workflow",
         "type": "actual-screenshot",
-        "functionalRole": "game-home-and-native-pixel-character-selection",
-        "caption": {
-          "fr": "Accueil · personnages Pixel14 (01/12/2026)",
-          "en": "Home · Pixel14 characters (1 Dec 2026)",
-          "he": "דף הבית · דמויות Pixel14 (1.12.2026)"
-        },
-        "alt": {
-          "fr": "Trapeze Stars : accueil 3D de la marina, Marc et Claire en personnages pixelisés, choix du spectacle et bouton Play.",
-          "en": "Trapeze Stars: 3D marina home with pixel characters Marc and Claire, show selection and the Play button.",
-          "he": "Trapeze Stars: מסך פתיחה במרינה בתלת־ממד, מארק וקלייר כדמויות פיקסל, בחירת מופע וכפתור Play."
-        },
-        "source": {
-          "kind": "existing-github-actions-artifact",
-          "repo": "Wonderself/trapeze",
-          "repository": "Wonderself/trapeze",
-          "commit": "580875310d2a68058bcc82d0f3256f4c62b951cd",
-          "branch": "main",
-          "date": "2026-12-01",
-          "runId": 46715619454,
-          "runConclusion": "success",
-          "artifactId": 15525226824,
-          "artifactName": "trapeze-visual-audit-site",
-          "artifactCreatedAt": "2026-12-01T18:45:11Z",
-          "artifactSHA256": "bc24e09ef8b5d124553e2b833cbc23cbbebf6e1cd40002e2140d680d531a32cb",
-          "url": "https://wonderself.github.io/trapeze/",
-          "captureOrigin": "Existing upstream CI screenshots of the actual built application, with native-input checks. Downloaded and visually inspected for this portfolio update; no new browser, capture, workflow run or gameplay.",
-          "runtimeVersion": "assets/index-CPqcS6U_.js",
-          "bundleSHA256": "b953266ae0acd47d29282bf384acde56f807f9f23b33a5448726904911780995",
-          "liveBundleVerified": {
-            "url": "https://wonderself.github.io/trapeze/assets/index-CPqcS6U_.js",
-            "status": 200,
-            "bytes": 55858,
-            "sha256": "b953266ae0acd47d29282bf384acde56f807f9f23b33a5448726904911780995",
-            "date": "2026-12-01",
-            "note": "Current public JS bytes equal bundle hash in both retained capture reports; this is a bounded HTTP identity check, not new browser QA."
+        "locales": {
+          "en": {
+            "src": "assets/v49-23/views/trapeze/en-1-thumb.webp",
+            "fullSrc": "assets/v49-23/views/trapeze/en-1.webp",
+            "width": 576,
+            "height": 360,
+            "fullWidth": 1280,
+            "fullHeight": 800,
+            "caption": "Above the circus ring",
+            "alt": "Trapeze Stars · Above the circus ring · Desktop",
+            "translated": false
           },
-          "version": "Pixel14; assets/index-CPqcS6U_.js",
-          "language": "en",
-          "runUrl": "https://github.com/Wonderself/trapeze/actions/runs/46715619454",
-          "route": "/",
-          "status": "current-upstream-ci-build-with-live-bundle-match",
-          "browser": "Upstream CI native-input browser capture; no new portfolio browser run.",
-          "member": "pages/menu-marina-1280x800.png",
-          "evidence": "https://github.com/Wonderself/trapeze/actions/runs/46715619454 · pages/site-smoke.json; PASS",
-          "viewport": {
-            "width": 1280,
-            "height": 800,
-            "deviceScaleFactor": 1
+          "fr": {
+            "src": "assets/v49-23/views/trapeze/fr-1-thumb.webp",
+            "fullSrc": "assets/v49-23/views/trapeze/fr-1.webp",
+            "width": 576,
+            "height": 360,
+            "fullWidth": 1280,
+            "fullHeight": 800,
+            "caption": "Au-dessus de la piste",
+            "alt": "Trapeze Stars · Au-dessus de la piste · Ordinateur",
+            "translated": true
           },
-          "limitations": "Fixed-step CI rendering and native inputs do not establish human gameplay or physical-device frame rate."
-        },
-        "processing": {
-          "transform": "None — exact original PNG bytes",
-          "crop": false,
-          "resized": false,
-          "contentEdited": false,
-          "generatedUI": false
+          "he": {
+            "src": "assets/v49-23/views/trapeze/he-1-thumb.webp",
+            "fullSrc": "assets/v49-23/views/trapeze/he-1.webp",
+            "width": 576,
+            "height": 360,
+            "fullWidth": 1280,
+            "fullHeight": 800,
+            "caption": "מעל זירת הקרקס",
+            "alt": "Trapeze Stars · מעל זירת הקרקס · מחשב",
+            "translated": true
+          }
         }
       },
       {
-        "id": "trapeze-game-desktop-20261201",
-        "src": "assets/v49-19/screenshots/trapeze-game-desktop-20261201.png",
-        "fullSrc": "assets/v49-19/screenshots/trapeze-game-desktop-20261201.png",
-        "width": 1280,
-        "height": 720,
-        "fullWidth": 1280,
-        "fullHeight": 720,
-        "bytes": 741083,
-        "fullBytes": 741083,
-        "sha256": "648a5af177d574eca9fae2f5569ac6a90941388688e46cfe578b68037a67e9f9",
-        "fullSha256": "648a5af177d574eca9fae2f5569ac6a90941388688e46cfe578b68037a67e9f9",
+        "functionalRole": "workspace",
         "type": "actual-screenshot",
-        "functionalRole": "gameplay-native-pixel-character-desktop",
-        "caption": {
-          "fr": "Partie · personnage pixelisé et figures (01/12/2026)",
-          "en": "Gameplay · pixel character and aerial moves (1 Dec 2026)",
-          "he": "משחק · דמות פיקסל ותרגילים באוויר (1.12.2026)"
-        },
-        "alt": {
-          "fr": "Trapeze Stars : Claire pixelisée en plein saut au-dessus de la marina, avec les petites commandes de figures sur ordinateur et le pélican du jeu.",
-          "en": "Trapeze Stars: pixel character Claire mid-flight above the marina, with compact desktop aerial-move controls and the game’s pelican.",
-          "he": "Trapeze Stars: קלייר כדמות פיקסל באמצע קפיצה מעל המרינה, עם פקדי תרגילים קטנים למחשב והשקנאי של המשחק."
-        },
-        "source": {
-          "kind": "existing-github-actions-artifact",
-          "repo": "Wonderself/trapeze",
-          "repository": "Wonderself/trapeze",
-          "commit": "580875310d2a68058bcc82d0f3256f4c62b951cd",
-          "branch": "main",
-          "date": "2026-12-01",
-          "runId": 46715619454,
-          "runConclusion": "success",
-          "artifactId": 15525226824,
-          "artifactName": "trapeze-visual-audit-site",
-          "artifactCreatedAt": "2026-12-01T18:45:11Z",
-          "artifactSHA256": "bc24e09ef8b5d124553e2b833cbc23cbbebf6e1cd40002e2140d680d531a32cb",
-          "url": "https://wonderself.github.io/trapeze/",
-          "captureOrigin": "Existing upstream CI screenshots of the actual built application, with native-input checks. Downloaded and visually inspected for this portfolio update; no new browser, capture, workflow run or gameplay.",
-          "runtimeVersion": "assets/index-CPqcS6U_.js",
-          "bundleSHA256": "b953266ae0acd47d29282bf384acde56f807f9f23b33a5448726904911780995",
-          "liveBundleVerified": {
-            "url": "https://wonderself.github.io/trapeze/assets/index-CPqcS6U_.js",
-            "status": 200,
-            "bytes": 55858,
-            "sha256": "b953266ae0acd47d29282bf384acde56f807f9f23b33a5448726904911780995",
-            "date": "2026-12-02",
-            "note": "Current public JS bytes equal bundle hash in both retained capture reports; this is a bounded HTTP identity check, not new browser QA."
+        "locales": {
+          "en": {
+            "src": "assets/v49-23/views/trapeze/en-2-thumb.webp",
+            "fullSrc": "assets/v49-23/views/trapeze/en-2.webp",
+            "width": 576,
+            "height": 360,
+            "fullWidth": 1280,
+            "fullHeight": 800,
+            "caption": "My unlocked levels",
+            "alt": "Trapeze Stars · My unlocked levels · Desktop",
+            "translated": false
           },
-          "version": "Pixel14; assets/index-CPqcS6U_.js",
-          "language": "en",
-          "runUrl": "https://github.com/Wonderself/trapeze/actions/runs/46715619454",
-          "route": "/",
-          "status": "current-upstream-ci-build-with-live-bundle-match",
-          "browser": "Upstream CI native-input browser capture; no new portfolio browser run.",
-          "member": "pages/figures-active-1280x720.png",
-          "evidence": "https://github.com/Wonderself/trapeze/actions/runs/46715619454 · pages/site-smoke.json; PASS, failures0, bundle verified. Original artifact member preserves full desktop game frame.",
-          "viewport": {
-            "width": 1280,
-            "height": 720,
-            "deviceScaleFactor": 1
+          "fr": {
+            "src": "assets/v49-23/views/trapeze/fr-2-thumb.webp",
+            "fullSrc": "assets/v49-23/views/trapeze/fr-2.webp",
+            "width": 576,
+            "height": 360,
+            "fullWidth": 1280,
+            "fullHeight": 800,
+            "caption": "Mes niveaux débloqués",
+            "alt": "Trapeze Stars · Mes niveaux débloqués · Ordinateur",
+            "translated": true
           },
-          "limitations": "Fixed-step CI rendering and native inputs do not establish human gameplay or physical-device frame rate.",
-          "httpRevalidatedAt": "2026-12-02",
-          "qualityReview": "Original PNG visually inspected on 2 Dec: complete Pixel14 desktop scene, visible character and environment, compact HUD. Selected over the previous touch landscape image because its large touch buttons obscured the scene."
-        },
-        "processing": {
-          "transform": "None — exact original native PNG bytes",
-          "crop": false,
-          "resized": false,
-          "contentEdited": false,
-          "generatedUI": false
+          "he": {
+            "src": "assets/v49-23/views/trapeze/he-2-thumb.webp",
+            "fullSrc": "assets/v49-23/views/trapeze/he-2.webp",
+            "width": 576,
+            "height": 360,
+            "fullWidth": 1280,
+            "fullHeight": 800,
+            "caption": "השלבים שפתחתי",
+            "alt": "Trapeze Stars · השלבים שפתחתי · מחשב",
+            "translated": true
+          }
+        }
+      },
+      {
+        "functionalRole": "mobile",
+        "type": "actual-screenshot",
+        "locales": {
+          "en": {
+            "src": "assets/v49-23/views/trapeze/en-3-thumb.webp",
+            "fullSrc": "assets/v49-23/views/trapeze/en-3.webp",
+            "width": 185,
+            "height": 400,
+            "fullWidth": 390,
+            "fullHeight": 844,
+            "caption": "Swinging through the jungle",
+            "alt": "Trapeze Stars · Swinging through the jungle · Mobile",
+            "translated": false
+          },
+          "fr": {
+            "src": "assets/v49-23/views/trapeze/fr-3-thumb.webp",
+            "fullSrc": "assets/v49-23/views/trapeze/fr-3.webp",
+            "width": 185,
+            "height": 400,
+            "fullWidth": 390,
+            "fullHeight": 844,
+            "caption": "Envol dans la jungle",
+            "alt": "Trapeze Stars · Envol dans la jungle · Téléphone",
+            "translated": true
+          },
+          "he": {
+            "src": "assets/v49-23/views/trapeze/he-3-thumb.webp",
+            "fullSrc": "assets/v49-23/views/trapeze/he-3.webp",
+            "width": 185,
+            "height": 400,
+            "fullWidth": 390,
+            "fullHeight": 844,
+            "caption": "תנופה בג׳ונגל",
+            "alt": "Trapeze Stars · תנופה בג׳ונגל · טלפון",
+            "translated": true
+          }
         }
       }
     ],
@@ -1189,53 +970,120 @@ export const PROJECTS=Object.freeze([
     "access": "restricted-site",
     "screenshots": [
       {
-        "id": "batailles-home",
-        "src": "assets/v49-12/games/batailles-native-v25.jpg",
-        "fullSrc": "assets/v49-12/games/batailles-native-v25.jpg",
-        "width": 1200,
-        "height": 750,
-        "fullWidth": 1200,
-        "fullHeight": 750,
-        "bytes": 106520,
-        "fullBytes": 106520,
-        "sha256": "8e236ff28aa45f9ec068af2d4e43172675f4b7ab8a0dbd7acc9e77e8ca6a4ba8",
-        "fullSha256": "8e236ff28aa45f9ec068af2d4e43172675f4b7ab8a0dbd7acc9e77e8ca6a4ba8",
+        "functionalRole": "workflow",
         "type": "actual-screenshot",
-        "functionalRole": "historical-battle-selection",
-        "caption": {
-          "fr": "Accueil · V25 · interface en anglais",
-          "en": "Home · V25 · English interface",
-          "he": "מסך הבית · V25 · ממשק באנגלית"
-        },
-        "alt": {
-          "fr": "100 Battles in History : accueil de la version 25 en anglais, avec Waterloo et la Normandie, les actions Jouer et Lire l’histoire, et la navigation vers le musée.",
-          "en": "100 Battles in History: version 25 home in English, with Waterloo and Normandy, Play and Read the story actions, and museum navigation.",
-          "he": "100 Battles in History: מסך הבית של גרסה 25 באנגלית, עם ווטרלו ונורמנדי, פעולות משחק וקריאת הסיפור וניווט למוזיאון."
-        },
-        "source": {
-          "siteId": "appgprj_6b0da3326df8819182bbca0aeb2900df",
-          "commit": "282722ea9598f1549cf8213fea5b0676db0577e3",
-          "version": 25,
-          "versionId": "appgprj_6b0da3326df8819182bbca0aeb2900df~appgver_efc3ea1d9ab88191bcd86d999833a4a4",
-          "deploymentId": "appgdep_6b0ee6f490248191a5d91741f5b5629b",
-          "status": "succeeded",
-          "access": "custom",
-          "kind": "sites-native-publication-screenshot",
-          "url": "https://eternal-odyssey-game.smadja99.chatgpt.site",
-          "date": "2026-12-01T15:25:52.986159+00:00",
-          "dateMeaning": "Native deployment updated_at; exact capture instant is not exposed.",
-          "language": "en",
-          "captureAsset": "sediment://file_00000000fef081f89a9c4a392cbb2dcf",
-          "captureOrigin": "Original automatic Sites publication screenshot, downloaded unchanged. No generated interface or fixture injection.",
-          "evidence": "assets/v49-12/games/GAMES.json#eternal-jew",
-          "originalDimensions": [
-            1200,
-            750
-          ],
-          "originalSHA256": "8e236ff28aa45f9ec068af2d4e43172675f4b7ab8a0dbd7acc9e77e8ca6a4ba8",
-          "crop": null,
-          "transform": "None. Original JPEG bytes copied unchanged; preview and fullSrc reference the same original.",
-          "privacy": "No account identifier or private personal data is visible. Original Site access remains restricted."
+        "locales": {
+          "en": {
+            "src": "assets/v49-23/views/eternal-jew/en-1-thumb.webp",
+            "fullSrc": "assets/v49-23/views/eternal-jew/en-1.webp",
+            "width": 576,
+            "height": 360,
+            "fullWidth": 1280,
+            "fullHeight": 800,
+            "caption": "Playing the Waterloo chapter",
+            "alt": "100 Battles in History · Playing the Waterloo chapter · Desktop",
+            "translated": false
+          },
+          "fr": {
+            "src": "assets/v49-23/views/eternal-jew/fr-1-thumb.webp",
+            "fullSrc": "assets/v49-23/views/eternal-jew/fr-1.webp",
+            "width": 576,
+            "height": 360,
+            "fullWidth": 1280,
+            "fullHeight": 800,
+            "caption": "Jouer le chapitre de Waterloo",
+            "alt": "Les 100 batailles de l’histoire · Jouer le chapitre de Waterloo · Ordinateur",
+            "translated": false
+          },
+          "he": {
+            "src": "assets/v49-23/views/eternal-jew/he-1-thumb.webp",
+            "fullSrc": "assets/v49-23/views/eternal-jew/he-1.webp",
+            "width": 576,
+            "height": 360,
+            "fullWidth": 1280,
+            "fullHeight": 800,
+            "caption": "משחק בפרק ווטרלו",
+            "alt": "100 קרבות בהיסטוריה · משחק בפרק ווטרלו · מחשב",
+            "translated": false
+          }
+        }
+      },
+      {
+        "functionalRole": "workspace",
+        "type": "actual-screenshot",
+        "locales": {
+          "en": {
+            "src": "assets/v49-23/views/eternal-jew/en-2-thumb.webp",
+            "fullSrc": "assets/v49-23/views/eternal-jew/en-2.webp",
+            "width": 576,
+            "height": 360,
+            "fullWidth": 1280,
+            "fullHeight": 800,
+            "caption": "My museum collection",
+            "alt": "100 Battles in History · My museum collection · Desktop",
+            "translated": false
+          },
+          "fr": {
+            "src": "assets/v49-23/views/eternal-jew/fr-2-thumb.webp",
+            "fullSrc": "assets/v49-23/views/eternal-jew/fr-2.webp",
+            "width": 576,
+            "height": 360,
+            "fullWidth": 1280,
+            "fullHeight": 800,
+            "caption": "Ma collection au musée",
+            "alt": "Les 100 batailles de l’histoire · Ma collection au musée · Ordinateur",
+            "translated": false
+          },
+          "he": {
+            "src": "assets/v49-23/views/eternal-jew/he-2-thumb.webp",
+            "fullSrc": "assets/v49-23/views/eternal-jew/he-2.webp",
+            "width": 576,
+            "height": 360,
+            "fullWidth": 1280,
+            "fullHeight": 800,
+            "caption": "האוסף שלי במוזיאון",
+            "alt": "100 קרבות בהיסטוריה · האוסף שלי במוזיאון · מחשב",
+            "translated": false
+          }
+        }
+      },
+      {
+        "functionalRole": "mobile",
+        "type": "actual-screenshot",
+        "locales": {
+          "en": {
+            "src": "assets/v49-23/views/eternal-jew/en-3-thumb.webp",
+            "fullSrc": "assets/v49-23/views/eternal-jew/en-3.webp",
+            "width": 185,
+            "height": 400,
+            "fullWidth": 390,
+            "fullHeight": 844,
+            "caption": "Reading the battle narrative",
+            "alt": "100 Battles in History · Reading the battle narrative · Mobile",
+            "translated": false
+          },
+          "fr": {
+            "src": "assets/v49-23/views/eternal-jew/fr-3-thumb.webp",
+            "fullSrc": "assets/v49-23/views/eternal-jew/fr-3.webp",
+            "width": 185,
+            "height": 400,
+            "fullWidth": 390,
+            "fullHeight": 844,
+            "caption": "Lire le récit de la bataille",
+            "alt": "Les 100 batailles de l’histoire · Lire le récit de la bataille · Téléphone",
+            "translated": false
+          },
+          "he": {
+            "src": "assets/v49-23/views/eternal-jew/he-3-thumb.webp",
+            "fullSrc": "assets/v49-23/views/eternal-jew/he-3.webp",
+            "width": 185,
+            "height": 400,
+            "fullWidth": 390,
+            "fullHeight": 844,
+            "caption": "קריאת סיפור הקרב",
+            "alt": "100 קרבות בהיסטוריה · קריאת סיפור הקרב · טלפון",
+            "translated": false
+          }
         }
       }
     ],
@@ -1245,9 +1093,9 @@ export const PROJECTS=Object.freeze([
       "he": "https://eternal-odyssey-game.smadja99.chatgpt.site/"
     },
     "destinationNote": {
-      "fr": "Sélecteur de langue dans le jeu · capture en anglais",
-      "en": "In-game language selector · English capture",
-      "he": "בחירת שפה בתוך המשחק · צילום באנגלית"
+      "fr": "Langue à choisir dans le jeu",
+      "en": "Choose your language in the game",
+      "he": "בחירת שפה בתוך המשחק"
     }
   },
   {
@@ -1258,54 +1106,120 @@ export const PROJECTS=Object.freeze([
     "access": "restricted-site",
     "screenshots": [
       {
-        "id": "storia-library",
-        "src": "assets/v49-12/games/storia-native-v15.jpg",
-        "fullSrc": "assets/v49-12/games/storia-native-v15.jpg",
-        "width": 1200,
-        "height": 750,
-        "fullWidth": 1200,
-        "fullHeight": 750,
-        "bytes": 135733,
-        "fullBytes": 135733,
-        "sha256": "57bbfa7c25a33826317f85c928b7bf1499eb8064e61ae5eb179d0ed1fa4406cf",
-        "fullSha256": "57bbfa7c25a33826317f85c928b7bf1499eb8064e61ae5eb179d0ed1fa4406cf",
+        "functionalRole": "workflow",
         "type": "actual-screenshot",
-        "functionalRole": "illustrated-interactive-story-library",
-        "caption": {
-          "fr": "Bibliothèque illustrée · capture V15",
-          "en": "Illustrated library · V15 capture",
-          "he": "ספרייה מאוירת · צילום V15"
-        },
-        "alt": {
-          "fr": "Storia : bibliothèque illustrée de la version 15, avec recherche, catégories de récits, sélection des héros et cartes d’histoires en français.",
-          "en": "Storia: the version 15 illustrated library, with search, story categories, hero selection and French-language story cards.",
-          "he": "Storia: הספרייה המאוירת בגרסה 15, עם חיפוש, קטגוריות סיפורים, בחירת גיבורים וכרטיסי סיפורים בצרפתית."
-        },
-        "source": {
-          "siteId": "appgprj_6b0d9a5d945c8191992fad12c877adb8",
-          "commit": "5be2860d74fb412336efa62717649a0f1d2e43d5",
-          "version": 15,
-          "versionId": "appgprj_6b0d9a5d945c8191992fad12c877adb8~appgver_4d647d72a8cc8191b8a8bcdb1f390e9b",
-          "deploymentId": "appgdep_6b0f03705d6081919bc75c0d37810366",
-          "status": "succeeded",
-          "access": "custom",
-          "kind": "sites-native-publication-screenshot",
-          "url": "https://storia-studio-mx3fxrv3.smadja99.chatgpt.site",
-          "date": "2026-12-01T17:27:29.201763+00:00",
-          "dateMeaning": "Native deployment updated_at; exact capture instant is not exposed.",
-          "language": "fr",
-          "captureAsset": "sediment://file_00000000e4ac8212831460a8643bc225",
-          "captureOrigin": "Original automatic Sites publication screenshot, downloaded unchanged. No generated interface or fixture injection.",
-          "evidence": "assets/v49-12/games/GAMES.json#storia",
-          "originalDimensions": [
-            1200,
-            750
-          ],
-          "originalSHA256": "57bbfa7c25a33826317f85c928b7bf1499eb8064e61ae5eb179d0ed1fa4406cf",
-          "crop": null,
-          "transform": "None. Original JPEG bytes copied unchanged; preview and fullSrc reference the same original.",
-          "privacy": "No account identifier or private personal data is visible. Original Site access remains restricted.",
-          "limitations": "Current product version is V17. V16 and V17 automatic screenshots are blank dark frames; V15 is the latest valid inspected publication image."
+        "locales": {
+          "en": {
+            "src": "assets/v49-23/views/storia/en-1-thumb.webp",
+            "fullSrc": "assets/v49-23/views/storia/en-1.webp",
+            "width": 576,
+            "height": 360,
+            "fullWidth": 1280,
+            "fullHeight": 800,
+            "caption": "An illustrated story on desktop",
+            "alt": "Storia · An illustrated story on desktop · Desktop",
+            "translated": true
+          },
+          "fr": {
+            "src": "assets/v49-23/views/storia/fr-1-thumb.webp",
+            "fullSrc": "assets/v49-23/views/storia/fr-1.webp",
+            "width": 576,
+            "height": 360,
+            "fullWidth": 1280,
+            "fullHeight": 800,
+            "caption": "Lire une histoire illustrée sur ordinateur",
+            "alt": "Storia · Lire une histoire illustrée sur ordinateur · Ordinateur",
+            "translated": false
+          },
+          "he": {
+            "src": "assets/v49-23/views/storia/he-1-thumb.webp",
+            "fullSrc": "assets/v49-23/views/storia/he-1.webp",
+            "width": 576,
+            "height": 360,
+            "fullWidth": 1280,
+            "fullHeight": 800,
+            "caption": "סיפור מאויר במחשב",
+            "alt": "Storia · סיפור מאויר במחשב · מחשב",
+            "translated": true
+          }
+        }
+      },
+      {
+        "functionalRole": "workspace",
+        "type": "actual-screenshot",
+        "locales": {
+          "en": {
+            "src": "assets/v49-23/views/storia/en-2-thumb.webp",
+            "fullSrc": "assets/v49-23/views/storia/en-2.webp",
+            "width": 576,
+            "height": 360,
+            "fullWidth": 1280,
+            "fullHeight": 800,
+            "caption": "My saved stories",
+            "alt": "Storia · My saved stories · Desktop",
+            "translated": true
+          },
+          "fr": {
+            "src": "assets/v49-23/views/storia/fr-2-thumb.webp",
+            "fullSrc": "assets/v49-23/views/storia/fr-2.webp",
+            "width": 576,
+            "height": 360,
+            "fullWidth": 1280,
+            "fullHeight": 800,
+            "caption": "Mes histoires enregistrées",
+            "alt": "Storia · Mes histoires enregistrées · Ordinateur",
+            "translated": false
+          },
+          "he": {
+            "src": "assets/v49-23/views/storia/he-2-thumb.webp",
+            "fullSrc": "assets/v49-23/views/storia/he-2.webp",
+            "width": 576,
+            "height": 360,
+            "fullWidth": 1280,
+            "fullHeight": 800,
+            "caption": "הסיפורים ששמרתי",
+            "alt": "Storia · הסיפורים ששמרתי · מחשב",
+            "translated": true
+          }
+        }
+      },
+      {
+        "functionalRole": "mobile",
+        "type": "actual-screenshot",
+        "locales": {
+          "en": {
+            "src": "assets/v49-23/views/storia/en-3-thumb.webp",
+            "fullSrc": "assets/v49-23/views/storia/en-3.webp",
+            "width": 185,
+            "height": 400,
+            "fullWidth": 390,
+            "fullHeight": 844,
+            "caption": "Reading an episode on mobile",
+            "alt": "Storia · Reading an episode on mobile · Mobile",
+            "translated": true
+          },
+          "fr": {
+            "src": "assets/v49-23/views/storia/fr-3-thumb.webp",
+            "fullSrc": "assets/v49-23/views/storia/fr-3.webp",
+            "width": 185,
+            "height": 400,
+            "fullWidth": 390,
+            "fullHeight": 844,
+            "caption": "Lire un épisode sur mobile",
+            "alt": "Storia · Lire un épisode sur mobile · Téléphone",
+            "translated": false
+          },
+          "he": {
+            "src": "assets/v49-23/views/storia/he-3-thumb.webp",
+            "fullSrc": "assets/v49-23/views/storia/he-3.webp",
+            "width": 185,
+            "height": 400,
+            "fullWidth": 390,
+            "fullHeight": 844,
+            "caption": "קריאת פרק בטלפון",
+            "alt": "Storia · קריאת פרק בטלפון · טלפון",
+            "translated": true
+          }
         }
       }
     ],
@@ -1333,7 +1247,7 @@ export const COPY=Object.freeze({
     "language": "Langue",
     "heroKicker": "Chef de projet IA",
     "heroTitle": "Votre IA sur mesure",
-    "heroIntro": "Nous choisissons ensemble une tâche urgente. En quelques jours, je peux livrer un premier outil utilisable au quotidien par votre équipe.",
+    "heroIntro": "Pour un besoin bien délimité, je peux livrer en quelques jours un pilote que votre équipe pourra tester.",
     "heroAction": "Parlons de votre besoin",
     "projectsKicker": "Applications et jeux",
     "projectsTitle": "Des applications, des usages",
@@ -1376,7 +1290,7 @@ export const COPY=Object.freeze({
       "aismad": {
         "category": "LLM privé sur mesure",
         "tagline": "Votre LLM, sur mesure.",
-        "description": "AISmad est un LLM sur mesure, entraîné pour vos besoins et hébergé sur un serveur privé. Il lit vos documents et données dans un environnement sécurisé en circuit fermé pour répondre à vos questions et vous assister. Fichiers, conversations et contexte restent organisés par projet.",
+        "description": "AISmad est un espace privé où une équipe peut interroger ses propres documents. Le modèle de langage s’appuie sur les passages pertinents retrouvés dans les fichiers de chaque projet pour répondre. Documents, conversations et contexte peuvent rester sur le serveur de l’entreprise.",
         "status": "Connexion requise · démonstration locale présentée",
         "linkLabel": "Découvrir AISmad",
         "secondary": "Atelier est le nom de son interface documentaire.",
@@ -1429,10 +1343,7 @@ export const COPY=Object.freeze({
         "description": "Kodkod permet d’apprendre et de réviser le code de la route en jouant. Séries courtes, explications et révisions espacées aident à corriger ses erreurs. Portrait personnalisé, récompenses et voitures à débloquer rythment la progression. Chaque banque précise le pays, la langue et la couverture des questions.",
         "secondary": "Chaque banque précise son pays, ses sources et les limites de sa couverture.",
         "status": "Application web publique",
-        "linkLabel": "Jouer à Kodkod",
-        "displayCaptions": [
-          "Accueil français · V13"
-        ]
+        "linkLabel": "Jouer à Kodkod"
       },
       "eternal-jew": {
         "category": "Jeu et découverte historique",
@@ -1465,20 +1376,20 @@ export const COPY=Object.freeze({
     "featureAction": "Découvrir CineGeny",
     "servicesNav": "Services",
     "servicesKicker": "Pour les entreprises",
-    "servicesTitle": "Du cadrage à la mise en service.",
-    "servicesIntro": "Je pars d’un cas réel avec les personnes qui font le travail. Nous repérons ce qui leur prend du temps et définissons ce que la première version doit permettre de faire.",
-    "serviceBuildTitle": "Créer un outil adapté à votre métier",
-    "serviceBuildBody": "Je développe une première version, la relie à vos outils et la teste avec votre équipe. Par exemple, une demande reçue par e-mail peut devenir une fiche préremplie qu’un collègue valide en un clic.",
+    "servicesTitle": "Mes services.",
+    "servicesIntro": "Confiez-moi un besoin client ou une démo à préparer pour une équipe précise. Nous définissons la décision que le client doit prendre et ce que le pilote doit démontrer.",
+    "serviceBuildTitle": "Préparer une démo ou un pilote sur mesure",
+    "serviceBuildBody": "Je transforme le besoin en démo fonctionnelle sur des données représentatives. Nous testons un scénario client de bout en bout, y compris la validation humaine. Après la démo, je précise ce qui est prêt et ce qu’il reste à faire pour le déploiement.",
     "serviceSupportTitle": "Déployer un modèle de langage privé",
     "serviceSupportBody": "Je déploie sur votre infrastructure un grand modèle de langage (LLM) open source que j’adapte à vos usages. Grâce à la génération augmentée par recherche (RAG), il peut répondre à partir de vos documents. J’optimise l’inférence pour réduire le temps de réponse et la mémoire nécessaire.",
-    "serviceTrainingTitle": "Former les équipes",
-    "serviceTrainingBody": "Je forme votre équipe sur ses propres cas. Après la mise en service, ses retours guident les ajustements et le choix des prochaines fonctionnalités.",
+    "serviceTrainingTitle": "Passer le relais aux équipes",
+    "serviceTrainingBody": "J’anime un atelier sur les cas de l’équipe et je fournis un scénario de démo et un guide pratique. Ensemble, nous désignons les responsables des prochaines étapes et choisissons comment suivre l’usage.",
     "servicesAction": "Parlons ensemble",
     "enlargeImage": "Agrandir l’image",
     "editorialImagesTitle": "Photos d’illustration",
-    "headerRole": "Chef de projet IA",
-    "heroPrimary": "Explorer les projets",
-    "heroSecondary": "Parlons ensemble",
+    "headerRole": "Consultant en solutions IA · Avant-vente grands comptes",
+    "heroPrimary": "Voir le détail des services",
+    "heroSecondary": "Découvrir les projets",
     "navigation": "Navigation principale",
     "home": "Emmanuel Smadja, accueil",
     "skip": "Aller aux applications",
@@ -1513,7 +1424,19 @@ export const COPY=Object.freeze({
     "selectedProject": "Projet sélectionné",
     "heroContext": "Applications - Solutions sur mesure - Jeux",
     "visitSite": "Voir le site",
-    "newTabHint": "s’ouvre dans un nouvel onglet"
+    "newTabHint": "s’ouvre dans un nouvel onglet",
+    "missions": [
+      "Animer un atelier de découverte",
+      "Créer une démo pour un prospect",
+      "Déployer un LLM privé et open source, adapté à votre métier"
+    ],
+    "serviceDiscoveryTitle": "Animer l’atelier de découverte",
+    "serviceDiscoveryBody": "Je réunis les métiers, la DSI et l’équipe commerciale autour d’un cas réel. Vous repartez avec une note de cadrage d’une page qui précise le besoin, les contraintes et les critères sur lesquels le client jugera le pilote.",
+    "deviceLabels": [
+      "Ordinateur",
+      "Mobile"
+    ],
+    "illustratedLabel": "Démo traduite pour le portfolio"
   },
   "en": {
     "lang": "en",
@@ -1526,7 +1449,7 @@ export const COPY=Object.freeze({
     "language": "Language",
     "heroKicker": "AI product lead",
     "heroTitle": "Custom AI for your team",
-    "heroIntro": "Together we pick one urgent task. In a few days, I can build a first version your team can use in its daily work.",
+    "heroIntro": "For a well-defined use case, I can deliver a pilot your team can test in days.",
     "heroAction": "Discuss your needs",
     "projectsKicker": "Apps and games",
     "projectsTitle": "Apps and what they do",
@@ -1569,7 +1492,7 @@ export const COPY=Object.freeze({
       "aismad": {
         "category": "Private, tailored LLM",
         "tagline": "Your own, purpose-trained AI.",
-        "description": "AISmad is a custom AI model (LLM), trained for your needs and hosted on a private server. It reads your documents and data in a secure, closed environment to answer questions, find information and support your work. Projects keep documents, conversations and context organised.",
+        "description": "AISmad is a private workspace for asking questions about your own documents. Its language model retrieves relevant passages from the files in each project to inform its answers. Teams can keep their documents, conversations and project context on their own server.",
         "status": "Sign-in required · local demonstration shown",
         "linkLabel": "Explore AISmad",
         "secondary": "Atelier is the name of its document-workspace interface.",
@@ -1622,10 +1545,7 @@ export const COPY=Object.freeze({
         "description": "Kodkod is a game for learning the rules of the road and practising driving-theory questions. Short sessions, explanations and spaced revision help you revisit mistakes. A personal portrait, rewards and cars to unlock make progress tangible. Question banks state their country, language and coverage.",
         "secondary": "Each question bank states its country, sources and coverage limits.",
         "status": "Public web app",
-        "linkLabel": "Play Kodkod",
-        "displayCaptions": [
-          "French home · V13"
-        ]
+        "linkLabel": "Play Kodkod"
       },
       "eternal-jew": {
         "category": "Historical game and discovery",
@@ -1658,20 +1578,20 @@ export const COPY=Object.freeze({
     "featureAction": "Discover CineGeny",
     "servicesNav": "Services",
     "servicesKicker": "For businesses",
-    "servicesTitle": "From discovery to rollout.",
-    "servicesIntro": "We start with the people who do the work. We walk through one real case, find what slows them down and agree on what a first release needs to do.",
-    "serviceBuildTitle": "Build a tool around your workflow",
-    "serviceBuildBody": "I build the first version, connect it to your existing tools and test it with your team. For example, an incoming request can become a draft record that a colleague reviews in one click.",
+    "servicesTitle": "How I help sales teams.",
+    "servicesIntro": "Bring me a customer brief or a demo that needs to land with a specific team. We define the decision the customer needs to make and what the pilot should demonstrate.",
+    "serviceBuildTitle": "Build a buyer-specific demo or pilot",
+    "serviceBuildBody": "I turn the brief into a working demo using representative data. We test a customer scenario from start to finish, including the human review step. After the demo, I document what is ready and what it will take to deploy.",
     "serviceSupportTitle": "Deploy a private language model",
     "serviceSupportBody": "I deploy an open-source large language model (LLM) on your infrastructure and adapt it to your workflows. With retrieval-augmented generation (RAG), it can answer questions using your documents. I optimize inference for faster responses and lower memory use.",
-    "serviceTrainingTitle": "Train your teams",
-    "serviceTrainingBody": "I train your team on its own cases. After launch, we use their feedback to refine the tool and decide what to build next.",
+    "serviceTrainingTitle": "Hand the solution over to the team",
+    "serviceTrainingBody": "I run a practical session on the team’s own examples and provide a demo script and a short operating guide. We agree on who owns the next steps and how to check whether people are using the tool.",
     "servicesAction": "Let’s talk",
     "enlargeImage": "Enlarge image",
     "editorialImagesTitle": "Illustrative photos",
-    "headerRole": "AI product lead",
-    "heroPrimary": "Explore the projects",
-    "heroSecondary": "Let’s talk",
+    "headerRole": "AI solutions consultant · Enterprise presales",
+    "heroPrimary": "Explore my services",
+    "heroSecondary": "See the projects",
     "navigation": "Main navigation",
     "home": "Emmanuel Smadja, home",
     "skip": "Skip to apps",
@@ -1706,7 +1626,19 @@ export const COPY=Object.freeze({
     "selectedProject": "Selected project",
     "heroContext": "Applications - Tailored solutions - Games",
     "visitSite": "Visit website",
-    "newTabHint": "opens in a new tab"
+    "newTabHint": "opens in a new tab",
+    "missions": [
+      "Run discovery workshops",
+      "Build a demo around a prospect’s workflow",
+      "Deploy a private, open-source LLM tailored to your business"
+    ],
+    "serviceDiscoveryTitle": "Lead the discovery workshop",
+    "serviceDiscoveryBody": "I bring business users, IT and the account team together around one real workflow. You leave with a one-page brief covering the need, the constraints and the criteria the customer will use to judge a pilot.",
+    "deviceLabels": [
+      "Desktop",
+      "Mobile"
+    ],
+    "illustratedLabel": "Translated demo view"
   },
   "he": {
     "lang": "he",
@@ -1719,7 +1651,7 @@ export const COPY=Object.freeze({
     "language": "שפה",
     "heroKicker": "מנהל פרויקטי בינה מלאכותית",
     "heroTitle": "פתרונות AI בהתאמה אישית",
-    "heroIntro": "נבחר יחד משימה דחופה אחת. בתוך כמה ימים אוכל לספק לצוות שלכם גרסה ראשונה שתשמש אותו בעבודה היומיומית.",
+    "heroIntro": "כאשר הצורך מוגדר היטב, אוכל להכין בתוך כמה ימים פיילוט שהצוות שלכם יוכל לבדוק.",
     "heroAction": "נדבר על הצורך שלכם",
     "projectsKicker": "אפליקציות ומשחקים",
     "projectsTitle": "אפליקציות והשימושים שלהן",
@@ -1762,7 +1694,7 @@ export const COPY=Object.freeze({
       "aismad": {
         "category": "מודל שפה פרטי ומותאם",
         "tagline": "מודל AI, מותאם לכם.",
-        "description": "AISmad הוא מודל שפה המותאם ומאומן לצרכים שלכם, על שרת פרטי. הוא קורא מסמכים ונתונים בסביבה מאובטחת וסגורה כדי לענות על שאלות, לאתר מידע ולסייע בעבודה. הקבצים, השיחות וההקשר נשארים מאורגנים לפי פרויקט.",
+        "description": "AISmad היא סביבת עבודה פרטית שבה הצוות יכול לשאול שאלות על המסמכים שלו. מודל השפה נעזר בקטעים רלוונטיים שאוחזרו מקובצי הפרויקט כדי לגבש תשובה. המסמכים, השיחות וההקשר של כל פרויקט יכולים להישאר בשרת של הארגון.",
         "status": "נדרשת התחברות · מוצגת הדגמה מקומית",
         "linkLabel": "להכיר את AISmad",
         "secondary": "Atelier הוא שם ממשק העבודה עם המסמכים.",
@@ -1815,10 +1747,7 @@ export const COPY=Object.freeze({
         "description": "Kodkod הוא משחק ללימוד חוקי התנועה ולתרגול תיאוריה לנהיגה. סבבים קצרים, הסברים וחזרות מרווחות עוזרים לחזור לטעויות. תמונה אישית, תגמולים ומכוניות שאפשר לפתוח מעודדים התקדמות. כל מאגר מציין מדינה, שפה ומגבלות כיסוי.",
         "secondary": "כל מאגר מציין את המדינה, המקורות ומגבלות הכיסוי שלו.",
         "status": "אפליקציית רשת ציבורית",
-        "linkLabel": "לשחק ב־Kodkod",
-        "displayCaptions": [
-          "מסך הבית בצרפתית · V13"
-        ]
+        "linkLabel": "לשחק ב־Kodkod"
       },
       "eternal-jew": {
         "category": "משחק וגילוי היסטורי",
@@ -1851,20 +1780,20 @@ export const COPY=Object.freeze({
     "featureAction": "להכיר את CineGeny",
     "servicesNav": "שירותים",
     "servicesKicker": "לעסקים",
-    "servicesTitle": "מאפיון הצורך ועד להטמעה.",
-    "servicesIntro": "אני מתחיל עם האנשים שעושים את העבודה בפועל. יחד נבחן מקרה אמיתי, נזהה מה מעכב אותם ונחליט מה הגרסה הראשונה צריכה לאפשר להם לעשות.",
-    "serviceBuildTitle": "פיתוח כלי שמתאים לתהליך העבודה שלכם",
-    "serviceBuildBody": "אני מפתח גרסה ראשונה, מחבר אותה לכלים הקיימים ובודק אותה עם הצוות שלכם. למשל, פנייה שמגיעה במייל יכולה להפוך לטופס ממולא מראש שעמית מאשר בלחיצה.",
+    "servicesTitle": "איך אני עוזר לצוותי מכירות.",
+    "servicesIntro": "אפשר לפנות אליי עם צורך של לקוח או לקראת הדגמה לצוות מסוים. יחד נגדיר איזו החלטה הלקוח צריך לקבל ומה הפיילוט צריך להמחיש.",
+    "serviceBuildTitle": "בניית הדגמה או פיילוט ללקוח",
+    "serviceBuildBody": "אני בונה הדגמה עובדת על בסיס נתונים מייצגים. יחד נבדוק תרחיש של הלקוח מתחילתו ועד סופו, כולל שלב של בדיקה אנושית. אחרי ההדגמה אפרט מה כבר מוכן ומה נדרש כדי להטמיע את הפתרון.",
     "serviceSupportTitle": "הטמעת מודל שפה פרטי",
     "serviceSupportBody": "אני מתקין בתשתית שלכם מודל שפה גדול (LLM) בקוד פתוח ומתאים אותו לתהליכי העבודה שלכם. המודל יכול לענות על שאלות על סמך מידע שהוא מאחזר מהמסמכים שלכם (RAG). אני מייעל את הרצת המודל כדי לקצר את זמני התגובה ולצמצם את צריכת הזיכרון.",
-    "serviceTrainingTitle": "הכשרת צוותים",
-    "serviceTrainingBody": "אני מדריך את הצוות בעזרת דוגמאות מהעבודה שלו. לאחר ההשקה, המשוב מהצוות עוזר לשפר את הכלי ולבחור מה לפתח בהמשך.",
+    "serviceTrainingTitle": "הדרכה והעברת האחריות לצוות",
+    "serviceTrainingBody": "אני מנחה סדנה המבוססת על דוגמאות מהעבודה של הצוות ומוסר תסריט הדגמה ומדריך שימוש קצר. יחד נקבע מי אחראי להמשך ואיך לעקוב אחר השימוש בכלי.",
     "servicesAction": "בואו נדבר",
     "enlargeImage": "להגדיל את התמונה",
     "editorialImagesTitle": "תמונות להמחשה",
-    "headerRole": "מנהל פרויקטי בינה מלאכותית",
-    "heroPrimary": "לגלות את הפרויקטים",
-    "heroSecondary": "בואו נדבר",
+    "headerRole": "יועץ פתרונות AI · קדם־מכירה לארגונים גדולים",
+    "heroPrimary": "פירוט השירותים",
+    "heroSecondary": "לפרויקטים",
     "navigation": "ניווט ראשי",
     "home": "Emmanuel Smadja, דף הבית",
     "skip": "דילוג לאפליקציות",
@@ -1899,9 +1828,31 @@ export const COPY=Object.freeze({
     "selectedProject": "הפרויקט הנבחר",
     "heroContext": "אפליקציות - פתרונות בהתאמה אישית - משחקים",
     "visitSite": "לאתר הפרויקט",
-    "newTabHint": "נפתח בלשונית חדשה"
+    "newTabHint": "נפתח בלשונית חדשה",
+    "missions": [
+      "הנחיית סדנה למיפוי הצרכים",
+      "בניית הדגמה המותאמת ללקוח",
+      "הטמעת מודל שפה פרטי (LLM) בקוד פתוח המותאם לארגון שלכם"
+    ],
+    "serviceDiscoveryTitle": "הנחיית סדנה למיפוי הצרכים",
+    "serviceDiscoveryBody": "אני מפגיש את המשתמשים, אנשי מערכות המידע וצוות המכירות סביב תהליך עבודה אמיתי. בסיום תקבלו מסמך בן עמוד אחד שמרכז את הצורך, האילוצים ואמות המידה שלפיהן הלקוח יבחן את הפיילוט.",
+    "deviceLabels": [
+      "מחשב",
+      "טלפון"
+    ],
+    "illustratedLabel": "הדגמה שתורגמה לתיק העבודות"
   }
 });
-const localise=(value,lang)=>value&&typeof value==='object'?value[lang]||value.fr||value.en||'':value;
-export function getProject(id,language='en'){const lang=Object.hasOwn(COPY,language)?language:'en',entry=PROJECTS.find(p=>p.id===id);if(!entry)return null;return{...entry,...COPY[lang].projectsById[id],href:entry.hrefByLanguage?.[lang]||entry.href,destinationNote:entry.destinationNote?.[lang]??'',screenshots:entry.screenshots.map((s,index)=>({...s,src:s.srcByLanguage?.[lang]||s.src,caption:COPY[lang].projectsById[id].displayCaptions?.[index]||localise(s.caption,lang),alt:COPY[lang].projectsById[id].displayAlts?.[index]||localise(s.alt,lang)}))};}
+export function getProject(id, language='en') {
+  const lang = Object.hasOwn(COPY,language) ? language : 'en';
+  const entry = PROJECTS.find(project => project.id === id);
+  if (!entry) return null;
+  return {
+    ...entry,
+    ...COPY[lang].projectsById[id],
+    href: entry.hrefByLanguage?.[lang] || entry.href,
+    destinationNote: entry.destinationNote?.[lang] || '',
+    screenshots: entry.screenshots.map(({locales, ...shot}) => ({...shot, ...locales[lang]}))
+  };
+}
 export const PAGES=Object.freeze(Object.fromEntries(['fr','en','he'].map(lang=>[lang,{copy:COPY[lang],projects:PROJECTS.map(p=>getProject(p.id,lang)),contact:CONTACT}])));

@@ -298,9 +298,9 @@
         "he": "https://eternal-odyssey-game.smadja99.chatgpt.site/"
       },
       "noteByLanguage": {
-        "fr": "Sélecteur de langue dans le jeu · capture en anglais",
-        "en": "In-game language selector · English capture",
-        "he": "בחירת שפה בתוך המשחק · צילום באנגלית"
+        "fr": "Langue à choisir dans le jeu",
+        "en": "Choose your language in the game",
+        "he": "בחירת שפה בתוך המשחק"
       },
       "mechanism": "Canonical restricted preview with an in-game language selector. Locale URL forwarding is not verified. The displayed V25 screenshot is English.",
       "sourceCommit": "282722ea9598f1549cf8213fea5b0676db0577e3",

@@ -38,7 +38,7 @@
   </main>
   <noscript><p><a href="../index.html#games">Return to the games</a> · <a lang="fr" href="../fr.html#games">Retour aux jeux</a> · <a lang="he" dir="rtl" href="../he.html#games">חזרה למשחקים</a></p></noscript>
   <script type="module">
-    import {getProject} from "../v48-data.js?v=49.22";
+    import {getProject} from "../v48-data.js?v=49.23";
     const translations = {
       en: {back:'Back to portfolio', access:'This game is available by invitation. To try it, request access from Emmanuel.', request:'Request access', launch:'I have access · Launch game', preview:'Game preview', unavailable:'Game unavailable'},
       fr: {back:'Retour au portfolio', access:'Ce jeu est accessible sur invitation. Pour le découvrir, demandez un accès à Emmanuel.', request:'Demander un accès', launch:'J’ai déjà accès · Ouvrir le jeu', preview:'Aperçu du jeu', unavailable:'Jeu indisponible'},
@@ -46,8 +46,8 @@
     };
     const games = {
       kodkod: {url:'https://kodkod.flash-ai.pro/'},
-      'eternal-jew': {url:'https://batailles.flash-ai.pro/', shot:'../assets/v49-12/games/batailles-native-v25.jpg'},
-      storia: {url:'https://storia.flash-ai.pro/', shot:'../assets/v49-12/games/storia-native-v15.jpg'}
+      'eternal-jew': {url:'https://batailles.flash-ai.pro/'},
+      storia: {url:'https://storia.flash-ai.pro/'}
     };
     const params = new URLSearchParams(location.search);
     const lang = ['en','fr','he'].includes(params.get('lang')) ? params.get('lang') : 'en';
@@ -55,7 +55,9 @@
     const text = translations[lang];
     const id = params.get('game');
     const game = Object.hasOwn(games,id) ? games[id] : null;
-    const gameName = game ? getProject(id, lang).name : text.unavailable;
+    const project = game ? getProject(id, lang) : null;
+    const gameName = project?.name || text.unavailable;
+    const shot = project?.screenshots[0];
     const byId = id => document.getElementById(id);
     document.documentElement.lang = lang;
     document.documentElement.dir = lang === 'he' ? 'rtl' : 'ltr';
@@ -63,12 +65,14 @@
     byId('back').textContent = text.back;
     byId('current').textContent = gameName;
     document.title = byId('current').textContent + ' · Emmanuel Smadja';
-    if (game?.shot) {
+    if (shot && ['eternal-jew','storia'].includes(id)) {
       byId('preview').hidden = false;
       byId('title').textContent = gameName;
       byId('description').textContent = text.access;
-      byId('shot').src = game.shot;
-      byId('shot').alt = text.preview + ' · ' + gameName;
+      byId('shot').src = '../' + shot.fullSrc;
+      byId('shot').width = shot.fullWidth;
+      byId('shot').height = shot.fullHeight;
+      byId('shot').alt = shot.alt;
       byId('request').textContent = text.request;
       byId('request').href = page + '#contact';
       byId('launch').textContent = text.launch;
