@@ -16,8 +16,6 @@
     header {min-height:3.5rem;padding:.65rem clamp(1rem,3vw,3rem);display:flex;align-items:center;justify-content:space-between;gap:1rem;border-bottom:1px solid #d4d9d4}
     header a {font-weight:600}
     header strong {text-align:end}
-    body.playing {height:100vh;height:100dvh;display:flex;flex-direction:column}
-    .playing main,.playing #player {flex:1;min-height:0;display:flex;flex-direction:column}
     #preview {max-width:68rem;margin:clamp(1.5rem,5vw,4rem) auto;padding:0 1.25rem}
     h1 {font-size:clamp(2.2rem,6vw,4.7rem);font-weight:600;letter-spacing:-.045em;line-height:1.06;margin:0 0 .75rem}
     #preview p {max-width:65ch}
@@ -25,9 +23,7 @@
     .actions {display:flex;gap:.75rem;flex-wrap:wrap;margin:1.15rem 0}
     .control {min-height:2.75rem;padding:.6rem 1rem;border:1px solid #b8beb9;border-radius:.65rem;background:#fff;color:#172019;text-decoration:none;font:inherit;font-weight:600;cursor:pointer;display:inline-flex;align-items:center}
     .primary {background:#172019;border-color:#172019;color:#fff}
-    #player-note {margin:0;padding:.45rem 1rem;background:#f2f4f2;font-size:.875rem}
-    iframe {display:block;width:100%;min-height:0;flex:1;border:0}
-    @media(max-width:35rem){header{font-size:.875rem}#player-note{font-size:.8125rem}}
+    @media(max-width:35rem){header{font-size:.875rem}}
   </style>
 </head>
 <body>
@@ -36,25 +32,21 @@
     <section id="preview" hidden>
       <h1 id="title"></h1>
       <p id="description"></p>
-      <div class="actions"><a id="request" class="control primary"></a><button type="button" id="launch" class="control"></button></div>
+      <div class="actions"><a id="request" class="control primary"></a><a id="launch" class="control"></a></div>
       <img id="shot" alt="" width="1200" height="750">
-    </section>
-    <section id="player" hidden>
-      <p id="player-note" hidden><span id="help"></span> <a id="sign-in" target="_blank" rel="noopener noreferrer"></a></p>
-      <iframe id="game-frame" title="Game" referrerpolicy="no-referrer" allow="fullscreen" allowfullscreen></iframe>
     </section>
   </main>
   <noscript><p><a href="../index.html#games">Return to the portfolio to explore the games.</a></p></noscript>
   <script>
     const translations = {
-      en: {back:'Back to portfolio', access:'This game is available by invitation. To try it, request access from Emmanuel.', request:'Request access', launch:'I have access · Launch game', help:'If the game asks you to sign in,', signIn:'sign in on the official site', preview:'Game preview', unavailable:'Game unavailable'},
-      fr: {back:'Retour au portfolio', access:'Ce jeu est accessible sur invitation. Pour le découvrir, demandez un accès à Emmanuel.', request:'Demander un accès', launch:'J’ai déjà accès · Ouvrir le jeu', help:'Si le jeu vous demande de vous identifier,', signIn:'connectez-vous sur le site officiel', preview:'Aperçu du jeu', unavailable:'Jeu indisponible'},
-      he: {back:'חזרה לתיק העבודות', access:'המשחק זמין בהזמנה. כדי להתנסות בו, אפשר לבקש גישה מעמנואל.', request:'בקשת גישה', launch:'כבר יש לי גישה · פתיחת המשחק', help:'אם נדרשת כניסה לחשבון,', signIn:'אפשר להיכנס באתר הרשמי', preview:'תצוגה מקדימה של המשחק', unavailable:'המשחק אינו זמין'}
+      en: {back:'Back to portfolio', access:'This game is available by invitation. To try it, request access from Emmanuel.', request:'Request access', launch:'I have access · Launch game', preview:'Game preview', unavailable:'Game unavailable'},
+      fr: {back:'Retour au portfolio', access:'Ce jeu est accessible sur invitation. Pour le découvrir, demandez un accès à Emmanuel.', request:'Demander un accès', launch:'J’ai déjà accès · Ouvrir le jeu', preview:'Aperçu du jeu', unavailable:'Jeu indisponible'},
+      he: {back:'חזרה לתיק העבודות', access:'המשחק זמין בהזמנה. כדי להתנסות בו, אפשר לבקש גישה מעמנואל.', request:'בקשת גישה', launch:'כבר יש לי גישה · פתיחת המשחק', preview:'תצוגה מקדימה של המשחק', unavailable:'המשחק אינו זמין'}
     };
     const games = {
-      kodkod: {name:'Kodkod', url:'https://kodkod.smadja99.chatgpt.site/'},
-      'eternal-jew': {name:'Les 100 plus grandes batailles de l’histoire', url:'https://eternal-odyssey-game.smadja99.chatgpt.site/', shot:'../assets/v49-12/games/batailles-native-v25.jpg'},
-      storia: {name:'Storia', url:'https://storia-studio-mx3fxrv3.smadja99.chatgpt.site/', shot:'../assets/v49-12/games/storia-native-v15.jpg'}
+      kodkod: {name:'Kodkod', url:'https://kodkod.flash-ai.pro/'},
+      'eternal-jew': {name:'Les 100 plus grandes batailles de l’histoire', url:'https://batailles.flash-ai.pro/', shot:'../assets/v49-12/games/batailles-native-v25.jpg'},
+      storia: {name:'Storia', url:'https://storia.flash-ai.pro/', shot:'../assets/v49-12/games/storia-native-v15.jpg'}
     };
     const params = new URLSearchParams(location.search);
     const lang = ['en','fr','he'].includes(params.get('lang')) ? params.get('lang') : 'en';
@@ -69,15 +61,6 @@
     byId('back').textContent = text.back;
     byId('current').textContent = game?.name || text.unavailable;
     document.title = byId('current').textContent + ' · Emmanuel Smadja';
-    function play(focus) {
-      byId('preview').hidden = true;
-      byId('player').hidden = false;
-      document.body.classList.add('playing');
-      const frame = byId('game-frame');
-      frame.title = game.name;
-      frame.src = game.url;
-      if (focus) frame.focus();
-    }
     if (game?.shot) {
       byId('preview').hidden = false;
       byId('title').textContent = game.name;
@@ -87,13 +70,9 @@
       byId('request').textContent = text.request;
       byId('request').href = page + '#contact';
       byId('launch').textContent = text.launch;
-      byId('launch').addEventListener('click', () => play(true));
-      byId('player-note').hidden = false;
-      byId('help').textContent = text.help;
-      byId('sign-in').textContent = text.signIn;
-      byId('sign-in').href = game.url;
+      byId('launch').href = game.url;
     } else if (game) {
-      play(false);
+      location.replace(game.url);
     }
   </script>
 </body>

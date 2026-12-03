@@ -1,4 +1,4 @@
-import {PAGES} from './v48-data.js?v=49.20';
+import {PAGES} from './v48-data.js?v=49.21';
 
 const mounts=new WeakMap();
 const clamp=value=>Math.max(0,Math.min(1,Number.isFinite(value)?value:0));
@@ -260,7 +260,7 @@ if (typeof document !== 'undefined' && document.querySelector('[data-portfolio49
  const oldHost = 'wonderself-immersive.smadja99.chatgpt.site';
  if (window.location.hostname === oldHost) {
   const route = {en: '', fr: 'fr.html', he: 'he.html'}[document.documentElement.lang] || '';
-  const address = new URL(route, 'https://wonderself.github.io/demos/portfolio/');
+  const address = new URL(route, 'https://portfolio.flash-ai.pro/');
   address.search = window.location.search;
   address.hash = window.location.hash;
   window.location.replace(address.href);
