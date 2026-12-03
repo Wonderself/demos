@@ -1,0 +1,1593 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-02",
+  "scope": "Original, visually reviewed screenshot selection checked against currently served products on 2 December 2026. Source QA demonstrations remain labelled; bounded HTTP checks do not claim a new browser capture.",
+  "projects": [
+    {
+      "id": "mmax",
+      "name": "MMAX",
+      "screenshots": [
+        {
+          "id": "mmax-rankings-current",
+          "src": "assets/v49-19/screenshots/mmax-rankings-top-20261201.png",
+          "fullSrc": "assets/v49-19/screenshots/mmax-rankings-top-20261201.png",
+          "width": 1440,
+          "height": 1000,
+          "fullWidth": 1440,
+          "fullHeight": 1000,
+          "bytes": 85882,
+          "fullBytes": 85882,
+          "sha256": "a2737be4a33412ffffec32506b05f6c86c09a13be9781c457d56affac60f5bd6",
+          "fullSha256": "a2737be4a33412ffffec32506b05f6c86c09a13be9781c457d56affac60f5bd6",
+          "type": "actual-screenshot",
+          "functionalRole": "ufc-ranking-browser-and-current-categories",
+          "caption": {
+            "fr": "Classements UFC · aperçu (01/12/2026)",
+            "en": "UFC rankings · preview (1 Dec 2026)",
+            "he": "דירוגי UFC · תצוגה (1.12.2026)"
+          },
+          "alt": {
+            "fr": "MMAX : interface anglaise des classements UFC, choix de l’année et de la catégorie de poids, liste de combattants et portraits sourcés lorsqu’une fiche est disponible.",
+            "en": "MMAX: English UFC rankings interface, year and weight-category selection, fighter list and sourced portraits when a linked profile is available.",
+            "he": "MMAX: ממשק דירוגי UFC באנגלית, בחירת שנה וקטגוריית משקל, רשימת לוחמים ודיוקנאות עם מקור כשקיים פרופיל מקושר."
+          },
+          "source": {
+            "kind": "existing-qa-browser-capture-with-current-live-bundle-match",
+            "repo": "Wonderself/mma",
+            "repository": "Wonderself/mma",
+            "repositoryCommit": "1b7e418214fe691e2c058da1280406c99541e908",
+            "commit": "bf3bc4173cdde81d24a1618d7bf92c1423752789",
+            "commitMeaning": "Exact source of the compiled frontend served locally during the retained native browser capture. The deployed merge source b2ac548f has an identical entry bundle, verified from the public origin on Dec2. This is not a new live-origin screenshot.",
+            "date": "2026-12-01",
+            "capturedDuringUTC": {
+              "startedAt": "2026-12-01T18:41:29.307Z",
+              "completedAt": "2026-12-01T18:44:02.940Z"
+            },
+            "status": "local-current-frontend-with-real-public-api",
+            "url": "https://mmax.flash-ai.pro/",
+            "version": "MMAX web58; entry-12e3752390dc5c6f5d99619cd1b43493.js",
+            "runtimeVersion": "entry-12e3752390dc5c6f5d99619cd1b43493.js",
+            "bundleSHA256": "58248efeef3d8a613055a27b71137d5eeaca702c84132489b85166c221cefc1f",
+            "currentOnlineCheck": {
+              "url": "https://mmax.flash-ai.pro/_expo/static/js/web/entry-12e3752390dc5c6f5d99619cd1b43493.js",
+              "status": 200,
+              "bytes": 3482924,
+              "sha256": "58248efeef3d8a613055a27b71137d5eeaca702c84132489b85166c221cefc1f",
+              "checkedAtUTC": "2026-12-02T18:57:04.924294+00:00"
+            },
+            "deployedSourceCommit": "b2ac548f37826ea12cf99d968c669f5cf4cfcc04",
+            "captureOrigin": "Existing upstream read-only native-browser QA of the exact compiled current frontend with real public API data. No reconstructed interface, new browser, source mutation, fixture data or screenshot editing.",
+            "transport": "Anonymous. Frontend files served locally under the simulated product origin; real public API GET/HEAD reads only. No private sessions, production writes or Auth.",
+            "browser": "Upstream Chromium/Playwright native browser; no new browser capture in this portfolio update.",
+            "evidence": "https://github.com/Wonderself/mma/blob/1b7e418214fe691e2c058da1280406c99541e908/docs/qa/visual-refresh-2026-12-01/gallery/README.md",
+            "limitations": "The overall gallery retains FAIL_OR_INCOMPLETE because other pages encountered provider/Mapbox telemetry guards. These two selected cases have no provider failures or page errors. The captures are original Dec1 QA, not newly taken on Dec2. Sports values are displayed product data, not independently verified facts.",
+            "language": "en",
+            "sourcePath": "docs/qa/visual-refresh-2026-12-01/gallery/selected-captures/1440-en-rankings-top.png",
+            "route": "/rankings",
+            "routeIsTemplate": false,
+            "viewport": {
+              "width": 1440,
+              "height": 1000,
+              "deviceScaleFactor": 1
+            },
+            "case": "1440-en-rankings",
+            "selectedCaseStatus": "PASS_VISUAL_READ_ONLY_LOCAL_CLIENT",
+            "selectedCaseProviderFailures": [],
+            "selectedCasePageErrors": []
+          },
+          "processing": {
+            "transform": "None — exact original PNG bytes",
+            "crop": false,
+            "resized": false,
+            "contentEdited": false,
+            "generatedUI": false
+          }
+        },
+        {
+          "id": "mmax-fighter-mobile-current",
+          "src": "assets/v49-19/screenshots/mmax-fighter-mobile-20261201.png",
+          "fullSrc": "assets/v49-19/screenshots/mmax-fighter-mobile-20261201.png",
+          "width": 320,
+          "height": 844,
+          "fullWidth": 320,
+          "fullHeight": 844,
+          "bytes": 42704,
+          "fullBytes": 42704,
+          "sha256": "5f0b0391cb1011e770cb17d452cfab7e46b5ad6815c3948cf1ab254474662c83",
+          "fullSha256": "5f0b0391cb1011e770cb17d452cfab7e46b5ad6815c3948cf1ab254474662c83",
+          "type": "actual-screenshot",
+          "functionalRole": "mobile-public-fighter-profile-and-source-credit",
+          "caption": {
+            "fr": "Fiche combattant mobile · aperçu (01/12/2026)",
+            "en": "Mobile fighter profile · preview (1 Dec 2026)",
+            "he": "פרופיל לוחם בנייד · תצוגה (1.12.2026)"
+          },
+          "alt": {
+            "fr": "MMAX : fiche mobile d’Ilia Topuria en français, en-tête complet, portrait chargé crédité à ESPN, catégorie et palmarès affichés par le produit.",
+            "en": "MMAX: French mobile Ilia Topuria profile, complete header, loaded portrait credited to ESPN, division and record displayed by the product.",
+            "he": "MMAX: פרופיל איליה טופוריה בצרפתית בנייד, כותרת מלאה, דיוקן טעון עם קרדיט ל־ESPN, קטגוריה ומאזן שמציג המוצר."
+          },
+          "source": {
+            "kind": "existing-qa-browser-capture-with-current-live-bundle-match",
+            "repo": "Wonderself/mma",
+            "repository": "Wonderself/mma",
+            "repositoryCommit": "1b7e418214fe691e2c058da1280406c99541e908",
+            "commit": "bf3bc4173cdde81d24a1618d7bf92c1423752789",
+            "commitMeaning": "Exact source of the compiled frontend served locally during the retained native browser capture. The deployed merge source b2ac548f has an identical entry bundle, verified from the public origin on Dec2. This is not a new live-origin screenshot.",
+            "date": "2026-12-01",
+            "capturedDuringUTC": {
+              "startedAt": "2026-12-01T18:41:29.307Z",
+              "completedAt": "2026-12-01T18:44:02.940Z"
+            },
+            "status": "local-current-frontend-with-real-public-api",
+            "url": "https://mmax.flash-ai.pro/",
+            "version": "MMAX web58; entry-12e3752390dc5c6f5d99619cd1b43493.js",
+            "runtimeVersion": "entry-12e3752390dc5c6f5d99619cd1b43493.js",
+            "bundleSHA256": "58248efeef3d8a613055a27b71137d5eeaca702c84132489b85166c221cefc1f",
+            "currentOnlineCheck": {
+              "url": "https://mmax.flash-ai.pro/_expo/static/js/web/entry-12e3752390dc5c6f5d99619cd1b43493.js",
+              "status": 200,
+              "bytes": 3482924,
+              "sha256": "58248efeef3d8a613055a27b71137d5eeaca702c84132489b85166c221cefc1f",
+              "checkedAtUTC": "2026-12-02T18:57:04.924294+00:00"
+            },
+            "deployedSourceCommit": "b2ac548f37826ea12cf99d968c669f5cf4cfcc04",
+            "captureOrigin": "Existing upstream read-only native-browser QA of the exact compiled current frontend with real public API data. No reconstructed interface, new browser, source mutation, fixture data or screenshot editing.",
+            "transport": "Anonymous. Frontend files served locally under the simulated product origin; real public API GET/HEAD reads only. No private sessions, production writes or Auth.",
+            "browser": "Upstream Chromium/Playwright native browser; no new browser capture in this portfolio update.",
+            "evidence": "https://github.com/Wonderself/mma/blob/1b7e418214fe691e2c058da1280406c99541e908/docs/qa/visual-refresh-2026-12-01/gallery/README.md",
+            "limitations": "The overall gallery retains FAIL_OR_INCOMPLETE because other pages encountered provider/Mapbox telemetry guards. These two selected cases have no provider failures or page errors. The captures are original Dec1 QA, not newly taken on Dec2. Sports values are displayed product data, not independently verified facts.",
+            "language": "fr",
+            "sourcePath": "docs/qa/visual-refresh-2026-12-01/gallery/selected-captures/320-fr-fighter-top.png",
+            "route": "/fighter/[id]",
+            "routeIsTemplate": true,
+            "viewport": {
+              "width": 320,
+              "height": 844,
+              "deviceScaleFactor": 1
+            },
+            "case": "320-fr-fighter",
+            "selectedCaseStatus": "PASS_VISUAL_READ_ONLY_LOCAL_CLIENT",
+            "selectedCaseProviderFailures": [],
+            "selectedCasePageErrors": []
+          },
+          "processing": {
+            "transform": "None — exact original PNG bytes",
+            "crop": false,
+            "resized": false,
+            "contentEdited": false,
+            "generatedUI": false
+          }
+        }
+      ],
+      "previousEvidence": "assets/v49-8/screenshots/MMAX-PROVENANCE.json"
+    },
+    {
+      "id": "trapeze",
+      "name": "Trapeze Stars",
+      "screenshots": [
+        {
+          "id": "trapeze-menu-20261201",
+          "src": "assets/v49-17/screenshots/trapeze-menu-20261201.png",
+          "fullSrc": "assets/v49-17/screenshots/trapeze-menu-20261201.png",
+          "width": 1280,
+          "height": 800,
+          "fullWidth": 1280,
+          "fullHeight": 800,
+          "bytes": 935956,
+          "fullBytes": 935956,
+          "sha256": "592222d2c855810fe6d9bc90b47285cbf4572e9d918b201d5387c33dcf3c5204",
+          "fullSha256": "592222d2c855810fe6d9bc90b47285cbf4572e9d918b201d5387c33dcf3c5204",
+          "type": "actual-screenshot",
+          "functionalRole": "game-home-and-native-pixel-character-selection",
+          "caption": {
+            "fr": "Accueil · personnages Pixel14 (01/12/2026)",
+            "en": "Home · Pixel14 characters (1 Dec 2026)",
+            "he": "דף הבית · דמויות Pixel14 (1.12.2026)"
+          },
+          "alt": {
+            "fr": "Trapeze Stars : accueil 3D de la marina, Marc et Claire en personnages pixelisés, choix du spectacle et bouton Play.",
+            "en": "Trapeze Stars: 3D marina home with pixel characters Marc and Claire, show selection and the Play button.",
+            "he": "Trapeze Stars: מסך פתיחה במרינה בתלת־ממד, מארק וקלייר כדמויות פיקסל, בחירת מופע וכפתור Play."
+          },
+          "source": {
+            "kind": "existing-github-actions-artifact",
+            "repo": "Wonderself/trapeze",
+            "repository": "Wonderself/trapeze",
+            "commit": "580875310d2a68058bcc82d0f3256f4c62b951cd",
+            "branch": "main",
+            "date": "2026-12-01",
+            "runId": 46715619454,
+            "runConclusion": "success",
+            "artifactId": 15525226824,
+            "artifactName": "trapeze-visual-audit-site",
+            "artifactCreatedAt": "2026-12-01T18:45:11Z",
+            "artifactSHA256": "bc24e09ef8b5d124553e2b833cbc23cbbebf6e1cd40002e2140d680d531a32cb",
+            "url": "https://wonderself.github.io/trapeze/",
+            "captureOrigin": "Existing upstream CI screenshots of the actual built application, with native-input checks. Downloaded and visually inspected for this portfolio update; no new browser, capture, workflow run or gameplay.",
+            "runtimeVersion": "assets/index-CPqcS6U_.js",
+            "bundleSHA256": "b953266ae0acd47d29282bf384acde56f807f9f23b33a5448726904911780995",
+            "liveBundleVerified": {
+              "url": "https://wonderself.github.io/trapeze/assets/index-CPqcS6U_.js",
+              "status": 200,
+              "bytes": 55858,
+              "sha256": "b953266ae0acd47d29282bf384acde56f807f9f23b33a5448726904911780995",
+              "date": "2026-12-01",
+              "note": "Current public JS bytes equal bundle hash in both retained capture reports; this is a bounded HTTP identity check, not new browser QA."
+            },
+            "version": "Pixel14; assets/index-CPqcS6U_.js",
+            "language": "en",
+            "runUrl": "https://github.com/Wonderself/trapeze/actions/runs/46715619454",
+            "route": "/",
+            "status": "current-upstream-ci-build-with-live-bundle-match",
+            "browser": "Upstream CI native-input browser capture; no new portfolio browser run.",
+            "member": "pages/menu-marina-1280x800.png",
+            "evidence": "https://github.com/Wonderself/trapeze/actions/runs/46715619454 · pages/site-smoke.json; PASS",
+            "viewport": {
+              "width": 1280,
+              "height": 800,
+              "deviceScaleFactor": 1
+            },
+            "limitations": "Fixed-step CI rendering and native inputs do not establish human gameplay or physical-device frame rate."
+          },
+          "processing": {
+            "transform": "None — exact original PNG bytes",
+            "crop": false,
+            "resized": false,
+            "contentEdited": false,
+            "generatedUI": false
+          }
+        },
+        {
+          "id": "trapeze-game-desktop-20261201",
+          "src": "assets/v49-19/screenshots/trapeze-game-desktop-20261201.png",
+          "fullSrc": "assets/v49-19/screenshots/trapeze-game-desktop-20261201.png",
+          "width": 1280,
+          "height": 720,
+          "fullWidth": 1280,
+          "fullHeight": 720,
+          "bytes": 741083,
+          "fullBytes": 741083,
+          "sha256": "648a5af177d574eca9fae2f5569ac6a90941388688e46cfe578b68037a67e9f9",
+          "fullSha256": "648a5af177d574eca9fae2f5569ac6a90941388688e46cfe578b68037a67e9f9",
+          "type": "actual-screenshot",
+          "functionalRole": "gameplay-native-pixel-character-desktop",
+          "caption": {
+            "fr": "Partie · personnage pixelisé et figures (01/12/2026)",
+            "en": "Gameplay · pixel character and aerial moves (1 Dec 2026)",
+            "he": "משחק · דמות פיקסל ותרגילים באוויר (1.12.2026)"
+          },
+          "alt": {
+            "fr": "Trapeze Stars : Claire pixelisée en plein saut au-dessus de la marina, avec les petites commandes de figures sur ordinateur et le pélican du jeu.",
+            "en": "Trapeze Stars: pixel character Claire mid-flight above the marina, with compact desktop aerial-move controls and the game’s pelican.",
+            "he": "Trapeze Stars: קלייר כדמות פיקסל באמצע קפיצה מעל המרינה, עם פקדי תרגילים קטנים למחשב והשקנאי של המשחק."
+          },
+          "source": {
+            "kind": "existing-github-actions-artifact",
+            "repo": "Wonderself/trapeze",
+            "repository": "Wonderself/trapeze",
+            "commit": "580875310d2a68058bcc82d0f3256f4c62b951cd",
+            "branch": "main",
+            "date": "2026-12-01",
+            "runId": 46715619454,
+            "runConclusion": "success",
+            "artifactId": 15525226824,
+            "artifactName": "trapeze-visual-audit-site",
+            "artifactCreatedAt": "2026-12-01T18:45:11Z",
+            "artifactSHA256": "bc24e09ef8b5d124553e2b833cbc23cbbebf6e1cd40002e2140d680d531a32cb",
+            "url": "https://wonderself.github.io/trapeze/",
+            "captureOrigin": "Existing upstream CI screenshots of the actual built application, with native-input checks. Downloaded and visually inspected for this portfolio update; no new browser, capture, workflow run or gameplay.",
+            "runtimeVersion": "assets/index-CPqcS6U_.js",
+            "bundleSHA256": "b953266ae0acd47d29282bf384acde56f807f9f23b33a5448726904911780995",
+            "liveBundleVerified": {
+              "url": "https://wonderself.github.io/trapeze/assets/index-CPqcS6U_.js",
+              "status": 200,
+              "bytes": 55858,
+              "sha256": "b953266ae0acd47d29282bf384acde56f807f9f23b33a5448726904911780995",
+              "date": "2026-12-02",
+              "note": "Current public JS bytes equal bundle hash in both retained capture reports; this is a bounded HTTP identity check, not new browser QA."
+            },
+            "version": "Pixel14; assets/index-CPqcS6U_.js",
+            "language": "en",
+            "runUrl": "https://github.com/Wonderself/trapeze/actions/runs/46715619454",
+            "route": "/",
+            "status": "current-upstream-ci-build-with-live-bundle-match",
+            "browser": "Upstream CI native-input browser capture; no new portfolio browser run.",
+            "member": "pages/figures-active-1280x720.png",
+            "evidence": "https://github.com/Wonderself/trapeze/actions/runs/46715619454 · pages/site-smoke.json; PASS, failures0, bundle verified. Original artifact member preserves full desktop game frame.",
+            "viewport": {
+              "width": 1280,
+              "height": 720,
+              "deviceScaleFactor": 1
+            },
+            "limitations": "Fixed-step CI rendering and native inputs do not establish human gameplay or physical-device frame rate.",
+            "httpRevalidatedAt": "2026-12-02",
+            "qualityReview": "Original PNG visually inspected on 2 Dec: complete Pixel14 desktop scene, visible character and environment, compact HUD. Selected over the previous touch landscape image because its large touch buttons obscured the scene."
+          },
+          "processing": {
+            "transform": "None — exact original native PNG bytes",
+            "crop": false,
+            "resized": false,
+            "contentEdited": false,
+            "generatedUI": false
+          }
+        }
+      ],
+      "previousEvidence": "assets/v49-8/screenshots/TRAPEZE-PROVENANCE.json"
+    },
+    {
+      "id": "apptiv",
+      "name": "APPTIV",
+      "screenshots": [
+        {
+          "id": "apptiv-search-preferences-20261201",
+          "width": 390,
+          "height": 844,
+          "fullWidth": 390,
+          "fullHeight": 844,
+          "bytes": 68454,
+          "fullBytes": 68454,
+          "sha256": "15e525c79f8c7328cb6ce8024d1734cbc587d946eaffa43c3839ab29538c9220",
+          "fullSha256": "15e525c79f8c7328cb6ce8024d1734cbc587d946eaffa43c3839ab29538c9220",
+          "type": "actual-screenshot",
+          "functionalRole": "search-preference-review",
+          "caption": {
+            "fr": "Préparer sa recherche · démonstration mobile (01/12/2026)",
+            "en": "Prepare a search · mobile demonstration (1 Dec 2026)",
+            "he": "הכנת חיפוש · הדגמה בנייד (1.12.2026)"
+          },
+          "alt": {
+            "fr": "APPTIV : récapitulatif mobile des préférences de recherche, langues, lieu, métier et date de publication, avec critères à confirmer.",
+            "en": "APPTIV: mobile search-preference summary with languages, location, role and publication window, before confirming the search.",
+            "he": "APPTIV: סיכום העדפות חיפוש בנייד עם שפות, מיקום, תפקיד וטווח פרסום, לפני אישור החיפוש."
+          },
+          "source": {
+            "kind": "existing-github-actions-isolated-browser-fixture",
+            "repository": "Wonderself/Apptiv",
+            "repo": "Wonderself/Apptiv",
+            "commit": "12f42300952ed4337c788932320352ff5c97a8bb",
+            "branch": "main",
+            "version": "12f42300952ed4337c788932320352ff5c97a8bb",
+            "date": "2026-12-01",
+            "dateMeaning": "Workflow artifact created at 18:46:58Z; report observes screenshot scenario execution during 18:46:23–18:46:54Z. Individual screenshot timestamp not recorded.",
+            "language": "en",
+            "status": "latest-source-isolated-browser-demonstration",
+            "url": "https://apptiv.flash-ai.pro/workspace?lang=en&view=discover",
+            "route": "/tests/harness-local/search.html?journey=onboarding&lang=en",
+            "captureBaseURL": "http://127.0.0.1:33405",
+            "captureOrigin": "Existing native upstream Chromium QA screenshot retrieved through the connected GitHub artifact API; no new browser capture or workflow run.",
+            "workflowRunId": 46717382125,
+            "workflowRunURL": "https://github.com/Wonderself/Apptiv/actions/runs/46717382125",
+            "workflowConclusion": "success",
+            "artifactId": 15526621668,
+            "artifactArchiveSHA256": "8def8830adfb1b73feae9a12809ad6242831e925106a4c6c303b4d399a819d3a",
+            "artifactArchivePath": "search-setup-mobile.png",
+            "captureScriptPath": "scripts/smoke-search-browser.mjs",
+            "captureScriptGitBlob": "e3de425e2b0f7450c5f4f068a840ee7d9e4b11a2",
+            "captureScriptURL": "https://github.com/Wonderself/Apptiv/blob/12f42300952ed4337c788932320352ff5c97a8bb/scripts/smoke-search-browser.mjs",
+            "reportPath": "artifact/report.json",
+            "reportSHA256": "3d5dd54ed72ae6d523b295fabffc1215de1061721b351f134f57a0569cc089d7",
+            "limitations": "Real latest-source Chromium/React UI retained from CI, not captured from the online app. Isolated APIs/local profile. No synthetic employer or AI response is visible in this selected pair. First image shows explicitly prepared demo preferences. Second replays unchanged real public Wolt source rows captured 1 Dec13:42:49Z; missing work arrangement remains unknown. No live listing availability promise.",
+            "processing": "None — original upstream PNG bytes unchanged.",
+            "review": "Inspected original full image with view_image. Clean product UI, no SMOKE employer/test tokens, no private contacts, no fake AI answer; mobile viewport screenshot remains naturally scrolled.",
+            "liveOriginCheckedAtUTC": "2026-12-02T18:56:05.533548+00:00",
+            "liveOriginHTTPStatus": 200,
+            "onlineRuntimeIdentity": "Unverified; /api/release is not available. Public origin frontend responds, but no signed-in browser capture or source-to-live hash binding was obtained.",
+            "data": "Explicit local demonstration search profile with no private account data.",
+            "deployedSourceEvidence": {
+              "checkedAtUTC": "2026-12-02T19:05:04.597130+00:00",
+              "latestObservedProductionWorkflow": {
+                "url": "https://github.com/Wonderself/Apptiv/actions/runs/46718903606",
+                "id": 46718903606,
+                "sourceSha": "12f42300952ed4337c788932320352ff5c97a8bb",
+                "conclusion": "success",
+                "createdAt": "2026-12-01T18:47:50Z"
+              },
+              "artifact": {
+                "id": 15525852703,
+                "name": "apptiv-release-proofs-20261201-cv-search-12f4230",
+                "sha256": "4c341497cbc64504333b7b0fab8f93ce865db895dc80c93216c3ba99951fb4e6",
+                "member": "release-proof.json"
+              },
+              "verifiedRelease": {
+                "kind": "APPTIV_VERIFIED_RELEASE",
+                "sourceSha": "12f42300952ed4337c788932320352ff5c97a8bb",
+                "verified": true,
+                "verifiedAt": "2026-12-01T18:51:53.893Z",
+                "imageId": "sha256:524288905534ac0d595899036c88afe5e2072c21a01c22e5b97bd5f0b97107c9",
+                "deploymentUuid": "ei3mbps40bqeq5nmmd9gzbmk",
+                "autoRollbackPerformed": false
+              },
+              "postReleaseQA": {
+                "kind": "APPTIV_POST_RELEASE_QA",
+                "ok": true,
+                "sourceSha": "12f42300952ed4337c788932320352ff5c97a8bb",
+                "verifiedAt": "2026-12-01T18:52:00.729Z"
+              },
+              "currentPublicHTTP": {
+                "url": "https://apptiv.flash-ai.pro/",
+                "status": 200,
+                "scripts": [
+                  "/_next/static/chunks/rolldown-runtime-XKyaHtl9.js",
+                  "/_next/static/chunks/framework-CZYbymlE.js",
+                  "/_next/static/chunks/vinext-BOUSJgJR.js",
+                  "/_next/static/chunks/index-rHOOxWYk.js"
+                ],
+                "readinessURL": "https://apptiv.flash-ai.pro/api/health/ready",
+                "readinessStatus": 200,
+                "readinessBody": {
+                  "status": "ready"
+                }
+              },
+              "scope": "A successful retained controlled-release receipt verifies that exact source12f4230 was deployed Dec1, with post-release checks. No later controlled-production workflow was observed in the recent100runs checked Dec2. Public site and readiness still HTTP200. Public readiness exposes no current commit stamp, so this is a deployment-receipt binding plus current reachability, not a newly authenticated live runtime probe. Screenshots remain original isolated local QA of that deployed source with API fixtures; they are not live-origin screenshots."
+            }
+          },
+          "selectionReason": "Cleanest available latest-source UI views: illustrates explicit search preferences and honest missing-data review without cluttered SMOKE fixture strings or fabricated provider output. Both are narrow mobile views; a new authorized live workspace capture would be better.",
+          "src": "assets/v49-19/screenshots/apptiv-search-preferences-20261201.png",
+          "fullSrc": "assets/v49-19/screenshots/apptiv-search-preferences-20261201.png",
+          "processing": {
+            "transform": "None — exact original PNG bytes",
+            "crop": false,
+            "resized": false,
+            "contentEdited": false,
+            "generatedUI": false
+          }
+        },
+        {
+          "id": "apptiv-real-listing-replay-20261201",
+          "width": 390,
+          "height": 844,
+          "fullWidth": 390,
+          "fullHeight": 844,
+          "bytes": 61016,
+          "fullBytes": 61016,
+          "sha256": "079444decd8737a78a5bdae42947d62e3c7eca3deccb6c0becfa8799b643b86c",
+          "fullSha256": "079444decd8737a78a5bdae42947d62e3c7eca3deccb6c0becfa8799b643b86c",
+          "type": "actual-screenshot",
+          "functionalRole": "real-public-listing-replay",
+          "caption": {
+            "fr": "Examiner une offre · démonstration (01/12/2026)",
+            "en": "Review a listing · demonstration (1 Dec 2026)",
+            "he": "בדיקת משרה · הדגמה (1.12.2026)"
+          },
+          "alt": {
+            "fr": "APPTIV : annonce publique Wolt Supply Chain Planner, informations manquantes signalées et actions pour ouvrir la source ou préparer son ajout ; rejeu local de l’annonce originale.",
+            "en": "APPTIV: public Wolt Supply Chain Planner listing, missing information and actions to view the source or prepare import; local replay of the original listing.",
+            "he": "APPTIV: משרת Supply Chain Planner ציבורית של Wolt, מידע חסר ואפשרויות לפתיחת המקור או הכנה להוספה; שחזור מקומי של המודעה המקורית."
+          },
+          "source": {
+            "kind": "existing-github-actions-isolated-browser-fixture",
+            "repository": "Wonderself/Apptiv",
+            "repo": "Wonderself/Apptiv",
+            "commit": "12f42300952ed4337c788932320352ff5c97a8bb",
+            "branch": "main",
+            "version": "12f42300952ed4337c788932320352ff5c97a8bb",
+            "date": "2026-12-01",
+            "dateMeaning": "Workflow artifact created at 18:46:58Z; report observes screenshot scenario execution during 18:46:23–18:46:54Z. Individual screenshot timestamp not recorded.",
+            "language": "en",
+            "status": "latest-source-isolated-browser-demonstration",
+            "url": "https://apptiv.flash-ai.pro/workspace?lang=en&view=discover",
+            "route": "/workspace?lang=en&view=discover",
+            "captureBaseURL": "http://127.0.0.1:33405",
+            "captureOrigin": "Existing native upstream Chromium QA screenshot retrieved through the connected GitHub artifact API; no new browser capture or workflow run.",
+            "workflowRunId": 46717382125,
+            "workflowRunURL": "https://github.com/Wonderself/Apptiv/actions/runs/46717382125",
+            "workflowConclusion": "success",
+            "artifactId": 15526621668,
+            "artifactArchiveSHA256": "8def8830adfb1b73feae9a12809ad6242831e925106a4c6c303b4d399a819d3a",
+            "artifactArchivePath": "public-wolt-replay-mobile.png",
+            "captureScriptPath": "scripts/smoke-search-browser.mjs",
+            "captureScriptGitBlob": "e3de425e2b0f7450c5f4f068a840ee7d9e4b11a2",
+            "captureScriptURL": "https://github.com/Wonderself/Apptiv/blob/12f42300952ed4337c788932320352ff5c97a8bb/scripts/smoke-search-browser.mjs",
+            "reportPath": "artifact/report.json",
+            "reportSHA256": "3d5dd54ed72ae6d523b295fabffc1215de1061721b351f134f57a0569cc089d7",
+            "limitations": "Real latest-source Chromium/React UI retained from CI, not captured from the online app. Isolated APIs/local profile. No synthetic employer or AI response is visible in this selected pair. First image shows explicitly prepared demo preferences. Second replays unchanged real public Wolt source rows captured 1 Dec13:42:49Z; missing work arrangement remains unknown. No live listing availability promise.",
+            "processing": "None — original upstream PNG bytes unchanged.",
+            "review": "Inspected original full image with view_image. Clean product UI, no SMOKE employer/test tokens, no private contacts, no fake AI answer; mobile viewport screenshot remains naturally scrolled.",
+            "liveOriginCheckedAtUTC": "2026-12-02T18:56:05.533548+00:00",
+            "liveOriginHTTPStatus": 200,
+            "onlineRuntimeIdentity": "Unverified; /api/release is not available. Public origin frontend responds, but no signed-in browser capture or source-to-live hash binding was obtained.",
+            "data": "Unmodified excerpt of a real Wolt public snapshot, captured2026-12-01T13:42:49Z, rendered by the latest actual frontend using isolated backend fixtures.",
+            "deployedSourceEvidence": {
+              "checkedAtUTC": "2026-12-02T19:05:04.597130+00:00",
+              "latestObservedProductionWorkflow": {
+                "url": "https://github.com/Wonderself/Apptiv/actions/runs/46718903606",
+                "id": 46718903606,
+                "sourceSha": "12f42300952ed4337c788932320352ff5c97a8bb",
+                "conclusion": "success",
+                "createdAt": "2026-12-01T18:47:50Z"
+              },
+              "artifact": {
+                "id": 15525852703,
+                "name": "apptiv-release-proofs-20261201-cv-search-12f4230",
+                "sha256": "4c341497cbc64504333b7b0fab8f93ce865db895dc80c93216c3ba99951fb4e6",
+                "member": "release-proof.json"
+              },
+              "verifiedRelease": {
+                "kind": "APPTIV_VERIFIED_RELEASE",
+                "sourceSha": "12f42300952ed4337c788932320352ff5c97a8bb",
+                "verified": true,
+                "verifiedAt": "2026-12-01T18:51:53.893Z",
+                "imageId": "sha256:524288905534ac0d595899036c88afe5e2072c21a01c22e5b97bd5f0b97107c9",
+                "deploymentUuid": "ei3mbps40bqeq5nmmd9gzbmk",
+                "autoRollbackPerformed": false
+              },
+              "postReleaseQA": {
+                "kind": "APPTIV_POST_RELEASE_QA",
+                "ok": true,
+                "sourceSha": "12f42300952ed4337c788932320352ff5c97a8bb",
+                "verifiedAt": "2026-12-01T18:52:00.729Z"
+              },
+              "currentPublicHTTP": {
+                "url": "https://apptiv.flash-ai.pro/",
+                "status": 200,
+                "scripts": [
+                  "/_next/static/chunks/rolldown-runtime-XKyaHtl9.js",
+                  "/_next/static/chunks/framework-CZYbymlE.js",
+                  "/_next/static/chunks/vinext-BOUSJgJR.js",
+                  "/_next/static/chunks/index-rHOOxWYk.js"
+                ],
+                "readinessURL": "https://apptiv.flash-ai.pro/api/health/ready",
+                "readinessStatus": 200,
+                "readinessBody": {
+                  "status": "ready"
+                }
+              },
+              "scope": "A successful retained controlled-release receipt verifies that exact source12f4230 was deployed Dec1, with post-release checks. No later controlled-production workflow was observed in the recent100runs checked Dec2. Public site and readiness still HTTP200. Public readiness exposes no current commit stamp, so this is a deployment-receipt binding plus current reachability, not a newly authenticated live runtime probe. Screenshots remain original isolated local QA of that deployed source with API fixtures; they are not live-origin screenshots."
+            }
+          },
+          "selectionReason": "Cleanest available latest-source UI views: illustrates explicit search preferences and honest missing-data review without cluttered SMOKE fixture strings or fabricated provider output. Both are narrow mobile views; a new authorized live workspace capture would be better.",
+          "src": "assets/v49-19/screenshots/apptiv-real-listing-replay-20261201.png",
+          "fullSrc": "assets/v49-19/screenshots/apptiv-real-listing-replay-20261201.png",
+          "processing": {
+            "transform": "None — exact original PNG bytes",
+            "crop": false,
+            "resized": false,
+            "contentEdited": false,
+            "generatedUI": false
+          }
+        }
+      ],
+      "previousEvidence": "assets/v41/screenshots/APPTIV-PROVENANCE.json"
+    },
+    {
+      "id": "regis",
+      "name": "DIGITUP",
+      "screenshots": [
+        {
+          "id": "digitup-us-20261130",
+          "type": "actual-screenshot",
+          "functionalRole": "funding-search-us",
+          "src": "assets/v49-19/screenshots/digitup-us-20261130.png",
+          "width": 1440,
+          "height": 2638,
+          "bytes": 431095,
+          "sha256": "964f2d90e084d6728dff7d2a74bb477b7d49ff06e944f168a3e4831bdce9fbeb",
+          "fullSrc": "assets/v49-19/screenshots/digitup-us-20261130.png",
+          "fullWidth": 1440,
+          "fullHeight": 2638,
+          "fullBytes": 431095,
+          "fullSha256": "964f2d90e084d6728dff7d2a74bb477b7d49ff06e944f168a3e4831bdce9fbeb",
+          "caption": {
+            "en": "United States · funding search (29 Nov 2026)",
+            "fr": "États-Unis · recherche de financements (29/11/2026)",
+            "he": "ארצות הברית · חיפוש מימון (29.11.2026)"
+          },
+          "alt": {
+            "en": "DIGITUP interface in English: country selector, funding search, category filters and US opportunity cards linked to their original sources.",
+            "fr": "Interface DIGITUP en anglais : choix du pays, recherche de financements, filtres par catégorie et opportunités américaines avec liens vers les sources originales.",
+            "he": "ממשק DIGITUP באנגלית: בחירת מדינה, חיפוש מימון, סינון לפי סוג וכרטיסי הזדמנויות בארצות הברית עם קישורים למקורות המקוריים."
+          },
+          "source": {
+            "kind": "existing-github-actions-qa-browser-capture",
+            "repo": "Wonderself/Regis",
+            "repositoryCommit": "9f68ae8d8b9908eda5e9da2d1647b91746389994",
+            "commit": "9f68ae8d8b9908eda5e9da2d1647b91746389994",
+            "commitMeaning": "Exact source commit of the retained CI capture; anonymous /api/release independently confirms the same commit is currently online on 2 Dec 2026. Not a new live browser capture.",
+            "date": "2026-11-29",
+            "retrievedDateUTC": "2026-11-30",
+            "capturedDuringUTC": {
+              "startedAt": "2026-11-29T22:15:59.837Z",
+              "completedAt": "2026-11-29T22:16:55.195Z"
+            },
+            "language": "en-US",
+            "status": "ci-capture-of-current-online-source",
+            "captureOrigin": "Existing upstream GitHub Actions QA capture, retrieved through the connected GitHub artifact API. No browser or screenshot creation in this task.",
+            "sourcePath": "visual-audit/funding-us-1440.png",
+            "gitBlob": null,
+            "gitBlobMeaning": "PNG is stored in a GitHub Actions artifact, not a committed repository blob.",
+            "url": "https://regis.flash-ai.pro/funding/us",
+            "route": "/funding/us",
+            "captureBaseURL": "http://localhost:3500",
+            "viewport": {
+              "width": 1440,
+              "height": 1000
+            },
+            "fullPage": true,
+            "runtimeVersion": "9f68ae8d8b9908eda5e9da2d1647b91746389994",
+            "version": "9f68ae8d8b9908eda5e9da2d1647b91746389994",
+            "browser": "Chromium through Playwright; exact browser version not recorded in the retained report.",
+            "workflowRunId": 46316005430,
+            "workflowRunURL": "https://github.com/Wonderself/Regis/actions/runs/46316005430",
+            "workflowConclusion": "success",
+            "artifactId": 15332445833,
+            "artifactArchivePath": "visual-audit/funding-us-1440.png",
+            "artifactArchiveSHA256": "42deaf2d8600c9fa0fcd35695a7685768723ab51eb3bbd3312568b4cbf65b959",
+            "captureScriptPath": "scripts/visual-audit.mjs",
+            "captureScriptGitBlob": "f3d77b52a76cc339a53b759c0f918cf724c62b02",
+            "captureScriptURL": "https://github.com/Wonderself/Regis/blob/9f68ae8d8b9908eda5e9da2d1647b91746389994/scripts/visual-audit.mjs",
+            "evidence": "visual-audit/report.json inside the same artifact",
+            "evidenceSHA256": "97802818398ca2fa75dc0305b6c4e7126e3982f3ba7cb5c668005b256a8e815d",
+            "reportedChecks": {
+              "status": 200,
+              "overflow": 0,
+              "heading": "Find financial support.",
+              "mainCount": 1,
+              "h1Count": 1,
+              "url": "/funding/us",
+              "language": "en-US",
+              "missingStylesheets": [],
+              "brokenImages": [],
+              "privateWorkspaceCount": 0,
+              "operatorKeyCount": 0,
+              "errors": []
+            },
+            "transport": "Isolated local production build; anonymous discovery; no sign-in, private workspace or real credentials; external integrations disabled.",
+            "limitations": "Retained unchanged native CI screenshot of the exact source currently online. Capture was made 29 Nov 2026, release identity rechecked 2 Dec. Environment and catalog data at capture time can differ; no new browser screenshot was possible.",
+            "currentOnlineReleaseCheck": {
+              "url": "https://regis.flash-ai.pro/api/release",
+              "checkedAtUTC": "2026-12-02T18:56:05.533548+00:00",
+              "release": {
+                "schemaVersion": 1,
+                "commit": "9f68ae8d8b9908eda5e9da2d1647b91746389994",
+                "builtAt": "2026-11-29T22:21:15.022Z"
+              },
+              "exactCommitMatchesCapture": true
+            }
+          },
+          "processing": {
+            "transform": "None — exact original PNG bytes",
+            "crop": false,
+            "resized": false,
+            "contentEdited": false,
+            "generatedUI": false
+          },
+          "selectionReason": "Full-width coherent native funding interface, no synthetic profile or mock provider response. Source identity matches the current online release exactly."
+        },
+        {
+          "id": "digitup-fr-20261130",
+          "type": "actual-screenshot",
+          "functionalRole": "funding-search-fr",
+          "src": "assets/v49-19/screenshots/digitup-fr-20261130.png",
+          "width": 1440,
+          "height": 2526,
+          "bytes": 380372,
+          "sha256": "07adaca30533933804b435e9f26f802383723b75bf4a94e9b781ca9516124b2b",
+          "fullSrc": "assets/v49-19/screenshots/digitup-fr-20261130.png",
+          "fullWidth": 1440,
+          "fullHeight": 2526,
+          "fullBytes": 380372,
+          "fullSha256": "07adaca30533933804b435e9f26f802383723b75bf4a94e9b781ca9516124b2b",
+          "caption": {
+            "en": "France · funding search in French (29 Nov 2026)",
+            "fr": "France · recherche de financements en français (29/11/2026)",
+            "he": "צרפת · חיפוש מימון בצרפתית (29.11.2026)"
+          },
+          "alt": {
+            "en": "DIGITUP interface in French: France selected, funding search, six funding categories and cards showing providers, eligibility disclosures and original-source links.",
+            "fr": "Interface DIGITUP en français : pays France sélectionné, recherche, six catégories de financements et fiches avec organismes, critères repliables et liens vers les sources.",
+            "he": "ממשק DIGITUP בצרפתית: צרפת נבחרת, חיפוש, שש קטגוריות מימון וכרטיסים עם הגופים המציעים, תנאי זכאות נפתחים וקישורים למקורות."
+          },
+          "source": {
+            "kind": "existing-github-actions-qa-browser-capture",
+            "repo": "Wonderself/Regis",
+            "repositoryCommit": "9f68ae8d8b9908eda5e9da2d1647b91746389994",
+            "commit": "9f68ae8d8b9908eda5e9da2d1647b91746389994",
+            "commitMeaning": "Exact source commit of the retained CI capture; anonymous /api/release independently confirms the same commit is currently online on 2 Dec 2026. Not a new live browser capture.",
+            "date": "2026-11-29",
+            "retrievedDateUTC": "2026-11-30",
+            "capturedDuringUTC": {
+              "startedAt": "2026-11-29T22:15:59.837Z",
+              "completedAt": "2026-11-29T22:16:55.195Z"
+            },
+            "language": "fr-FR",
+            "status": "ci-capture-of-current-online-source",
+            "captureOrigin": "Existing upstream GitHub Actions QA capture, retrieved through the connected GitHub artifact API. No browser or screenshot creation in this task.",
+            "sourcePath": "visual-audit/catalogue-fr-1440.png",
+            "gitBlob": null,
+            "gitBlobMeaning": "PNG is stored in a GitHub Actions artifact, not a committed repository blob.",
+            "url": "https://regis.flash-ai.pro/fr/aides",
+            "route": "/fr/aides",
+            "captureBaseURL": "http://localhost:3500",
+            "viewport": {
+              "width": 1440,
+              "height": 1000
+            },
+            "fullPage": true,
+            "runtimeVersion": "9f68ae8d8b9908eda5e9da2d1647b91746389994",
+            "version": "9f68ae8d8b9908eda5e9da2d1647b91746389994",
+            "browser": "Chromium through Playwright; exact browser version not recorded in the retained report.",
+            "workflowRunId": 46316005430,
+            "workflowRunURL": "https://github.com/Wonderself/Regis/actions/runs/46316005430",
+            "workflowConclusion": "success",
+            "artifactId": 15332445833,
+            "artifactArchivePath": "visual-audit/catalogue-fr-1440.png",
+            "artifactArchiveSHA256": "42deaf2d8600c9fa0fcd35695a7685768723ab51eb3bbd3312568b4cbf65b959",
+            "captureScriptPath": "scripts/visual-audit.mjs",
+            "captureScriptGitBlob": "f3d77b52a76cc339a53b759c0f918cf724c62b02",
+            "captureScriptURL": "https://github.com/Wonderself/Regis/blob/9f68ae8d8b9908eda5e9da2d1647b91746389994/scripts/visual-audit.mjs",
+            "evidence": "visual-audit/report.json inside the same artifact",
+            "evidenceSHA256": "97802818398ca2fa75dc0305b6c4e7126e3982f3ba7cb5c668005b256a8e815d",
+            "reportedChecks": {
+              "status": 200,
+              "overflow": 0,
+              "heading": "Trouvez un financement.",
+              "mainCount": 1,
+              "h1Count": 1,
+              "url": "/fr/aides",
+              "language": "fr-FR",
+              "missingStylesheets": [],
+              "brokenImages": [],
+              "privateWorkspaceCount": 0,
+              "operatorKeyCount": 0,
+              "errors": []
+            },
+            "transport": "Isolated local production build; anonymous discovery; no sign-in, private workspace or real credentials; external integrations disabled.",
+            "limitations": "Retained unchanged native CI screenshot of the exact source currently online. Capture was made 29 Nov 2026, release identity rechecked 2 Dec. Environment and catalog data at capture time can differ; no new browser screenshot was possible.",
+            "currentOnlineReleaseCheck": {
+              "url": "https://regis.flash-ai.pro/api/release",
+              "checkedAtUTC": "2026-12-02T18:56:05.533548+00:00",
+              "release": {
+                "schemaVersion": 1,
+                "commit": "9f68ae8d8b9908eda5e9da2d1647b91746389994",
+                "builtAt": "2026-11-29T22:21:15.022Z"
+              },
+              "exactCommitMatchesCapture": true
+            }
+          },
+          "processing": {
+            "transform": "None — exact original PNG bytes",
+            "crop": false,
+            "resized": false,
+            "contentEdited": false,
+            "generatedUI": false
+          },
+          "selectionReason": "Full-width coherent native funding interface, no synthetic profile or mock provider response. Source identity matches the current online release exactly."
+        }
+      ],
+      "previousEvidence": "assets/v49-8/screenshots/DIGITUP-PROVENANCE.json"
+    }
+  ],
+  "selectionReview": {
+    "cinegeny": {
+      "recommendation": "Retain the two complete original production screenshots. Public runtime fingerprints remain current; browser unavailable, so preserve actual 29 Nov capture dates.",
+      "currentURL": "https://cinegeny.com",
+      "domain": "Own product domain confirmed by actual HTTP200 at cinegeny.com.",
+      "sourceReview": [
+        {
+          "kind": "live-production-browser-capture",
+          "url": "https://cinegeny.com/bandes-annonces",
+          "route": "/bandes-annonces",
+          "status": "production",
+          "date": "2026-11-29T15:22:26.177Z",
+          "language": "en",
+          "browser": "System Chromium 156.0.8078.79 via existing Playwright",
+          "viewport": {
+            "width": 1440,
+            "height": 1000,
+            "deviceScaleFactor": 1
+          },
+          "version": "Live deployment observed on 2026-11-29; repository commit not inferred. Public webpack fingerprint: webpack-2639e365e6b79da6.js.",
+          "captureOrigin": "Native product QA screenshot loop adapted from Wonderself/cinegeny-site/scripts/qa.mjs, source blob d03b1d5d0e8202e909db5783608df3e3e3a42533. No portfolio browser QA.",
+          "session": "Anonymous; essential cookies selected using the real consent button. No credentials, account, personal data or fixture injection.",
+          "httpStatus": 200,
+          "pageTitle": "Festival trailers — CINEGENY",
+          "pageErrors": [],
+          "evidence": "assets/v41/screenshots/CINEGENY-PROVENANCE.json#cinegeny-catalogue",
+          "originalPath": "research/v41/cinegeny/raw/cinegeny-catalogue-20261129.png",
+          "originalDimensions": [
+            1440,
+            1000
+          ],
+          "originalSHA256": "185a8b4dce98b667278a7cc545f27e19c5850f316b8b331ed71d2219e89c0f65",
+          "crop": null,
+          "transform": "None. Exact original native PNG bytes; no crop, overlay, reconstruction, filtering or re-render.",
+          "httpRevalidatedAt": "2026-12-02",
+          "httpRevalidation": {
+            "id": "cinegeny",
+            "url": "https://cinegeny.com/bandes-annonces",
+            "finalUrl": "https://cinegeny.com/bandes-annonces",
+            "status": 200,
+            "sha256": "8f42fb3d96e167f217d836c4c3af7872777bc2abeb2de3bdc332446e2f43cfda",
+            "bytes": 336443,
+            "title": "Festival trailers — CINEGENY",
+            "scripts": [
+              "/_next/static/chunks/4bd1b696-8cd12253b448cc13.js",
+              "/_next/static/chunks/3794-ceecc1d3ff51df5c.js",
+              "/_next/static/chunks/main-app-9ba18822a3e68338.js",
+              "/_next/static/chunks/1697-31d06110b6cb1233.js",
+              "/_next/static/chunks/app/(public)/loading-74bebabc3780b32a.js",
+              "/_next/static/chunks/aaea2bcf-32827df208497f38.js",
+              "/_next/static/chunks/8500-63a4afbeacab3b52.js",
+              "/_next/static/chunks/8409-54d700d811f21fdf.js",
+              "/_next/static/chunks/6609-d766ff132e471a4a.js",
+              "/_next/static/chunks/8437-6e083d946181c622.js",
+              "/_next/static/chunks/1506-1b63d3b56afe2d26.js",
+              "/_next/static/chunks/8367-10ee26ed8907761c.js",
+              "/_next/static/chunks/4921-b3d7f2aaedf87e08.js",
+              "/_next/static/chunks/553-8a80287dded4966f.js",
+              "/_next/static/chunks/6632-23fcd44aabaec87c.js",
+              "/_next/static/chunks/6491-44874c9135ce8f43.js",
+              "/_next/static/chunks/6985-2437bfd4bb761773.js",
+              "/_next/static/chunks/3264-6b57dce738b0d86c.js",
+              "/_next/static/chunks/1332-ecc2681ccf2c3a41.js",
+              "/_next/static/chunks/1200-b75754ee9b15a279.js",
+              "/_next/static/chunks/6713-b4fbe216ae464140.js",
+              "/_next/static/chunks/4438-512a838d766f51cb.js",
+              "/_next/static/chunks/app/page-68eabbec687258be.js",
+              "/_next/static/chunks/app/(public)/error-69d13f9a187866f8.js",
+              "/_next/static/chunks/app/global-error-6f68dff20103a131.js",
+              "/_next/static/chunks/5574-87dc543d8171ad17.js",
+              "/_next/static/chunks/app/layout-dea4efcd7d18b0c6.js",
+              "/_next/static/chunks/app/error-6e2106f205e19be2.js",
+              "/_next/static/chunks/app/(public)/bandes-annonces/page-53d021302cba66ac.js",
+              "/_next/static/chunks/app/(auth)/layout-3db0d52dc4bf0467.js",
+              "/_next/static/chunks/app/not-found-441ce281706df6ea.js",
+              "/_next/static/chunks/polyfills-42372ed130431b0a.js",
+              "/_next/static/chunks/webpack-2639e365e6b79da6.js"
+            ]
+          },
+          "revalidationScope": "Original screenshot capture date stays 29 Nov. Dec2 HTTP routes still serve the same documented public webpack and route bundle identities. This is not a fresh rendered capture and does not establish every dynamic catalogue item as unchanged.",
+          "qualityReview": "Original PNG visually inspected on 2 Dec: all six catalogue posters loaded, clean studio interface, no loading/error/sign-in wall or private data."
+        },
+        {
+          "kind": "live-production-browser-capture",
+          "url": "https://cinegeny.com/create",
+          "route": "/create",
+          "status": "production",
+          "date": "2026-11-29T15:23:09.289Z",
+          "language": "en",
+          "browser": "System Chromium 156.0.8078.79 via existing Playwright",
+          "viewport": {
+            "width": 1440,
+            "height": 1100,
+            "deviceScaleFactor": 1
+          },
+          "version": "Live deployment observed on 2026-11-29; repository commit not inferred. Public webpack fingerprint: webpack-2639e365e6b79da6.js.",
+          "captureOrigin": "Native product QA screenshot loop adapted from Wonderself/cinegeny-site/scripts/qa.mjs, source blob d03b1d5d0e8202e909db5783608df3e3e3a42533. No portfolio browser QA.",
+          "session": "Anonymous; essential cookies selected using the real consent button. No credentials, account, personal data or fixture injection.",
+          "httpStatus": 200,
+          "pageTitle": "Creative studio — CineGeny — CINEGENY",
+          "pageErrors": [],
+          "evidence": "assets/v41/screenshots/CINEGENY-PROVENANCE.json#cinegeny-create",
+          "originalPath": "research/v41/cinegeny/raw/cinegeny-create-20261129.png",
+          "originalDimensions": [
+            1440,
+            1100
+          ],
+          "originalSHA256": "e93b7de1a99f43d52370a1c99edd6b5fc85512bdebb5ba94744f8201ae7d5982",
+          "crop": null,
+          "transform": "None. Exact original native PNG bytes; no crop, overlay, reconstruction, filtering or re-render.",
+          "httpRevalidatedAt": "2026-12-02",
+          "httpRevalidation": {
+            "id": "cinegeny-create",
+            "url": "https://cinegeny.com/create",
+            "finalUrl": "https://cinegeny.com/create",
+            "status": 200,
+            "sha256": "92bf0f6f803552c003bbdf32b37f2a94ceeaac16ba77ac8130e8140713a3ad9c",
+            "bytes": 353790,
+            "title": "Creative studio — CineGeny — CINEGENY",
+            "scripts": [
+              "/_next/static/chunks/4bd1b696-8cd12253b448cc13.js",
+              "/_next/static/chunks/3794-ceecc1d3ff51df5c.js",
+              "/_next/static/chunks/main-app-9ba18822a3e68338.js",
+              "/_next/static/chunks/1697-31d06110b6cb1233.js",
+              "/_next/static/chunks/app/(public)/loading-74bebabc3780b32a.js",
+              "/_next/static/chunks/aaea2bcf-32827df208497f38.js",
+              "/_next/static/chunks/8500-63a4afbeacab3b52.js",
+              "/_next/static/chunks/8409-54d700d811f21fdf.js",
+              "/_next/static/chunks/6609-d766ff132e471a4a.js",
+              "/_next/static/chunks/8437-6e083d946181c622.js",
+              "/_next/static/chunks/1506-1b63d3b56afe2d26.js",
+              "/_next/static/chunks/8367-10ee26ed8907761c.js",
+              "/_next/static/chunks/4921-b3d7f2aaedf87e08.js",
+              "/_next/static/chunks/553-8a80287dded4966f.js",
+              "/_next/static/chunks/6632-23fcd44aabaec87c.js",
+              "/_next/static/chunks/6491-44874c9135ce8f43.js",
+              "/_next/static/chunks/6985-2437bfd4bb761773.js",
+              "/_next/static/chunks/3264-6b57dce738b0d86c.js",
+              "/_next/static/chunks/1332-ecc2681ccf2c3a41.js",
+              "/_next/static/chunks/1200-b75754ee9b15a279.js",
+              "/_next/static/chunks/6713-b4fbe216ae464140.js",
+              "/_next/static/chunks/4438-512a838d766f51cb.js",
+              "/_next/static/chunks/app/page-68eabbec687258be.js",
+              "/_next/static/chunks/app/(public)/error-69d13f9a187866f8.js",
+              "/_next/static/chunks/app/global-error-6f68dff20103a131.js",
+              "/_next/static/chunks/app/(public)/create/page-b143553e94c7d718.js",
+              "/_next/static/chunks/5574-87dc543d8171ad17.js",
+              "/_next/static/chunks/app/layout-dea4efcd7d18b0c6.js",
+              "/_next/static/chunks/app/error-6e2106f205e19be2.js",
+              "/_next/static/chunks/app/(auth)/layout-3db0d52dc4bf0467.js",
+              "/_next/static/chunks/app/not-found-441ce281706df6ea.js",
+              "/_next/static/chunks/polyfills-42372ed130431b0a.js",
+              "/_next/static/chunks/webpack-2639e365e6b79da6.js"
+            ]
+          },
+          "revalidationScope": "Original screenshot capture date stays 29 Nov. Dec2 HTTP routes still serve the same documented public webpack and route bundle identities. This is not a fresh rendered capture and does not establish every dynamic catalogue item as unchanged.",
+          "qualityReview": "Original PNG visually inspected on 2 Dec: all six catalogue posters loaded, clean studio interface, no loading/error/sign-in wall or private data."
+        }
+      ]
+    },
+    "trapeze": {
+      "recommendation": "Retain current complete menu, replace touch gameplay with clearer full desktop gameplay from the SAME retained native CI artifact. Exact bundle still equals current online version Dec2.",
+      "currentURL": "https://wonderself.github.io/trapeze/",
+      "domain": "Only current GitHub Pages URL verified. No custom own domain found in provided source evidence.",
+      "sourceReview": [
+        {
+          "kind": "existing-github-actions-artifact",
+          "repo": "Wonderself/trapeze",
+          "repository": "Wonderself/trapeze",
+          "commit": "580875310d2a68058bcc82d0f3256f4c62b951cd",
+          "branch": "main",
+          "date": "2026-12-01",
+          "runId": 46715619454,
+          "runConclusion": "success",
+          "artifactId": 15525226824,
+          "artifactName": "trapeze-visual-audit-site",
+          "artifactCreatedAt": "2026-12-01T18:45:11Z",
+          "artifactSHA256": "bc24e09ef8b5d124553e2b833cbc23cbbebf6e1cd40002e2140d680d531a32cb",
+          "url": "https://wonderself.github.io/trapeze/",
+          "captureOrigin": "Existing upstream CI screenshots of the actual built application, with native-input checks. Downloaded and visually inspected for this portfolio update; no new browser, capture, workflow run or gameplay.",
+          "runtimeVersion": "assets/index-CPqcS6U_.js",
+          "bundleSHA256": "b953266ae0acd47d29282bf384acde56f807f9f23b33a5448726904911780995",
+          "liveBundleVerified": {
+            "url": "https://wonderself.github.io/trapeze/assets/index-CPqcS6U_.js",
+            "status": 200,
+            "bytes": 55858,
+            "sha256": "b953266ae0acd47d29282bf384acde56f807f9f23b33a5448726904911780995",
+            "date": "2026-12-02",
+            "note": "Current public JS bytes equal bundle hash in both retained capture reports; this is a bounded HTTP identity check, not new browser QA."
+          },
+          "version": "Pixel14; assets/index-CPqcS6U_.js",
+          "language": "en",
+          "runUrl": "https://github.com/Wonderself/trapeze/actions/runs/46715619454",
+          "route": "/",
+          "status": "current-upstream-ci-build-with-live-bundle-match",
+          "browser": "Upstream CI native-input browser capture; no new portfolio browser run.",
+          "member": "pages/menu-marina-1280x800.png",
+          "evidence": "https://github.com/Wonderself/trapeze/actions/runs/46715619454 · pages/site-smoke.json; PASS",
+          "viewport": {
+            "width": 1280,
+            "height": 800,
+            "deviceScaleFactor": 1
+          },
+          "limitations": "Fixed-step CI rendering and native inputs do not establish human gameplay or physical-device frame rate.",
+          "httpRevalidatedAt": "2026-12-02",
+          "qualityReview": "Original PNG visually inspected on 2 Dec: complete current Pixel14 native character selector, fully loaded marina, legible controls; no error/loading wall."
+        },
+        {
+          "kind": "existing-github-actions-artifact",
+          "repo": "Wonderself/trapeze",
+          "repository": "Wonderself/trapeze",
+          "commit": "580875310d2a68058bcc82d0f3256f4c62b951cd",
+          "branch": "main",
+          "date": "2026-12-01",
+          "runId": 46715619454,
+          "runConclusion": "success",
+          "artifactId": 15525226824,
+          "artifactName": "trapeze-visual-audit-site",
+          "artifactCreatedAt": "2026-12-01T18:45:11Z",
+          "artifactSHA256": "bc24e09ef8b5d124553e2b833cbc23cbbebf6e1cd40002e2140d680d531a32cb",
+          "url": "https://wonderself.github.io/trapeze/",
+          "captureOrigin": "Existing upstream CI screenshots of the actual built application, with native-input checks. Downloaded and visually inspected for this portfolio update; no new browser, capture, workflow run or gameplay.",
+          "runtimeVersion": "assets/index-CPqcS6U_.js",
+          "bundleSHA256": "b953266ae0acd47d29282bf384acde56f807f9f23b33a5448726904911780995",
+          "liveBundleVerified": {
+            "url": "https://wonderself.github.io/trapeze/assets/index-CPqcS6U_.js",
+            "status": 200,
+            "bytes": 55858,
+            "sha256": "b953266ae0acd47d29282bf384acde56f807f9f23b33a5448726904911780995",
+            "date": "2026-12-02",
+            "note": "Current public JS bytes equal bundle hash in both retained capture reports; this is a bounded HTTP identity check, not new browser QA."
+          },
+          "version": "Pixel14; assets/index-CPqcS6U_.js",
+          "language": "en",
+          "runUrl": "https://github.com/Wonderself/trapeze/actions/runs/46715619454",
+          "route": "/",
+          "status": "current-upstream-ci-build-with-live-bundle-match",
+          "browser": "Upstream CI native-input browser capture; no new portfolio browser run.",
+          "member": "pages/figures-active-1280x720.png",
+          "evidence": "https://github.com/Wonderself/trapeze/actions/runs/46715619454 · pages/site-smoke.json; PASS, failures0, bundle verified. Original artifact member preserves full desktop game frame.",
+          "viewport": {
+            "width": 1280,
+            "height": 720,
+            "deviceScaleFactor": 1
+          },
+          "limitations": "Fixed-step CI rendering and native inputs do not establish human gameplay or physical-device frame rate.",
+          "httpRevalidatedAt": "2026-12-02",
+          "qualityReview": "Original PNG visually inspected on 2 Dec: complete Pixel14 desktop scene, visible character and environment, compact HUD. Selected over the previous touch landscape image because its large touch buttons obscured the scene."
+        }
+      ]
+    },
+    "regis": {
+      "recommendation": "Restore online-source funding search copy. The multi-request/cumulation flow in newer main d287bbc is not the current online release 9f68ae8, confirmed by /api/release.",
+      "sourceReview": [
+        {
+          "kind": "existing-github-actions-qa-browser-capture",
+          "repo": "Wonderself/Regis",
+          "repositoryCommit": "9f68ae8d8b9908eda5e9da2d1647b91746389994",
+          "commit": "9f68ae8d8b9908eda5e9da2d1647b91746389994",
+          "commitMeaning": "Exact source commit of the retained CI capture; anonymous /api/release independently confirms the same commit is currently online on 2 Dec 2026. Not a new live browser capture.",
+          "date": "2026-11-29",
+          "retrievedDateUTC": "2026-11-30",
+          "capturedDuringUTC": {
+            "startedAt": "2026-11-29T22:15:59.837Z",
+            "completedAt": "2026-11-29T22:16:55.195Z"
+          },
+          "language": "en-US",
+          "status": "ci-capture-of-current-online-source",
+          "captureOrigin": "Existing upstream GitHub Actions QA capture, retrieved through the connected GitHub artifact API. No browser or screenshot creation in this task.",
+          "sourcePath": "visual-audit/funding-us-1440.png",
+          "gitBlob": null,
+          "gitBlobMeaning": "PNG is stored in a GitHub Actions artifact, not a committed repository blob.",
+          "url": "https://regis.flash-ai.pro/funding/us",
+          "route": "/funding/us",
+          "captureBaseURL": "http://localhost:3500",
+          "viewport": {
+            "width": 1440,
+            "height": 1000
+          },
+          "fullPage": true,
+          "runtimeVersion": "9f68ae8d8b9908eda5e9da2d1647b91746389994",
+          "version": "9f68ae8d8b9908eda5e9da2d1647b91746389994",
+          "browser": "Chromium through Playwright; exact browser version not recorded in the retained report.",
+          "workflowRunId": 46316005430,
+          "workflowRunURL": "https://github.com/Wonderself/Regis/actions/runs/46316005430",
+          "workflowConclusion": "success",
+          "artifactId": 15332445833,
+          "artifactArchivePath": "visual-audit/funding-us-1440.png",
+          "artifactArchiveSHA256": "42deaf2d8600c9fa0fcd35695a7685768723ab51eb3bbd3312568b4cbf65b959",
+          "captureScriptPath": "scripts/visual-audit.mjs",
+          "captureScriptGitBlob": "f3d77b52a76cc339a53b759c0f918cf724c62b02",
+          "captureScriptURL": "https://github.com/Wonderself/Regis/blob/9f68ae8d8b9908eda5e9da2d1647b91746389994/scripts/visual-audit.mjs",
+          "evidence": "visual-audit/report.json inside the same artifact",
+          "evidenceSHA256": "97802818398ca2fa75dc0305b6c4e7126e3982f3ba7cb5c668005b256a8e815d",
+          "reportedChecks": {
+            "status": 200,
+            "overflow": 0,
+            "heading": "Find financial support.",
+            "mainCount": 1,
+            "h1Count": 1,
+            "url": "/funding/us",
+            "language": "en-US",
+            "missingStylesheets": [],
+            "brokenImages": [],
+            "privateWorkspaceCount": 0,
+            "operatorKeyCount": 0,
+            "errors": []
+          },
+          "transport": "Isolated local production build; anonymous discovery; no sign-in, private workspace or real credentials; external integrations disabled.",
+          "limitations": "Retained unchanged native CI screenshot of the exact source currently online. Capture was made 29 Nov 2026, release identity rechecked 2 Dec. Environment and catalog data at capture time can differ; no new browser screenshot was possible.",
+          "currentOnlineReleaseCheck": {
+            "url": "https://regis.flash-ai.pro/api/release",
+            "checkedAtUTC": "2026-12-02T18:56:05.533548+00:00",
+            "release": {
+              "schemaVersion": 1,
+              "commit": "9f68ae8d8b9908eda5e9da2d1647b91746389994",
+              "builtAt": "2026-11-29T22:21:15.022Z"
+            },
+            "exactCommitMatchesCapture": true
+          }
+        },
+        {
+          "kind": "existing-github-actions-qa-browser-capture",
+          "repo": "Wonderself/Regis",
+          "repositoryCommit": "9f68ae8d8b9908eda5e9da2d1647b91746389994",
+          "commit": "9f68ae8d8b9908eda5e9da2d1647b91746389994",
+          "commitMeaning": "Exact source commit of the retained CI capture; anonymous /api/release independently confirms the same commit is currently online on 2 Dec 2026. Not a new live browser capture.",
+          "date": "2026-11-29",
+          "retrievedDateUTC": "2026-11-30",
+          "capturedDuringUTC": {
+            "startedAt": "2026-11-29T22:15:59.837Z",
+            "completedAt": "2026-11-29T22:16:55.195Z"
+          },
+          "language": "fr-FR",
+          "status": "ci-capture-of-current-online-source",
+          "captureOrigin": "Existing upstream GitHub Actions QA capture, retrieved through the connected GitHub artifact API. No browser or screenshot creation in this task.",
+          "sourcePath": "visual-audit/catalogue-fr-1440.png",
+          "gitBlob": null,
+          "gitBlobMeaning": "PNG is stored in a GitHub Actions artifact, not a committed repository blob.",
+          "url": "https://regis.flash-ai.pro/fr/aides",
+          "route": "/fr/aides",
+          "captureBaseURL": "http://localhost:3500",
+          "viewport": {
+            "width": 1440,
+            "height": 1000
+          },
+          "fullPage": true,
+          "runtimeVersion": "9f68ae8d8b9908eda5e9da2d1647b91746389994",
+          "version": "9f68ae8d8b9908eda5e9da2d1647b91746389994",
+          "browser": "Chromium through Playwright; exact browser version not recorded in the retained report.",
+          "workflowRunId": 46316005430,
+          "workflowRunURL": "https://github.com/Wonderself/Regis/actions/runs/46316005430",
+          "workflowConclusion": "success",
+          "artifactId": 15332445833,
+          "artifactArchivePath": "visual-audit/catalogue-fr-1440.png",
+          "artifactArchiveSHA256": "42deaf2d8600c9fa0fcd35695a7685768723ab51eb3bbd3312568b4cbf65b959",
+          "captureScriptPath": "scripts/visual-audit.mjs",
+          "captureScriptGitBlob": "f3d77b52a76cc339a53b759c0f918cf724c62b02",
+          "captureScriptURL": "https://github.com/Wonderself/Regis/blob/9f68ae8d8b9908eda5e9da2d1647b91746389994/scripts/visual-audit.mjs",
+          "evidence": "visual-audit/report.json inside the same artifact",
+          "evidenceSHA256": "97802818398ca2fa75dc0305b6c4e7126e3982f3ba7cb5c668005b256a8e815d",
+          "reportedChecks": {
+            "status": 200,
+            "overflow": 0,
+            "heading": "Trouvez un financement.",
+            "mainCount": 1,
+            "h1Count": 1,
+            "url": "/fr/aides",
+            "language": "fr-FR",
+            "missingStylesheets": [],
+            "brokenImages": [],
+            "privateWorkspaceCount": 0,
+            "operatorKeyCount": 0,
+            "errors": []
+          },
+          "transport": "Isolated local production build; anonymous discovery; no sign-in, private workspace or real credentials; external integrations disabled.",
+          "limitations": "Retained unchanged native CI screenshot of the exact source currently online. Capture was made 29 Nov 2026, release identity rechecked 2 Dec. Environment and catalog data at capture time can differ; no new browser screenshot was possible.",
+          "currentOnlineReleaseCheck": {
+            "url": "https://regis.flash-ai.pro/api/release",
+            "checkedAtUTC": "2026-12-02T18:56:05.533548+00:00",
+            "release": {
+              "schemaVersion": 1,
+              "commit": "9f68ae8d8b9908eda5e9da2d1647b91746389994",
+              "builtAt": "2026-11-29T22:21:15.022Z"
+            },
+            "exactCommitMatchesCapture": true
+          }
+        }
+      ]
+    },
+    "apptiv": {
+      "recommendation": "Replace the unattractive SMOKE employer/fake AI output captures with these clean current-source product views, while keeping demonstration labels. Current online backend /api/health/ready is HTTP200; exact deployed source not exposed by /api/release (404). No fresh authenticated online screenshots were possible.",
+      "sourceReview": [
+        {
+          "kind": "existing-github-actions-isolated-browser-fixture",
+          "repository": "Wonderself/Apptiv",
+          "repo": "Wonderself/Apptiv",
+          "commit": "12f42300952ed4337c788932320352ff5c97a8bb",
+          "branch": "main",
+          "version": "12f42300952ed4337c788932320352ff5c97a8bb",
+          "date": "2026-12-01",
+          "dateMeaning": "Workflow artifact created at 18:46:58Z; report observes screenshot scenario execution during 18:46:23–18:46:54Z. Individual screenshot timestamp not recorded.",
+          "language": "en",
+          "status": "isolated-demo-of-verified-deployed-source",
+          "url": "https://apptiv.flash-ai.pro/workspace?lang=en&view=discover",
+          "route": "/tests/harness-local/search.html?journey=onboarding&lang=en",
+          "captureBaseURL": "http://127.0.0.1:33405",
+          "captureOrigin": "Existing native upstream Chromium QA screenshot retrieved through the connected GitHub artifact API; no new browser capture or workflow run.",
+          "workflowRunId": 46717382125,
+          "workflowRunURL": "https://github.com/Wonderself/Apptiv/actions/runs/46717382125",
+          "workflowConclusion": "success",
+          "artifactId": 15526621668,
+          "artifactArchiveSHA256": "8def8830adfb1b73feae9a12809ad6242831e925106a4c6c303b4d399a819d3a",
+          "artifactArchivePath": "search-setup-mobile.png",
+          "captureScriptPath": "scripts/smoke-search-browser.mjs",
+          "captureScriptGitBlob": "e3de425e2b0f7450c5f4f068a840ee7d9e4b11a2",
+          "captureScriptURL": "https://github.com/Wonderself/Apptiv/blob/12f42300952ed4337c788932320352ff5c97a8bb/scripts/smoke-search-browser.mjs",
+          "reportPath": "artifact/report.json",
+          "reportSHA256": "3d5dd54ed72ae6d523b295fabffc1215de1061721b351f134f57a0569cc089d7",
+          "limitations": "Real latest-source Chromium/React UI retained from CI, not captured from the online app. Isolated APIs/local profile. No synthetic employer or AI response is visible in this selected pair. First image shows explicitly prepared demo preferences. Second replays unchanged real public Wolt source rows captured 1 Dec13:42:49Z; missing work arrangement remains unknown. No live listing availability promise.",
+          "processing": "None — original upstream PNG bytes unchanged.",
+          "review": "Inspected original full image with view_image. Clean product UI, no SMOKE employer/test tokens, no private contacts, no fake AI answer; mobile viewport screenshot remains naturally scrolled.",
+          "liveOriginCheckedAtUTC": "2026-12-02T18:56:05.533548+00:00",
+          "liveOriginHTTPStatus": 200,
+          "onlineRuntimeIdentity": "Unverified; /api/release is not available. Public origin frontend responds, but no signed-in browser capture or source-to-live hash binding was obtained.",
+          "data": "Explicit local demonstration search profile with no private account data.",
+          "deployedSourceEvidence": {
+            "checkedAtUTC": "2026-12-02T19:05:04.597130+00:00",
+            "latestObservedProductionWorkflow": {
+              "url": "https://github.com/Wonderself/Apptiv/actions/runs/46718903606",
+              "id": 46718903606,
+              "sourceSha": "12f42300952ed4337c788932320352ff5c97a8bb",
+              "conclusion": "success",
+              "createdAt": "2026-12-01T18:47:50Z"
+            },
+            "artifact": {
+              "id": 15525852703,
+              "name": "apptiv-release-proofs-20261201-cv-search-12f4230",
+              "sha256": "4c341497cbc64504333b7b0fab8f93ce865db895dc80c93216c3ba99951fb4e6",
+              "member": "release-proof.json"
+            },
+            "verifiedRelease": {
+              "kind": "APPTIV_VERIFIED_RELEASE",
+              "sourceSha": "12f42300952ed4337c788932320352ff5c97a8bb",
+              "verified": true,
+              "verifiedAt": "2026-12-01T18:51:53.893Z",
+              "imageId": "sha256:524288905534ac0d595899036c88afe5e2072c21a01c22e5b97bd5f0b97107c9",
+              "deploymentUuid": "ei3mbps40bqeq5nmmd9gzbmk",
+              "autoRollbackPerformed": false
+            },
+            "postReleaseQA": {
+              "kind": "APPTIV_POST_RELEASE_QA",
+              "ok": true,
+              "sourceSha": "12f42300952ed4337c788932320352ff5c97a8bb",
+              "verifiedAt": "2026-12-01T18:52:00.729Z"
+            },
+            "currentPublicHTTP": {
+              "url": "https://apptiv.flash-ai.pro/",
+              "status": 200,
+              "scripts": [
+                "/_next/static/chunks/rolldown-runtime-XKyaHtl9.js",
+                "/_next/static/chunks/framework-CZYbymlE.js",
+                "/_next/static/chunks/vinext-BOUSJgJR.js",
+                "/_next/static/chunks/index-rHOOxWYk.js"
+              ],
+              "readinessURL": "https://apptiv.flash-ai.pro/api/health/ready",
+              "readinessStatus": 200,
+              "readinessBody": {
+                "status": "ready"
+              }
+            },
+            "scope": "A successful retained controlled-release receipt verifies that exact source12f4230 was deployed Dec1, with post-release checks. No later controlled-production workflow was observed in the recent100runs checked Dec2. Public site and readiness still HTTP200. Public readiness exposes no current commit stamp, so this is a deployment-receipt binding plus current reachability, not a newly authenticated live runtime probe. Screenshots remain original isolated local QA of that deployed source with API fixtures; they are not live-origin screenshots."
+          }
+        },
+        {
+          "kind": "existing-github-actions-isolated-browser-fixture",
+          "repository": "Wonderself/Apptiv",
+          "repo": "Wonderself/Apptiv",
+          "commit": "12f42300952ed4337c788932320352ff5c97a8bb",
+          "branch": "main",
+          "version": "12f42300952ed4337c788932320352ff5c97a8bb",
+          "date": "2026-12-01",
+          "dateMeaning": "Workflow artifact created at 18:46:58Z; report observes screenshot scenario execution during 18:46:23–18:46:54Z. Individual screenshot timestamp not recorded.",
+          "language": "en",
+          "status": "isolated-demo-of-verified-deployed-source",
+          "url": "https://apptiv.flash-ai.pro/workspace?lang=en&view=discover",
+          "route": "/workspace?lang=en&view=discover",
+          "captureBaseURL": "http://127.0.0.1:33405",
+          "captureOrigin": "Existing native upstream Chromium QA screenshot retrieved through the connected GitHub artifact API; no new browser capture or workflow run.",
+          "workflowRunId": 46717382125,
+          "workflowRunURL": "https://github.com/Wonderself/Apptiv/actions/runs/46717382125",
+          "workflowConclusion": "success",
+          "artifactId": 15526621668,
+          "artifactArchiveSHA256": "8def8830adfb1b73feae9a12809ad6242831e925106a4c6c303b4d399a819d3a",
+          "artifactArchivePath": "public-wolt-replay-mobile.png",
+          "captureScriptPath": "scripts/smoke-search-browser.mjs",
+          "captureScriptGitBlob": "e3de425e2b0f7450c5f4f068a840ee7d9e4b11a2",
+          "captureScriptURL": "https://github.com/Wonderself/Apptiv/blob/12f42300952ed4337c788932320352ff5c97a8bb/scripts/smoke-search-browser.mjs",
+          "reportPath": "artifact/report.json",
+          "reportSHA256": "3d5dd54ed72ae6d523b295fabffc1215de1061721b351f134f57a0569cc089d7",
+          "limitations": "Real latest-source Chromium/React UI retained from CI, not captured from the online app. Isolated APIs/local profile. No synthetic employer or AI response is visible in this selected pair. First image shows explicitly prepared demo preferences. Second replays unchanged real public Wolt source rows captured 1 Dec13:42:49Z; missing work arrangement remains unknown. No live listing availability promise.",
+          "processing": "None — original upstream PNG bytes unchanged.",
+          "review": "Inspected original full image with view_image. Clean product UI, no SMOKE employer/test tokens, no private contacts, no fake AI answer; mobile viewport screenshot remains naturally scrolled.",
+          "liveOriginCheckedAtUTC": "2026-12-02T18:56:05.533548+00:00",
+          "liveOriginHTTPStatus": 200,
+          "onlineRuntimeIdentity": "Unverified; /api/release is not available. Public origin frontend responds, but no signed-in browser capture or source-to-live hash binding was obtained.",
+          "data": "Unmodified excerpt of a real Wolt public snapshot, captured2026-12-01T13:42:49Z, rendered by the latest actual frontend using isolated backend fixtures.",
+          "deployedSourceEvidence": {
+            "checkedAtUTC": "2026-12-02T19:05:04.597130+00:00",
+            "latestObservedProductionWorkflow": {
+              "url": "https://github.com/Wonderself/Apptiv/actions/runs/46718903606",
+              "id": 46718903606,
+              "sourceSha": "12f42300952ed4337c788932320352ff5c97a8bb",
+              "conclusion": "success",
+              "createdAt": "2026-12-01T18:47:50Z"
+            },
+            "artifact": {
+              "id": 15525852703,
+              "name": "apptiv-release-proofs-20261201-cv-search-12f4230",
+              "sha256": "4c341497cbc64504333b7b0fab8f93ce865db895dc80c93216c3ba99951fb4e6",
+              "member": "release-proof.json"
+            },
+            "verifiedRelease": {
+              "kind": "APPTIV_VERIFIED_RELEASE",
+              "sourceSha": "12f42300952ed4337c788932320352ff5c97a8bb",
+              "verified": true,
+              "verifiedAt": "2026-12-01T18:51:53.893Z",
+              "imageId": "sha256:524288905534ac0d595899036c88afe5e2072c21a01c22e5b97bd5f0b97107c9",
+              "deploymentUuid": "ei3mbps40bqeq5nmmd9gzbmk",
+              "autoRollbackPerformed": false
+            },
+            "postReleaseQA": {
+              "kind": "APPTIV_POST_RELEASE_QA",
+              "ok": true,
+              "sourceSha": "12f42300952ed4337c788932320352ff5c97a8bb",
+              "verifiedAt": "2026-12-01T18:52:00.729Z"
+            },
+            "currentPublicHTTP": {
+              "url": "https://apptiv.flash-ai.pro/",
+              "status": 200,
+              "scripts": [
+                "/_next/static/chunks/rolldown-runtime-XKyaHtl9.js",
+                "/_next/static/chunks/framework-CZYbymlE.js",
+                "/_next/static/chunks/vinext-BOUSJgJR.js",
+                "/_next/static/chunks/index-rHOOxWYk.js"
+              ],
+              "readinessURL": "https://apptiv.flash-ai.pro/api/health/ready",
+              "readinessStatus": 200,
+              "readinessBody": {
+                "status": "ready"
+              }
+            },
+            "scope": "A successful retained controlled-release receipt verifies that exact source12f4230 was deployed Dec1, with post-release checks. No later controlled-production workflow was observed in the recent100runs checked Dec2. Public site and readiness still HTTP200. Public readiness exposes no current commit stamp, so this is a deployment-receipt binding plus current reachability, not a newly authenticated live runtime probe. Screenshots remain original isolated local QA of that deployed source with API fixtures; they are not live-origin screenshots."
+          }
+        }
+      ]
+    },
+    "aismad": {
+      "recommendation": "Retain strongest genuine backend/model/document demonstrations with explicit local-demo captions; use original lossless PNG. Public origin requires login and has no new authenticated screenshot.",
+      "currentURL": "https://cg0k44wckw8gokwos4c0s4ko.188.245.182.200.sslip.io/",
+      "domain": "No custom own domain verified for AISmad; current destination is the observed sslip.io origin.",
+      "sourceReview": [
+        {
+          "kind": "native-application-browser-test",
+          "repo": "Wonderself/AISmad",
+          "repository": "Wonderself/AISmad",
+          "commit": "781ea11c7debea526bfba0760ef09d130e00864d",
+          "branch": "main",
+          "date": "2026-11-29T15:28:28.974859+00:00",
+          "url": "https://github.com/Wonderself/AISmad/tree/781ea11c7debea526bfba0760ef09d130e00864d",
+          "sourceRoute": "/?lang=fr",
+          "route": "/?lang=fr",
+          "version": "781ea11c7debea526bfba0760ef09d130e00864d",
+          "dateKind": "actual-capture",
+          "status": "local-demonstration",
+          "language": "fr-en-native-mixed",
+          "evidence": "assets/v41/screenshots/AISMAD-PROVENANCE.json#aismad-document-context",
+          "pageErrors": [],
+          "originalPath": "research/v41/captures/aismad-document-context.png",
+          "originalSha256": "427227a68d00b066ba1e654ddda24cedfa9fb29a2f1e1035938ebc366bd7164b",
+          "originalBytes": 99222,
+          "runtimeOrigin": "http://127.0.0.1:8765",
+          "sourceIsFullPageScreenshot": false,
+          "originalDimensions": {
+            "width": 1440,
+            "height": 800
+          },
+          "crop": null,
+          "captureTool": "Native pytest/Playwright browser fixture; existing system Chromium 156.0.8078.79",
+          "captureOrigin": "Native application browser test extended from AISmad tests/conftest.py and tests/test_cycle42_launch_acceptance_ui.py; real FastAPI, SQLite, documents and local Ollama with no UI/API/model doubles. No portfolio QA.",
+          "captureScript": "research/v41/captures/aismad-native-capture-test.py",
+          "captureScriptSha256": "bda3c9426b44e91fe86ec57bc4d83df9a878ea807238a37dcb18587f63c05de6",
+          "parentScripts": [
+            "tests/conftest.py::browser",
+            "tests/conftest.py::fill_exact",
+            "tests/test_cycle42_launch_acceptance_ui.py::_login_ui",
+            "tests/test_cycle42_launch_acceptance_ui.py::_open_projects",
+            "tests/test_cycle42_launch_acceptance_ui.py::_ask_project_question"
+          ],
+          "access": "isolated-demo-account",
+          "stage": "Local real FastAPI backend and unmodified frontend with synthetic documents; no production availability claim. Native product displays Atelier.",
+          "sourceModified": false,
+          "uiOrApiMocks": false,
+          "AIResponseFabricated": false,
+          "verifiedAt": "2026-11-29",
+          "currentOnlineCheck": {
+            "checkedDateUTC": "2026-12-02",
+            "publicURL": "https://cg0k44wckw8gokwos4c0s4ko.188.245.182.200.sslip.io/",
+            "httpStatus": 200,
+            "frontendAssetEquivalentCommit": "e14f9e82ff4d02bd31ad2e4e4975ba56c1d76c28",
+            "meaning": "Public app.js and style.css Git-blob hashes exactly match this source revision. This identifies the frontend assets only, not the full server deployment commit.",
+            "httpAssets": [
+              {
+                "url": "https://cg0k44wckw8gokwos4c0s4ko.188.245.182.200.sslip.io/static/app.js?v=1789551036",
+                "status": 200,
+                "bytes": 310175,
+                "sha256": "b4bce3fbaf06ce86a381d568bb985250bd5de97b99b0c2d6e3fcfc1844374c82",
+                "gitBlobSHA1": "5294216c745be52fe48ec0691af14fc9e0fc5be1",
+                "checkedAtUTC": "2026-12-02T18:55:49.494969+00:00"
+              },
+              {
+                "url": "https://cg0k44wckw8gokwos4c0s4ko.188.245.182.200.sslip.io/static/style.css",
+                "status": 200,
+                "bytes": 91145,
+                "sha256": "170f2fdc81ed83baa5f7208dd5bccdd0e11d44f34f4d07a8db66f4aca508f55d",
+                "gitBlobSHA1": "67630dfec00b4e377c60c9d1c0b18cdb774e5d2d",
+                "checkedAtUTC": "2026-12-02T18:55:50.631741+00:00"
+              },
+              {
+                "url": "https://cg0k44wckw8gokwos4c0s4ko.188.245.182.200.sslip.io/static/theme.js",
+                "status": 200,
+                "bytes": 812,
+                "sha256": "71f9383e38ea37ad3d7dac81edeb4ffd58b7a8b43e6cc175abe1e8199efba912",
+                "gitBlobSHA1": "77a7ef8734689e5af8ccf360f3817ad2557b8261",
+                "checkedAtUTC": "2026-12-02T18:55:50.831638+00:00"
+              },
+              {
+                "url": "https://cg0k44wckw8gokwos4c0s4ko.188.245.182.200.sslip.io/static/trusted.js",
+                "status": 200,
+                "bytes": 12961,
+                "sha256": "be5ee92e06d1197150804686bee48b81722d023052dae7d2846d8e3d43bcde1e",
+                "gitBlobSHA1": "d62cf2696d8bd7cce6f84a5098a16b1c2bb1ecc9",
+                "checkedAtUTC": "2026-12-02T18:55:51.091046+00:00"
+              }
+            ],
+            "captureSourceDifference": "The Nov29 captures use main781ea11, whose frontend adds a translated conversation-search label selector and label/login CSS compared with the public app.js/style.css. The original captions continue to identify local demonstrations."
+          }
+        },
+        {
+          "kind": "native-application-browser-test",
+          "repo": "Wonderself/AISmad",
+          "repository": "Wonderself/AISmad",
+          "commit": "781ea11c7debea526bfba0760ef09d130e00864d",
+          "branch": "main",
+          "date": "2026-11-29T15:22:21.462702+00:00",
+          "url": "https://github.com/Wonderself/AISmad/tree/781ea11c7debea526bfba0760ef09d130e00864d",
+          "sourceRoute": "/?lang=fr",
+          "route": "/?lang=fr",
+          "version": "781ea11c7debea526bfba0760ef09d130e00864d",
+          "dateKind": "actual-capture",
+          "status": "local-demonstration",
+          "language": "fr-en-native-mixed",
+          "evidence": "assets/v41/screenshots/AISMAD-PROVENANCE.json#aismad-document-library",
+          "pageErrors": [],
+          "originalPath": "research/v41/captures/aismad-document-library.png",
+          "originalSha256": "2c2ece1781aee7b3e36d171ba951b24bba854b9d0e399eff30596f0653affcdf",
+          "originalBytes": 57642,
+          "runtimeOrigin": "http://127.0.0.1:8765",
+          "sourceIsFullPageScreenshot": false,
+          "originalDimensions": {
+            "width": 760,
+            "height": 1080
+          },
+          "crop": null,
+          "captureTool": "Native pytest/Playwright browser fixture; existing system Chromium 156.0.8078.79",
+          "captureOrigin": "Native application browser test extended from AISmad tests/conftest.py and tests/test_cycle42_launch_acceptance_ui.py; real FastAPI, SQLite, documents and local Ollama with no UI/API/model doubles. No portfolio QA.",
+          "captureScript": "research/v41/captures/aismad-native-capture-test.py",
+          "captureScriptSha256": "bda3c9426b44e91fe86ec57bc4d83df9a878ea807238a37dcb18587f63c05de6",
+          "parentScripts": [
+            "tests/conftest.py::browser",
+            "tests/conftest.py::fill_exact",
+            "tests/test_cycle42_launch_acceptance_ui.py::_login_ui",
+            "tests/test_cycle42_launch_acceptance_ui.py::_open_projects",
+            "tests/test_cycle42_launch_acceptance_ui.py::_ask_project_question"
+          ],
+          "access": "isolated-demo-account",
+          "stage": "Local real FastAPI backend and unmodified frontend with synthetic documents; no production availability claim. Native product displays Atelier.",
+          "sourceModified": false,
+          "uiOrApiMocks": false,
+          "AIResponseFabricated": false,
+          "verifiedAt": "2026-11-29",
+          "currentOnlineCheck": {
+            "checkedDateUTC": "2026-12-02",
+            "publicURL": "https://cg0k44wckw8gokwos4c0s4ko.188.245.182.200.sslip.io/",
+            "httpStatus": 200,
+            "frontendAssetEquivalentCommit": "e14f9e82ff4d02bd31ad2e4e4975ba56c1d76c28",
+            "meaning": "Public app.js and style.css Git-blob hashes exactly match this source revision. This identifies the frontend assets only, not the full server deployment commit.",
+            "httpAssets": [
+              {
+                "url": "https://cg0k44wckw8gokwos4c0s4ko.188.245.182.200.sslip.io/static/app.js?v=1789551036",
+                "status": 200,
+                "bytes": 310175,
+                "sha256": "b4bce3fbaf06ce86a381d568bb985250bd5de97b99b0c2d6e3fcfc1844374c82",
+                "gitBlobSHA1": "5294216c745be52fe48ec0691af14fc9e0fc5be1",
+                "checkedAtUTC": "2026-12-02T18:55:49.494969+00:00"
+              },
+              {
+                "url": "https://cg0k44wckw8gokwos4c0s4ko.188.245.182.200.sslip.io/static/style.css",
+                "status": 200,
+                "bytes": 91145,
+                "sha256": "170f2fdc81ed83baa5f7208dd5bccdd0e11d44f34f4d07a8db66f4aca508f55d",
+                "gitBlobSHA1": "67630dfec00b4e377c60c9d1c0b18cdb774e5d2d",
+                "checkedAtUTC": "2026-12-02T18:55:50.631741+00:00"
+              },
+              {
+                "url": "https://cg0k44wckw8gokwos4c0s4ko.188.245.182.200.sslip.io/static/theme.js",
+                "status": 200,
+                "bytes": 812,
+                "sha256": "71f9383e38ea37ad3d7dac81edeb4ffd58b7a8b43e6cc175abe1e8199efba912",
+                "gitBlobSHA1": "77a7ef8734689e5af8ccf360f3817ad2557b8261",
+                "checkedAtUTC": "2026-12-02T18:55:50.831638+00:00"
+              },
+              {
+                "url": "https://cg0k44wckw8gokwos4c0s4ko.188.245.182.200.sslip.io/static/trusted.js",
+                "status": 200,
+                "bytes": 12961,
+                "sha256": "be5ee92e06d1197150804686bee48b81722d023052dae7d2846d8e3d43bcde1e",
+                "gitBlobSHA1": "d62cf2696d8bd7cce6f84a5098a16b1c2bb1ecc9",
+                "checkedAtUTC": "2026-12-02T18:55:51.091046+00:00"
+              }
+            ],
+            "captureSourceDifference": "The Nov29 captures use main781ea11, whose frontend adds a translated conversation-search label selector and label/login CSS compared with the public app.js/style.css. The original captions continue to identify local demonstrations."
+          }
+        }
+      ]
+    },
+    "mmax": {
+      "recommendation": "Replace both existing MMAX images: desktop rankings with fully loaded available portraits plus complete mobile fighter profile. Reject missing-thumbnails Home, bottom-only rankings and footer-heavy desktop profile.",
+      "currentURL": "https://mmax.flash-ai.pro/",
+      "domain": "Current live origin mmax.flash-ai.pro verified; no new domain configured.",
+      "sourceReview": [
+        {
+          "kind": "existing-qa-browser-capture-with-current-live-bundle-match",
+          "repo": "Wonderself/mma",
+          "repository": "Wonderself/mma",
+          "repositoryCommit": "1b7e418214fe691e2c058da1280406c99541e908",
+          "commit": "bf3bc4173cdde81d24a1618d7bf92c1423752789",
+          "commitMeaning": "Exact source of the compiled frontend served locally during the retained native browser capture. The deployed merge source b2ac548f has an identical entry bundle, verified from the public origin on Dec2. This is not a new live-origin screenshot.",
+          "date": "2026-12-01",
+          "capturedDuringUTC": {
+            "startedAt": "2026-12-01T18:41:29.307Z",
+            "completedAt": "2026-12-01T18:44:02.940Z"
+          },
+          "status": "local-current-frontend-with-real-public-api",
+          "url": "https://mmax.flash-ai.pro/",
+          "version": "MMAX web58; entry-12e3752390dc5c6f5d99619cd1b43493.js",
+          "runtimeVersion": "entry-12e3752390dc5c6f5d99619cd1b43493.js",
+          "bundleSHA256": "58248efeef3d8a613055a27b71137d5eeaca702c84132489b85166c221cefc1f",
+          "currentOnlineCheck": {
+            "url": "https://mmax.flash-ai.pro/_expo/static/js/web/entry-12e3752390dc5c6f5d99619cd1b43493.js",
+            "status": 200,
+            "bytes": 3482924,
+            "sha256": "58248efeef3d8a613055a27b71137d5eeaca702c84132489b85166c221cefc1f",
+            "checkedAtUTC": "2026-12-02T18:57:04.924294+00:00"
+          },
+          "deployedSourceCommit": "b2ac548f37826ea12cf99d968c669f5cf4cfcc04",
+          "captureOrigin": "Existing upstream read-only native-browser QA of the exact compiled current frontend with real public API data. No reconstructed interface, new browser, source mutation, fixture data or screenshot editing.",
+          "transport": "Anonymous. Frontend files served locally under the simulated product origin; real public API GET/HEAD reads only. No private sessions, production writes or Auth.",
+          "browser": "Upstream Chromium/Playwright native browser; no new browser capture in this portfolio update.",
+          "evidence": "https://github.com/Wonderself/mma/blob/1b7e418214fe691e2c058da1280406c99541e908/docs/qa/visual-refresh-2026-12-01/gallery/README.md",
+          "limitations": "The overall gallery retains FAIL_OR_INCOMPLETE because other pages encountered provider/Mapbox telemetry guards. These two selected cases have no provider failures or page errors. The captures are original Dec1 QA, not newly taken on Dec2. Sports values are displayed product data, not independently verified facts.",
+          "language": "en",
+          "sourcePath": "docs/qa/visual-refresh-2026-12-01/gallery/selected-captures/1440-en-rankings-top.png",
+          "route": "/rankings",
+          "routeIsTemplate": false,
+          "viewport": {
+            "width": 1440,
+            "height": 1000,
+            "deviceScaleFactor": 1
+          },
+          "case": "1440-en-rankings",
+          "selectedCaseStatus": "PASS_VISUAL_READ_ONLY_LOCAL_CLIENT",
+          "selectedCaseProviderFailures": [],
+          "selectedCasePageErrors": []
+        },
+        {
+          "kind": "existing-qa-browser-capture-with-current-live-bundle-match",
+          "repo": "Wonderself/mma",
+          "repository": "Wonderself/mma",
+          "repositoryCommit": "1b7e418214fe691e2c058da1280406c99541e908",
+          "commit": "bf3bc4173cdde81d24a1618d7bf92c1423752789",
+          "commitMeaning": "Exact source of the compiled frontend served locally during the retained native browser capture. The deployed merge source b2ac548f has an identical entry bundle, verified from the public origin on Dec2. This is not a new live-origin screenshot.",
+          "date": "2026-12-01",
+          "capturedDuringUTC": {
+            "startedAt": "2026-12-01T18:41:29.307Z",
+            "completedAt": "2026-12-01T18:44:02.940Z"
+          },
+          "status": "local-current-frontend-with-real-public-api",
+          "url": "https://mmax.flash-ai.pro/",
+          "version": "MMAX web58; entry-12e3752390dc5c6f5d99619cd1b43493.js",
+          "runtimeVersion": "entry-12e3752390dc5c6f5d99619cd1b43493.js",
+          "bundleSHA256": "58248efeef3d8a613055a27b71137d5eeaca702c84132489b85166c221cefc1f",
+          "currentOnlineCheck": {
+            "url": "https://mmax.flash-ai.pro/_expo/static/js/web/entry-12e3752390dc5c6f5d99619cd1b43493.js",
+            "status": 200,
+            "bytes": 3482924,
+            "sha256": "58248efeef3d8a613055a27b71137d5eeaca702c84132489b85166c221cefc1f",
+            "checkedAtUTC": "2026-12-02T18:57:04.924294+00:00"
+          },
+          "deployedSourceCommit": "b2ac548f37826ea12cf99d968c669f5cf4cfcc04",
+          "captureOrigin": "Existing upstream read-only native-browser QA of the exact compiled current frontend with real public API data. No reconstructed interface, new browser, source mutation, fixture data or screenshot editing.",
+          "transport": "Anonymous. Frontend files served locally under the simulated product origin; real public API GET/HEAD reads only. No private sessions, production writes or Auth.",
+          "browser": "Upstream Chromium/Playwright native browser; no new browser capture in this portfolio update.",
+          "evidence": "https://github.com/Wonderself/mma/blob/1b7e418214fe691e2c058da1280406c99541e908/docs/qa/visual-refresh-2026-12-01/gallery/README.md",
+          "limitations": "The overall gallery retains FAIL_OR_INCOMPLETE because other pages encountered provider/Mapbox telemetry guards. These two selected cases have no provider failures or page errors. The captures are original Dec1 QA, not newly taken on Dec2. Sports values are displayed product data, not independently verified facts.",
+          "language": "fr",
+          "sourcePath": "docs/qa/visual-refresh-2026-12-01/gallery/selected-captures/320-fr-fighter-top.png",
+          "route": "/fighter/[id]",
+          "routeIsTemplate": true,
+          "viewport": {
+            "width": 320,
+            "height": 844,
+            "deviceScaleFactor": 1
+          },
+          "case": "320-fr-fighter",
+          "selectedCaseStatus": "PASS_VISUAL_READ_ONLY_LOCAL_CLIENT",
+          "selectedCaseProviderFailures": [],
+          "selectedCasePageErrors": []
+        }
+      ]
+    }
+  }
+}

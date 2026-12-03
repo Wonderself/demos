@@ -1,0 +1,314 @@
+{
+  "version": 40,
+  "verifiedAt": "2026-11-29",
+  "processing": {
+    "colorSpace": "sRGB",
+    "resize": "Lanczos3; no enlargement",
+    "avif": "q64 / effort5 /4:2:0",
+    "webp": "q80 / effort6"
+  },
+  "scope": "One day photo and one night photo. Day source retained from V39; night source selected anew from V34. All night encoded/display images whole. Attribution and licence rechecked on primary pages2026-11-29. Native bytes SHA-identical to previous source receipts.",
+  "photos": [
+    {
+      "id": "day",
+      "title": "Sarona CBD 01",
+      "caption": "Sarona et les tours Azrieli, Tel Aviv, de jour.",
+      "alt": "Vue aérienne du quartier de Sarona et des tours Azrieli à Tel Aviv, avec la ville blanche et la Méditerranée bleue en arrière-plan.",
+      "author": "Ynhockey",
+      "authorURL": "https://commons.wikimedia.org/wiki/User:Ynhockey",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Sarona_CBD_01.jpg",
+      "sourceImageURL": "https://upload.wikimedia.org/wikipedia/commons/5/54/Sarona_CBD_01.jpg",
+      "publishedAt": "2023-09-25",
+      "captureDateAsPublished": "2023-09-24",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attributionRequired": true,
+      "derivativeLicense": "CC BY-SA 4.0",
+      "derivativeLicenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit": "Photo : Ynhockey / Wikimedia Commons — CC BY-SA 4.0. Redimensionnement et recompression ; dérivés sous la même licence.",
+      "wholeImage": true,
+      "objectPosition": "50% 50%",
+      "geolocation": {
+        "primarySubject": "Sarona CBD and Azrieli Center, Tel Aviv, Israel",
+        "verification": "Own-work primary Wikimedia Commons file description identifies Sarona CBD in Tel Aviv. Native frame includes recognizable Azrieli Center towers, Sarona towers and Mediterranean horizon."
+      },
+      "sourceProcessing": {
+        "softwareAsPublished": "Adobe Photoshop Lightroom Classic 11.2 (Windows)",
+        "note": "Existing source processing retained. Our pipeline resizes/recompresses only; no crop, added scene content or new color grade."
+      },
+      "native": {
+        "width": 5472,
+        "height": 3078,
+        "bytes": 2305451,
+        "sha256": "006522adb0a4d953f3599ffed7f82cf8324f8d3b06400b45137162b7d6233161",
+        "scratchOriginal": "/workspace/scratch/emmanuel-v40-photos/originals/day.jpg"
+      },
+      "changes": "Entire native frame retained in all encoded files; sRGB resizing/recompression, public EXIF removed. No crop, enlargement, color filter, added content or retouch.",
+      "licenseVerifiedOnPrimaryPage": true,
+      "freeCommercialWebUse": true,
+      "derivatives": [
+        {
+          "file": "day-640.avif",
+          "url": "assets/v40/photos/day-640.avif",
+          "width": 640,
+          "height": 360,
+          "bytes": 42153,
+          "sha256": "b8ae9250cb3af32da15dc7686e09b40e9ecf2a715944a918ee9867f4308048d3",
+          "format": "avif",
+          "quality": 64,
+          "crop": {
+            "left": 0,
+            "top": 0,
+            "width": 5472,
+            "height": 3078
+          },
+          "wholeImage": true,
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "file": "day-640.webp",
+          "url": "assets/v40/photos/day-640.webp",
+          "width": 640,
+          "height": 360,
+          "bytes": 55520,
+          "sha256": "68f4fff8427fa7662fcea975ebd22418d7d1301931df8818da263bcd9d1aa8f2",
+          "format": "webp",
+          "quality": 80,
+          "crop": {
+            "left": 0,
+            "top": 0,
+            "width": 5472,
+            "height": 3078
+          },
+          "wholeImage": true,
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "file": "day-1280.avif",
+          "url": "assets/v40/photos/day-1280.avif",
+          "width": 1280,
+          "height": 720,
+          "bytes": 156944,
+          "sha256": "7777fdd5398a951aaa1cd2accd5d11556cfd87a1f37300cb721e7f7e1681d627",
+          "format": "avif",
+          "quality": 64,
+          "crop": {
+            "left": 0,
+            "top": 0,
+            "width": 5472,
+            "height": 3078
+          },
+          "wholeImage": true,
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "file": "day-1280.webp",
+          "url": "assets/v40/photos/day-1280.webp",
+          "width": 1280,
+          "height": 720,
+          "bytes": 217456,
+          "sha256": "672933efd58b4077392b10ad3393e950666f6680480f7785699671c18b6870f7",
+          "format": "webp",
+          "quality": 80,
+          "crop": {
+            "left": 0,
+            "top": 0,
+            "width": 5472,
+            "height": 3078
+          },
+          "wholeImage": true,
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "file": "day-2400.avif",
+          "url": "assets/v40/photos/day-2400.avif",
+          "width": 2400,
+          "height": 1350,
+          "bytes": 467446,
+          "sha256": "f8f9c885a37059a589b2e162fe16404f8820539f96f1cabbcbeab12e409824a6",
+          "format": "avif",
+          "quality": 64,
+          "crop": {
+            "left": 0,
+            "top": 0,
+            "width": 5472,
+            "height": 3078
+          },
+          "wholeImage": true,
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "file": "day-2400.webp",
+          "url": "assets/v40/photos/day-2400.webp",
+          "width": 2400,
+          "height": 1350,
+          "bytes": 650494,
+          "sha256": "a05e274e1de5adacd6a0e452c043e62804169b7beef03b12b7abc4cf030e4c98",
+          "format": "webp",
+          "quality": 80,
+          "crop": {
+            "left": 0,
+            "top": 0,
+            "width": 5472,
+            "height": 3078
+          },
+          "wholeImage": true,
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "displayPolicy": "Encoded files retain the entire 16:9 image. Desktop opening uses centered object-fit:cover; tablet 681–850px uses a centered 16:6 landscape frame; mobile up to680px retains full16:9. Scroll adds bounded max1.025scale and <=3px translation."
+    },
+    {
+      "id": "night",
+      "title": "City with high rise buildings during night time",
+      "caption": "Le quartier Electra–ToHa et l’Ayalon, Tel Aviv, de nuit.",
+      "alt": "Tours de bureaux éclairées, façades de verre et voies lumineuses de l’Ayalon à Tel Aviv, la nuit.",
+      "author": "Shai Pal",
+      "authorURL": "https://unsplash.com/@shaipal",
+      "sourcePage": "https://unsplash.com/photos/city-with-high-rise-buildings-during-night-time-FgIJKC4xGS0",
+      "sourceImageURL": "https://images.unsplash.com/photo-1629637446040-38c8fbb86feb",
+      "publishedAt": "2021-08-22",
+      "captureDate": null,
+      "license": "Unsplash License",
+      "licenseURL": "https://unsplash.com/license",
+      "attributionRequired": false,
+      "credit": "Photo : Shai Pal / Unsplash",
+      "geolocation": {
+        "primarySubject": "Electra Tower / ToHa1 / Ayalon, Tel Aviv",
+        "verification": "Foreground buildings identified visually; both property owners place their respective towers on Yigal Alon Street, Tel Aviv. Source photographer labels the photograph Tel Aviv.",
+        "sources": [
+          "https://www.electra.co.il/en/group_projects/offices/electra_tower",
+          "https://www.amot.co.il/en/assets/amot-toha/"
+        ]
+      },
+      "objectPosition": "50% 50%",
+      "native": {
+        "width": 5464,
+        "height": 3640,
+        "bytes": 4488785,
+        "sha256": "1ee06116a074b5c9fd7edfe5bdd1fa598e6470066ce80693875d4b7ddeaeced7",
+        "scratchOriginal": "/workspace/scratch/emmanuel-v40-photos/originals/night.jpg"
+      },
+      "changes": "Entire native frame retained in all encoded files; sRGB resizing/recompression, public EXIF removed. No crop, enlargement, color filter, added content or retouch.",
+      "licenseVerifiedOnPrimaryPage": true,
+      "freeCommercialWebUse": true,
+      "derivatives": [
+        {
+          "file": "night-640.avif",
+          "url": "assets/v40/photos/night-640.avif",
+          "width": 640,
+          "height": 426,
+          "bytes": 54649,
+          "sha256": "82ca9e58eb227aaf44dfff56739b310cdf078c77ec62fd9641cb8033464a2c2b",
+          "format": "avif",
+          "quality": 64,
+          "crop": {
+            "left": 0,
+            "top": 0,
+            "width": 5464,
+            "height": 3640
+          },
+          "wholeImage": true,
+          "license": "Unsplash License"
+        },
+        {
+          "file": "night-640.webp",
+          "url": "assets/v40/photos/night-640.webp",
+          "width": 640,
+          "height": 426,
+          "bytes": 68214,
+          "sha256": "4d2d441c8a9c030e2c5b9d0332f8cfce04c7c2afeec2fd1d7922ef134694fe0d",
+          "format": "webp",
+          "quality": 80,
+          "crop": {
+            "left": 0,
+            "top": 0,
+            "width": 5464,
+            "height": 3640
+          },
+          "wholeImage": true,
+          "license": "Unsplash License"
+        },
+        {
+          "file": "night-1280.avif",
+          "url": "assets/v40/photos/night-1280.avif",
+          "width": 1280,
+          "height": 853,
+          "bytes": 177781,
+          "sha256": "eb6d73938ba24b9af5cb38ae8a6f8cbb889b3f41662e2d5edeaff8110db2d77d",
+          "format": "avif",
+          "quality": 64,
+          "crop": {
+            "left": 0,
+            "top": 0,
+            "width": 5464,
+            "height": 3640
+          },
+          "wholeImage": true,
+          "license": "Unsplash License"
+        },
+        {
+          "file": "night-1280.webp",
+          "url": "assets/v40/photos/night-1280.webp",
+          "width": 1280,
+          "height": 853,
+          "bytes": 227968,
+          "sha256": "bea2dd4ad87a38787cb40593c2cba364fc5e936bbc80e5192d79de3dc9cd494e",
+          "format": "webp",
+          "quality": 80,
+          "crop": {
+            "left": 0,
+            "top": 0,
+            "width": 5464,
+            "height": 3640
+          },
+          "wholeImage": true,
+          "license": "Unsplash License"
+        },
+        {
+          "file": "night-2400.avif",
+          "url": "assets/v40/photos/night-2400.avif",
+          "width": 2400,
+          "height": 1599,
+          "bytes": 489939,
+          "sha256": "09b172b7c2a17d006e06ef870277424e97aea691e74b870cb1104c30952d43bf",
+          "format": "avif",
+          "quality": 64,
+          "crop": {
+            "left": 0,
+            "top": 0,
+            "width": 5464,
+            "height": 3640
+          },
+          "wholeImage": true,
+          "license": "Unsplash License"
+        },
+        {
+          "file": "night-2400.webp",
+          "url": "assets/v40/photos/night-2400.webp",
+          "width": 2400,
+          "height": 1599,
+          "bytes": 618566,
+          "sha256": "3138458868065dc468199c3cca332d12aa6d3bbd30f4b6ce2abfa630f13e38ec",
+          "format": "webp",
+          "quality": 80,
+          "crop": {
+            "left": 0,
+            "top": 0,
+            "width": 5464,
+            "height": 3640
+          },
+          "wholeImage": true,
+          "license": "Unsplash License"
+        }
+      ],
+      "wholeImage": true,
+      "displayPolicy": "Whole native image, intrinsic ratio, no CSS cropping at any viewport."
+    }
+  ],
+  "runtimeDisplayV41": {
+    "day": "All viewports use a16:9 frame with the entire encoded photo. Scroll temporarily applies bounded zoom1.04 and up to8px translation; no encoded crop.",
+    "night": "Entire native frame at every viewport, no movement.",
+    "previousDisplayPolicies": "The per-photo displayPolicy fields describe V40 only. V41 behavior is specified here."
+  }
+}

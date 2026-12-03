@@ -1,0 +1,51 @@
+{
+  "sourceRepository": "https://github.com/lucide-icons/lucide",
+  "sourceCommit": "b4f90bf3dc1d90f5a9dfa6acf26842a9c7fe728a",
+  "licenseFile": "assets/v49/graphics/LUCIDE-LICENSE.txt",
+  "licenseReferenceBase": "published dist root",
+  "licenseURL": "https://raw.githubusercontent.com/lucide-icons/lucide/b4f90bf3dc1d90f5a9dfa6acf26842a9c7fe728a/LICENSE",
+  "licenseSha256": "b495047bd93a9b06913511076f504daba17d5bbeb3e0650f3bb53a4220329c57",
+  "transformation": "Exact upstream SVG text and geometry retained, including the original 24-unit viewBox and presentation attributes. The portfolio renderer may add decorative accessibility attributes; CSS may set display size, colour and stroke width. These functional pictograms never replace project brand logos.",
+  "icons": {
+    "build": {
+      "name": "panels-top-left",
+      "sourcePath": "icons/panels-top-left.svg",
+      "sourceUrl": "https://raw.githubusercontent.com/lucide-icons/lucide/b4f90bf3dc1d90f5a9dfa6acf26842a9c7fe728a/icons/panels-top-left.svg",
+      "sourceGitBlob": "574e4dea55337481f976f0a12148ca56979d9cc6",
+      "svg": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n>\n  <rect width=\"18\" height=\"18\" x=\"3\" y=\"3\" rx=\"2\" />\n  <path d=\"M3 9h18\" />\n  <path d=\"M9 21V9\" />\n</svg>\n",
+      "sha256": "321a2a5500f2b814a2e62eb73c4b01dc65c7334fe2e6f7d77517239383e26bb1",
+      "bytes": 307,
+      "safeGeometryValidated": true
+    },
+    "support": {
+      "name": "network",
+      "sourcePath": "icons/network.svg",
+      "sourceUrl": "https://raw.githubusercontent.com/lucide-icons/lucide/b4f90bf3dc1d90f5a9dfa6acf26842a9c7fe728a/icons/network.svg",
+      "sourceGitBlob": "e166b3535ca33f9ceee49d2215dd78374689865e",
+      "svg": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n>\n  <rect x=\"16\" y=\"16\" width=\"6\" height=\"6\" rx=\"1\" />\n  <rect x=\"2\" y=\"16\" width=\"6\" height=\"6\" rx=\"1\" />\n  <rect x=\"9\" y=\"2\" width=\"6\" height=\"6\" rx=\"1\" />\n  <path d=\"M5 16v-3a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v3\" />\n  <path d=\"M12 12V8\" />\n</svg>\n",
+      "sha256": "626be730feea1e5ea7539fbf78b4a3fcb927ce5d7dc43364f2216908672ac792",
+      "bytes": 445,
+      "safeGeometryValidated": true
+    },
+    "training": {
+      "name": "graduation-cap",
+      "sourcePath": "icons/graduation-cap.svg",
+      "sourceUrl": "https://raw.githubusercontent.com/lucide-icons/lucide/b4f90bf3dc1d90f5a9dfa6acf26842a9c7fe728a/icons/graduation-cap.svg",
+      "sourceGitBlob": "1c0009b6661eea7e9593fa76ec266bfadd922e66",
+      "svg": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n>\n  <path d=\"M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z\" />\n  <path d=\"M22 10v6\" />\n  <path d=\"M6 12.5V16a6 3 0 0 0 12 0v-3.5\" />\n</svg>\n",
+      "sha256": "326b4a1c18429509a697cbc0c49fdfcf9316da34bcf581569c2fc73cc772b86f",
+      "bytes": 412,
+      "safeGeometryValidated": true
+    },
+    "shared": {
+      "name": "component",
+      "sourcePath": "icons/component.svg",
+      "sourceUrl": "https://raw.githubusercontent.com/lucide-icons/lucide/b4f90bf3dc1d90f5a9dfa6acf26842a9c7fe728a/icons/component.svg",
+      "sourceGitBlob": "13f4bd63a0d5fd05a87e3aa206bbfec8c4c016ae",
+      "svg": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n>\n  <path d=\"M15.536 11.293a1 1 0 0 0 0 1.414l2.376 2.377a1 1 0 0 0 1.414 0l2.377-2.377a1 1 0 0 0 0-1.414l-2.377-2.377a1 1 0 0 0-1.414 0z\" />\n  <path d=\"M2.297 11.293a1 1 0 0 0 0 1.414l2.377 2.377a1 1 0 0 0 1.414 0l2.377-2.377a1 1 0 0 0 0-1.414L6.088 8.916a1 1 0 0 0-1.414 0z\" />\n  <path d=\"M8.916 17.912a1 1 0 0 0 0 1.415l2.377 2.376a1 1 0 0 0 1.414 0l2.377-2.376a1 1 0 0 0 0-1.415l-2.377-2.376a1 1 0 0 0-1.414 0z\" />\n  <path d=\"M8.916 4.674a1 1 0 0 0 0 1.414l2.377 2.376a1 1 0 0 0 1.414 0l2.377-2.376a1 1 0 0 0 0-1.414l-2.377-2.377a1 1 0 0 0-1.414 0z\" />\n</svg>\n",
+      "sha256": "c373d52b448f8ca6bc5105209ae9900e033e933dfedd2d2ae804e0d822d5f7c0",
+      "bytes": 763,
+      "safeGeometryValidated": true
+    }
+  }
+}

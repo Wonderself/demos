@@ -1,0 +1,328 @@
+{
+  "schemaVersion": 1,
+  "reviewedAt": "2026-11-30",
+  "scope": "Two authentic original JPEG publication screenshots and two existing product brand marks. Original game Site audiences remain owner-private. No signed URLs or credentials are included.",
+  "projects": [
+    {
+      "id": "eternal-jew",
+      "name": "Les 100 plus grandes batailles de l’histoire",
+      "href": "https://eternal-odyssey-game.smadja99.chatgpt.site",
+      "access": "restricted-site",
+      "source": {
+        "siteId": "appgprj_6b0da3326df8819182bbca0aeb2900df",
+        "commit": "282722ea9598f1549cf8213fea5b0676db0577e3",
+        "version": 25,
+        "versionId": "appgprj_6b0da3326df8819182bbca0aeb2900df~appgver_efc3ea1d9ab88191bcd86d999833a4a4",
+        "deploymentId": "appgdep_6b0ee6f490248191a5d91741f5b5629b",
+        "status": "succeeded",
+        "access": "custom",
+        "date": "2026-12-01T15:25:52.986159+00:00",
+        "reviewMethod": "Native Sites metadata, saved versions, successful deployment receipts and visually inspected original publication screenshots. Current HTML returned HTTP 401; no new source execution or game play claimed."
+      },
+      "screenshots": [
+        {
+          "id": "batailles-home",
+          "src": "assets/v49-12/games/batailles-native-v25.jpg",
+          "fullSrc": "assets/v49-12/games/batailles-native-v25.jpg",
+          "width": 1200,
+          "height": 750,
+          "fullWidth": 1200,
+          "fullHeight": 750,
+          "bytes": 106520,
+          "fullBytes": 106520,
+          "sha256": "8e236ff28aa45f9ec068af2d4e43172675f4b7ab8a0dbd7acc9e77e8ca6a4ba8",
+          "fullSha256": "8e236ff28aa45f9ec068af2d4e43172675f4b7ab8a0dbd7acc9e77e8ca6a4ba8",
+          "type": "actual-screenshot",
+          "functionalRole": "historical-battle-selection",
+          "caption": {
+            "fr": "Accueil · V25 · interface en anglais",
+            "en": "Home · V25 · English interface",
+            "he": "מסך הבית · V25 · ממשק באנגלית"
+          },
+          "alt": {
+            "fr": "100 Battles in History : accueil de la version 25 en anglais, avec Waterloo et la Normandie, les actions Jouer et Lire l’histoire, et la navigation vers le musée.",
+            "en": "100 Battles in History: version 25 home in English, with Waterloo and Normandy, Play and Read the story actions, and museum navigation.",
+            "he": "100 Battles in History: מסך הבית של גרסה 25 באנגלית, עם ווטרלו ונורמנדי, פעולות משחק וקריאת הסיפור וניווט למוזיאון."
+          },
+          "source": {
+            "siteId": "appgprj_6b0da3326df8819182bbca0aeb2900df",
+            "commit": "282722ea9598f1549cf8213fea5b0676db0577e3",
+            "version": 25,
+            "versionId": "appgprj_6b0da3326df8819182bbca0aeb2900df~appgver_efc3ea1d9ab88191bcd86d999833a4a4",
+            "deploymentId": "appgdep_6b0ee6f490248191a5d91741f5b5629b",
+            "status": "succeeded",
+            "access": "custom",
+            "kind": "sites-native-publication-screenshot",
+            "url": "https://eternal-odyssey-game.smadja99.chatgpt.site",
+            "date": "2026-12-01T15:25:52.986159+00:00",
+            "dateMeaning": "Native deployment updated_at; exact capture instant is not exposed.",
+            "language": "en",
+            "captureAsset": "sediment://file_00000000fef081f89a9c4a392cbb2dcf",
+            "captureOrigin": "Original automatic Sites publication screenshot, downloaded unchanged. No generated interface or fixture injection.",
+            "evidence": "assets/v49-12/games/GAMES.json#eternal-jew",
+            "originalDimensions": [
+              1200,
+              750
+            ],
+            "originalSHA256": "8e236ff28aa45f9ec068af2d4e43172675f4b7ab8a0dbd7acc9e77e8ca6a4ba8",
+            "crop": null,
+            "transform": "None. Original JPEG bytes copied unchanged; preview and fullSrc reference the same original.",
+            "privacy": "No account identifier or private personal data is visible. Original Site access remains restricted."
+          }
+        }
+      ],
+      "brand": {
+        "id": "eternal-jew",
+        "name": "Les 100 plus grandes batailles de l’histoire",
+        "type": "authentic-product-logo",
+        "src": "assets/v49-19/games/batailles-icon.svg",
+        "width": 64,
+        "height": 64,
+        "sha256": "3b910515115d6da6e34268b8f89c36618d77d3104d09e7808cadceeb4837e955",
+        "bytes": 1537,
+        "sourceUrl": "https://eternal-odyssey-game.smadja99.chatgpt.site/icon.svg",
+        "sourceCommit": "282722ea9598f1549cf8213fea5b0676db0577e3",
+        "sourcePath": "icon.svg",
+        "presentation": "square",
+        "surface": "light",
+        "transformation": "none",
+        "authenticity": "Exact favicon SVG downloaded from the current authenticated online product. Local gradient references only; no script, event handlers, external resources or reconstructed artwork."
+      },
+      "copy": {
+        "en": {
+          "category": "Historical game and discovery",
+          "tagline": "A hundred battles, centuries to explore.",
+          "description": "Explore 100 major battles, from antiquity to the twentieth century. Pick a battle, play and read its historical account, then continue exploring in the museum.",
+          "status": "Private preview · Restricted access",
+          "linkLabel": "View the game",
+          "secondary": "",
+          "destinationNote": "In-game language selector · English capture"
+        },
+        "fr": {
+          "category": "Jeu et découverte historique",
+          "tagline": "Cent batailles, des siècles à explorer.",
+          "description": "Explorez 100 grandes batailles, de l’Antiquité au XXe siècle. Choisissez une bataille, jouez et découvrez son récit historique. Un musée prolonge l’exploration.",
+          "status": "Aperçu privé · Accès réservé",
+          "linkLabel": "Découvrir le jeu",
+          "secondary": "",
+          "destinationNote": "Sélecteur de langue dans le jeu · capture en anglais"
+        },
+        "he": {
+          "category": "משחק וגילוי היסטורי",
+          "tagline": "מאה קרבות, מאות שנים לגלות.",
+          "description": "גלו מאה קרבות גדולים, מהעת העתיקה ועד המאה העשרים. בחרו קרב, שחקו וקראו את הסיפור ההיסטורי שלו. המוזיאון מרחיב את המסע.",
+          "status": "תצוגה מקדימה פרטית · גישה מוגבלת",
+          "linkLabel": "לגלות את המשחק",
+          "secondary": "",
+          "destinationNote": "בחירת שפה בתוך המשחק · צילום באנגלית"
+        }
+      },
+      "sourceReview": {
+        "facts": [
+          {
+            "source": "Sites metadata and original publication screenshot",
+            "fact": "Renamed game, 100 battles, historical accounts and museum navigation; current V25 English UI replaces the old Jewish-history V1 opening."
+          }
+        ],
+        "limitations": [
+          "401 with both retained and freshly retrieved Sites bypass bearer; no current HTML or branding asset downloaded"
+        ]
+      }
+    },
+    {
+      "id": "storia",
+      "name": "Storia",
+      "href": "https://storia-studio-mx3fxrv3.smadja99.chatgpt.site",
+      "access": "restricted-site",
+      "source": {
+        "siteId": "appgprj_6b0d9a5d945c8191992fad12c877adb8",
+        "commit": "03a16624a12896c370745ec20c58a2d098d0cb2e",
+        "version": 17,
+        "versionId": "appgprj_6b0d9a5d945c8191992fad12c877adb8~appgver_b9ea0613c3448191ad0220b27a723e92",
+        "deploymentId": "appgdep_6b0f105587488191be4b0fa3e351834e",
+        "status": "succeeded",
+        "access": "custom",
+        "date": "2026-12-01T18:22:29.050052+00:00",
+        "reviewMethod": "Native Sites metadata, saved versions, successful deployment receipts and visually inspected original publication screenshots. Current HTML returned HTTP 401; no new source execution or game play claimed."
+      },
+      "screenshots": [
+        {
+          "id": "storia-library",
+          "src": "assets/v49-12/games/storia-native-v15.jpg",
+          "fullSrc": "assets/v49-12/games/storia-native-v15.jpg",
+          "width": 1200,
+          "height": 750,
+          "fullWidth": 1200,
+          "fullHeight": 750,
+          "bytes": 135733,
+          "fullBytes": 135733,
+          "sha256": "57bbfa7c25a33826317f85c928b7bf1499eb8064e61ae5eb179d0ed1fa4406cf",
+          "fullSha256": "57bbfa7c25a33826317f85c928b7bf1499eb8064e61ae5eb179d0ed1fa4406cf",
+          "type": "actual-screenshot",
+          "functionalRole": "illustrated-interactive-story-library",
+          "caption": {
+            "fr": "Bibliothèque illustrée · capture V15",
+            "en": "Illustrated library · V15 capture",
+            "he": "ספרייה מאוירת · צילום V15"
+          },
+          "alt": {
+            "fr": "Storia : bibliothèque illustrée de la version 15, avec recherche, catégories de récits, sélection des héros et cartes d’histoires en français.",
+            "en": "Storia: the version 15 illustrated library, with search, story categories, hero selection and French-language story cards.",
+            "he": "Storia: הספרייה המאוירת בגרסה 15, עם חיפוש, קטגוריות סיפורים, בחירת גיבורים וכרטיסי סיפורים בצרפתית."
+          },
+          "source": {
+            "siteId": "appgprj_6b0d9a5d945c8191992fad12c877adb8",
+            "commit": "5be2860d74fb412336efa62717649a0f1d2e43d5",
+            "version": 15,
+            "versionId": "appgprj_6b0d9a5d945c8191992fad12c877adb8~appgver_4d647d72a8cc8191b8a8bcdb1f390e9b",
+            "deploymentId": "appgdep_6b0f03705d6081919bc75c0d37810366",
+            "status": "succeeded",
+            "access": "custom",
+            "kind": "sites-native-publication-screenshot",
+            "url": "https://storia-studio-mx3fxrv3.smadja99.chatgpt.site",
+            "date": "2026-12-01T17:27:29.201763+00:00",
+            "dateMeaning": "Native deployment updated_at; exact capture instant is not exposed.",
+            "language": "fr",
+            "captureAsset": "sediment://file_00000000e4ac8212831460a8643bc225",
+            "captureOrigin": "Original automatic Sites publication screenshot, downloaded unchanged. No generated interface or fixture injection.",
+            "evidence": "assets/v49-12/games/GAMES.json#storia",
+            "originalDimensions": [
+              1200,
+              750
+            ],
+            "originalSHA256": "57bbfa7c25a33826317f85c928b7bf1499eb8064e61ae5eb179d0ed1fa4406cf",
+            "crop": null,
+            "transform": "None. Original JPEG bytes copied unchanged; preview and fullSrc reference the same original.",
+            "privacy": "No account identifier or private personal data is visible. Original Site access remains restricted.",
+            "limitations": "Current product version is V17. V16 and V17 automatic screenshots are blank dark frames; V15 is the latest valid inspected publication image."
+          }
+        }
+      ],
+      "brand": {
+        "id": "storia",
+        "name": "Storia",
+        "type": "authentic-product-logo",
+        "src": "assets/v49-12/games/storia-brand-mark.svg",
+        "width": 29,
+        "height": 29,
+        "sha256": "5531b0a9a9bd6b2222334531c237ad0b2421bf276f9b236cb40119df9dc5e0a1",
+        "bytes": 281,
+        "sourceUrl": "https://storia-studio-mx3fxrv3.smadja99.chatgpt.site/app.js",
+        "sourceCommit": "6987445fa0214492ee664ed243b6a8edcd4b3a93",
+        "sourcePath": "app.js:2,20 (header book SVG); styles.css (native stroke and color)",
+        "presentation": "square",
+        "surface": "light",
+        "transformation": "Faithful extraction of the existing inline book mark. Native size29×29, stroke2.1 and #e33845 color retained. SVG namespace added for a standalone file; no redraw or invented wordmark.",
+        "authenticity": "Actual header symbol, not a generic replacement. Safe standalone SVG: no script, handlers or external references."
+      },
+      "copy": {
+        "en": {
+          "category": "Interactive stories and creation",
+          "tagline": "One story. Your choices.",
+          "description": "An illustrated story library where your choices shape what happens next. Explore its worlds, find your favourites and choose your heroes. The studio also lets you personalise characters and stories.",
+          "status": "Private preview · Restricted access",
+          "linkLabel": "View the game",
+          "secondary": "",
+          "destinationNote": "French interface"
+        },
+        "fr": {
+          "category": "Histoires interactives et création",
+          "tagline": "Une histoire. Tes choix.",
+          "description": "Une bibliothèque d’histoires illustrées où vos choix changent la suite. Explorez les univers, retrouvez vos favoris et choisissez vos héros. Le studio permet aussi de personnaliser les personnages et les récits.",
+          "status": "Aperçu privé · Accès réservé",
+          "linkLabel": "Découvrir le jeu",
+          "secondary": "",
+          "destinationNote": "Interface en français"
+        },
+        "he": {
+          "category": "סיפורים אינטראקטיביים ויצירה",
+          "tagline": "סיפור אחד. הבחירות שלכם.",
+          "description": "ספרייה של סיפורים מאוירים שבה הבחירות שלכם משנות את ההמשך. גלו עולמות, חזרו למועדפים ובחרו גיבורים. הסטודיו מאפשר גם להתאים דמויות וסיפורים.",
+          "status": "תצוגה מקדימה פרטית · גישה מוגבלת",
+          "linkLabel": "לגלות את המשחק",
+          "secondary": "",
+          "destinationNote": "ממשק בצרפתית"
+        }
+      },
+      "sourceReview": {
+        "facts": [
+          {
+            "source": "Sites metadata and original publication screenshot",
+            "fact": "Illustrated library with categories, search, favourites and hero selection in the latest nonblank screenshot V15; native current version is V17."
+          }
+        ],
+        "limitations": [
+          "401 with both retained and freshly retrieved Sites bypass bearer; no current HTML or branding asset downloaded",
+          "V16 and V17 automatic images are blank. The portfolio explicitly labels the valid V15 capture."
+        ]
+      }
+    }
+  ],
+  "updatedAt": "2026-12-02T19:02:41.581Z",
+  "liveReview": [
+    {
+      "name": "kodkod",
+      "title": "Kodkod",
+      "verifiedAt": "2026-12-02T18:57:52.510Z",
+      "currentSource": {
+        "siteId": "appgprj_6b0c418bacb4819184892e0d19b5de45",
+        "commit": "fea720323afae8acae1996f8fd4e656758515b00",
+        "version": 13,
+        "versionId": "appgprj_6b0c418bacb4819184892e0d19b5de45~appgver_97529dce3ef08191a06daa5b6df076aa",
+        "deploymentId": "appgprj_6b0c418bacb4819184892e0d19b5de45~appgdep_5dffcc119ab881919714d0cb2df25959",
+        "status": "succeeded",
+        "access": "public"
+      },
+      "selectionReason": "Latest deployed V13 retained product screenshot; vivid current homepage with car, character, controls and branding. Small question-loading label visible.",
+      "currentUiVerifiedVia": "Authenticated HTTPS GET of production HTML and referenced assets; OAI-Sites-Authorization with Bearer prefix; no app/source changes.",
+      "limitations": [
+        "No custom domain is attached; retain real destination behind a product/action label to avoid visible platform hostname.",
+        "No new browser capture: Cloud CUA startup blocked by sandbox infrastructure."
+      ],
+      "customDomains": []
+    },
+    {
+      "name": "storia",
+      "title": "Storia — Une histoire. Tes choix.",
+      "verifiedAt": "2026-12-02T18:57:52.510Z",
+      "currentSource": {
+        "siteId": "appgprj_6b0d9a5d945c8191992fad12c877adb8",
+        "commit": "03a16624a12896c370745ec20c58a2d098d0cb2e",
+        "version": 17,
+        "versionId": "appgprj_6b0d9a5d945c8191992fad12c877adb8~appgver_b9ea0613c3448191ad0220b27a723e92",
+        "deploymentId": "appgdep_6b0f105587488191be4b0fa3e351834e",
+        "status": "succeeded",
+        "access": "custom"
+      },
+      "selectionReason": "V17 and V16 retained screenshots blank; V15 is latest usable actual capture. Current V17 online JS/CSS/catalog reviewed: same visible library structure, first four story cards, categories and 100-series/1020-episode count. Capture remains V15, not relabelled V17.",
+      "currentUiVerifiedVia": "Authenticated HTTPS GET of production HTML and referenced assets; OAI-Sites-Authorization with Bearer prefix; no app/source changes.",
+      "limitations": [
+        "No custom domain is attached; retain real destination behind a product/action label to avoid visible platform hostname.",
+        "No new browser capture: Cloud CUA startup blocked by sandbox infrastructure.",
+        "Do not present V15 image as V17 screenshot."
+      ],
+      "customDomains": []
+    },
+    {
+      "name": "batailles",
+      "title": "Les 100 plus grandes batailles de l’histoire",
+      "verifiedAt": "2026-12-02T18:57:52.510Z",
+      "currentSource": {
+        "siteId": "appgprj_6b0da3326df8819182bbca0aeb2900df",
+        "commit": "282722ea9598f1549cf8213fea5b0676db0577e3",
+        "version": 25,
+        "versionId": "appgprj_6b0da3326df8819182bbca0aeb2900df~appgver_efc3ea1d9ab88191bcd86d999833a4a4",
+        "deploymentId": "appgdep_6b0ee6f490248191a5d91741f5b5629b",
+        "status": "succeeded",
+        "access": "custom"
+      },
+      "selectionReason": "Latest deployed V25 retained product screenshot; actual current 100 Battles home with Waterloo/Normandy and original logo. English UI.",
+      "currentUiVerifiedVia": "Authenticated HTTPS GET of production HTML and referenced assets; OAI-Sites-Authorization with Bearer prefix; no app/source changes.",
+      "limitations": [
+        "No custom domain is attached; retain real destination behind a product/action label to avoid visible platform hostname.",
+        "No new browser capture: Cloud CUA startup blocked by sandbox infrastructure."
+      ],
+      "customDomains": []
+    }
+  ]
+}

@@ -1,0 +1,316 @@
+{
+  "preparedUTC": "2026-11-29T23:37:13.067549+00:00",
+  "license": "SIL Open Font License 1.1 (individual copyright notices retained)",
+  "costEUR": 0,
+  "externalFontServiceRequestsRequired": false,
+  "transformation": "None: exact prebuilt WOFF2 bytes from pinned upstream repository commits. No conversion, subsetting, instancing or hinting change.",
+  "scope": "Metadata and cmap decoded from the actual delivered WOFF2 files with fontTools. Bounded language probes do not claim every glyph or replace browser shaping review. Bricolage weights and optical/width axes are set explicitly in CSS.",
+  "recommendedRoles": {
+    "fr,en": {
+      "display": "Bricolage Grotesque",
+      "body": "Geist"
+    },
+    "he": {
+      "display": "Heebo",
+      "body": "Heebo",
+      "latinProjectDisplay": "Bricolage Grotesque"
+    }
+  },
+  "fonts": [
+    {
+      "file": "bricolage-grotesque-variable.woff2",
+      "family": "Bricolage Grotesque",
+      "fontStyle": "normal",
+      "fontWeight": [
+        200.0,
+        800.0
+      ],
+      "format": "woff2",
+      "sourceURL": "https://raw.githubusercontent.com/ateliertriay/bricolage/84745e5b96261ae5f8c6c856e262fe78d1d6efdd/fonts/webfonts/BricolageGrotesque%5Bopsz%2Cwdth%2Cwght%5D.woff2",
+      "sourceRepository": "https://github.com/ateliertriay/bricolage",
+      "sourceCommit": "84745e5b96261ae5f8c6c856e262fe78d1d6efdd",
+      "sourcePath": "fonts/webfonts/BricolageGrotesque[opsz,wdth,wght].woff2",
+      "bytes": 204636,
+      "sha256": "b51a8ebd169637e47cb7db430431ab3e122d2f09b03ee2a03ea06f4cb46f1a8e",
+      "names": {
+        "family": "Bricolage Grotesque 96pt ExtraBold",
+        "subfamily": "Regular",
+        "postScript": "BricolageGrotesque-96ptExtraBold",
+        "typographicFamily": "Bricolage Grotesque"
+      },
+      "axes": [
+        {
+          "tag": "opsz",
+          "min": 12.0,
+          "default": 96.0,
+          "max": 96.0
+        },
+        {
+          "tag": "wght",
+          "min": 200.0,
+          "default": 800.0,
+          "max": 800.0
+        },
+        {
+          "tag": "wdth",
+          "min": 75.0,
+          "default": 100.0,
+          "max": 100.0
+        }
+      ],
+      "glyphCount": 597,
+      "unicodeCodepointCount": 527,
+      "hasGSUB": true,
+      "hasGPOS": true,
+      "licenseFile": "bricolage-grotesque-OFL.txt",
+      "licenseURL": "https://raw.githubusercontent.com/ateliertriay/bricolage/84745e5b96261ae5f8c6c856e262fe78d1d6efdd/OFL.txt",
+      "licenseSha256": "4b5a7d8f37f5602621c8a8d7358a6a2e71317e6c231c661e15aef0275d3e07ba",
+      "coverageTests": {
+        "frenchDisplay": {
+          "missingCodepoints": [],
+          "passed": true,
+          "string": "Emmanuel Smadja Solutions sur mesure Applications Accompagnement Contact Idées devenues produits CineGeny AISmad Regis Apptiv MMax Trapeze À propos"
+        },
+        "frenchBodyCommon": {
+          "missingCodepoints": [],
+          "passed": true,
+          "string": "À l’été, créer une application où chacun peut choisir, comparer, accéder aux sources et être accompagné. École, œuvre, français, Noël, 0123456789 +972 55 241 8324 smadja99@gmail.com"
+        },
+        "hebrewDisplay": {
+          "missingCodepoints": [
+            "U+05D0",
+            "U+05D1",
+            "U+05D2",
+            "U+05D3",
+            "U+05D4",
+            "U+05D5",
+            "U+05D7",
+            "U+05D9",
+            "U+05DC",
+            "U+05DD",
+            "U+05DE",
+            "U+05E0",
+            "U+05E1",
+            "U+05E2",
+            "U+05E4",
+            "U+05E6",
+            "U+05E7",
+            "U+05E8",
+            "U+05E9",
+            "U+05EA",
+            "U+05F3"
+          ],
+          "passed": false,
+          "string": "עמנואל סמדג׳ פתרונות בהתאמה אישית אפליקציות ומשחקים יצירת מוצרים קשר"
+        },
+        "hebrewAlphabet": {
+          "missingCodepoints": [
+            "U+05D0",
+            "U+05D1",
+            "U+05D2",
+            "U+05D3",
+            "U+05D4",
+            "U+05D5",
+            "U+05D6",
+            "U+05D7",
+            "U+05D8",
+            "U+05D9",
+            "U+05DA",
+            "U+05DB",
+            "U+05DC",
+            "U+05DD",
+            "U+05DE",
+            "U+05DF",
+            "U+05E0",
+            "U+05E1",
+            "U+05E2",
+            "U+05E3",
+            "U+05E4",
+            "U+05E5",
+            "U+05E6",
+            "U+05E7",
+            "U+05E8",
+            "U+05E9",
+            "U+05EA"
+          ],
+          "passed": false,
+          "string": "אבגדהוזחטיכלמנסעפצקרשתךםןףץ"
+        },
+        "englishDisplay": {
+          "missingCodepoints": [],
+          "passed": true,
+          "string": "Ideas that take shape. Apps and what they do. What shall we build next? CineGeny AISmad Regis Apptiv MMax Kodkod Trapeze"
+        }
+      }
+    },
+    {
+      "file": "geist-sans-variable.woff2",
+      "family": "Geist",
+      "fontStyle": "normal",
+      "fontWeight": [
+        100.0,
+        900.0
+      ],
+      "format": "woff2",
+      "sourceURL": "https://raw.githubusercontent.com/vercel/geist-font/ef2597cfc42f4797676df105517ccc0a1cfa6569/fonts/Geist/webfonts/Geist%5Bwght%5D.woff2",
+      "sourceRepository": "https://github.com/vercel/geist-font",
+      "sourceCommit": "ef2597cfc42f4797676df105517ccc0a1cfa6569",
+      "sourcePath": "fonts/Geist/webfonts/Geist[wght].woff2",
+      "bytes": 69760,
+      "sha256": "2ffebe993e969069a9789d15164b7715d42491b5835516c5e3b935d5f81b05f1",
+      "names": {
+        "family": "Geist",
+        "subfamily": "Regular",
+        "postScript": "Geist-Regular",
+        "typographicFamily": null
+      },
+      "axes": [
+        {
+          "tag": "wght",
+          "min": 100.0,
+          "default": 400.0,
+          "max": 900.0
+        }
+      ],
+      "glyphCount": 975,
+      "unicodeCodepointCount": 728,
+      "hasGSUB": true,
+      "hasGPOS": true,
+      "licenseFile": "geist-OFL.txt",
+      "licenseURL": "https://raw.githubusercontent.com/vercel/geist-font/ef2597cfc42f4797676df105517ccc0a1cfa6569/OFL.txt",
+      "licenseSha256": "021caa749f89fecd7c2e40a50499de29e84d2bc19251659b47d499c2fbfffc17",
+      "coverageTests": {
+        "frenchDisplay": {
+          "missingCodepoints": [],
+          "passed": true,
+          "string": "Emmanuel Smadja Solutions sur mesure Applications Accompagnement Contact Idées devenues produits CineGeny AISmad Regis Apptiv MMax Trapeze À propos"
+        },
+        "frenchBodyCommon": {
+          "missingCodepoints": [],
+          "passed": true,
+          "string": "À l’été, créer une application où chacun peut choisir, comparer, accéder aux sources et être accompagné. École, œuvre, français, Noël, 0123456789 +972 55 241 8324 smadja99@gmail.com"
+        },
+        "hebrewDisplay": {
+          "missingCodepoints": [
+            "U+05D0",
+            "U+05D1",
+            "U+05D2",
+            "U+05D3",
+            "U+05D4",
+            "U+05D5",
+            "U+05D7",
+            "U+05D9",
+            "U+05DC",
+            "U+05DD",
+            "U+05DE",
+            "U+05E0",
+            "U+05E1",
+            "U+05E2",
+            "U+05E4",
+            "U+05E6",
+            "U+05E7",
+            "U+05E8",
+            "U+05E9",
+            "U+05EA",
+            "U+05F3"
+          ],
+          "passed": false,
+          "string": "עמנואל סמדג׳ פתרונות בהתאמה אישית אפליקציות ומשחקים יצירת מוצרים קשר"
+        },
+        "hebrewAlphabet": {
+          "missingCodepoints": [
+            "U+05D0",
+            "U+05D1",
+            "U+05D2",
+            "U+05D3",
+            "U+05D4",
+            "U+05D5",
+            "U+05D6",
+            "U+05D7",
+            "U+05D8",
+            "U+05D9",
+            "U+05DA",
+            "U+05DB",
+            "U+05DC",
+            "U+05DD",
+            "U+05DE",
+            "U+05DF",
+            "U+05E0",
+            "U+05E1",
+            "U+05E2",
+            "U+05E3",
+            "U+05E4",
+            "U+05E5",
+            "U+05E6",
+            "U+05E7",
+            "U+05E8",
+            "U+05E9",
+            "U+05EA"
+          ],
+          "passed": false,
+          "string": "אבגדהוזחטיכלמנסעפצקרשתךםןףץ"
+        }
+      }
+    },
+    {
+      "file": "heebo-variable.woff2",
+      "family": "Heebo",
+      "fontStyle": "normal",
+      "fontWeight": [
+        100.0,
+        900.0
+      ],
+      "format": "woff2",
+      "sourceURL": "https://raw.githubusercontent.com/OdedEzer/heebo/76c7d538568d3e6d7f052a12c5675c84430df25f/fonts/webfonts/Heebo%5Bwght%5D.woff2",
+      "sourceRepository": "https://github.com/OdedEzer/heebo",
+      "sourceCommit": "76c7d538568d3e6d7f052a12c5675c84430df25f",
+      "sourcePath": "fonts/webfonts/Heebo[wght].woff2",
+      "bytes": 64028,
+      "sha256": "e2b2967768cf022f6ee0f66551e355cc3dc6188fd76c0a33557efc9c97f27cf1",
+      "names": {
+        "family": "Heebo",
+        "subfamily": "Regular",
+        "postScript": "Heebo-Regular",
+        "typographicFamily": null
+      },
+      "axes": [
+        {
+          "tag": "wght",
+          "min": 100.0,
+          "default": 400.0,
+          "max": 900.0
+        }
+      ],
+      "glyphCount": 591,
+      "unicodeCodepointCount": 463,
+      "hasGSUB": true,
+      "hasGPOS": true,
+      "licenseFile": "heebo-OFL.txt",
+      "licenseURL": "https://raw.githubusercontent.com/OdedEzer/heebo/76c7d538568d3e6d7f052a12c5675c84430df25f/OFL.txt",
+      "licenseSha256": "866747cbccae229433e946b90fcfc457b81c33ac89e593855770851354f9e6c3",
+      "coverageTests": {
+        "frenchDisplay": {
+          "missingCodepoints": [],
+          "passed": true,
+          "string": "Emmanuel Smadja Solutions sur mesure Applications Accompagnement Contact Idées devenues produits CineGeny AISmad Regis Apptiv MMax Trapeze À propos"
+        },
+        "frenchBodyCommon": {
+          "missingCodepoints": [],
+          "passed": true,
+          "string": "À l’été, créer une application où chacun peut choisir, comparer, accéder aux sources et être accompagné. École, œuvre, français, Noël, 0123456789 +972 55 241 8324 smadja99@gmail.com"
+        },
+        "hebrewDisplay": {
+          "missingCodepoints": [],
+          "passed": true,
+          "string": "עמנואל סמדג׳ פתרונות בהתאמה אישית אפליקציות ומשחקים יצירת מוצרים קשר"
+        },
+        "hebrewAlphabet": {
+          "missingCodepoints": [],
+          "passed": true,
+          "string": "אבגדהוזחטיכלמנסעפצקרשתךםןףץ"
+        }
+      }
+    }
+  ],
+  "fontBytes": 265520
+}

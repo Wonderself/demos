@@ -1,0 +1,12 @@
+DAY: Sarona CBD 01 — Ynhockey / Wikimedia Commons
+https://commons.wikimedia.org/wiki/File:Sarona_CBD_01.jpg
+License: CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/
+All day-*.avif / day-*.webp photo derivatives are distributed under CC BY-SA4.0.
+Changes: resize/recompression; centered CSS crop and bounded scroll transform where shown in desktop opening. No color filter, generated content, scene extension or object removal. Source processing already in Lightroom Classic11.2 as published. This photo license applies to these photograph derivatives, not unrelated site code.
+
+NIGHT: Shai Pal / Unsplash
+https://unsplash.com/photos/city-with-high-rise-buildings-during-night-time-FgIJKC4xGS0
+License: https://unsplash.com/license
+Free commercial website usage. Changes: resize/recompression only, whole native frame retained at all viewport sizes. No color filter, generated content, scene extension or object removal.
+
+Public credits link author/source/licence; SHA256, intrinsic dimensions, source version and dates: sources.json.

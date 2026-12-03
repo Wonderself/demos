@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>Les 100 batailles</title>
+<defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#a9edff"/><stop offset="1" stop-color="#effdff"/></linearGradient>
+<linearGradient id="blue" x2="0" y2="1"><stop stop-color="#19bcf5"/><stop offset="1" stop-color="#136bd0"/></linearGradient>
+<linearGradient id="gold" x2="0" y2="1"><stop stop-color="#fff7a0"/><stop offset=".45" stop-color="#ffdc35"/><stop offset="1" stop-color="#eca327"/></linearGradient>
+</defs>
+<rect width="64" height="64" rx="16" fill="url(#sky)"/>
+<path d="m9 13 7-6h32l7 6v36l-7 8H16l-7-8Z" fill="#d5a344" stroke="#76521f" stroke-width="1.5"/>
+<path d="m9 12 7-6h32l7 6-4 5H13Z" fill="#fff7d4"/>
+<rect x="11" y="12" width="42" height="40" rx="9" fill="url(#blue)" stroke="#fff4bf" stroke-width="3"/>
+<path d="M17 17h30" stroke="#adf3ff" stroke-width="2" stroke-linecap="round"/>
+<text x="32" y="43" text-anchor="middle" font-family="Georgia,serif" font-weight="bold" font-size="28" fill="#8b5615" stroke="#174e74" stroke-width="2.5" paint-order="stroke">100</text>
+<text x="32" y="41" text-anchor="middle" font-family="Georgia,serif" font-weight="bold" font-size="28" fill="url(#gold)">100</text>
+<path d="m6 45 6 4-2-7 6 6m42-3-6 4 2-7-6 6" fill="none" stroke="#00a17c" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M17 54h30" stroke="#b84628" stroke-width="6" stroke-linecap="round"/>
+<path d="M18 52h28" stroke="#ff9461" stroke-width="2" stroke-linecap="round"/>
+</svg>

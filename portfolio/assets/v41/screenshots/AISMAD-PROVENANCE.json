@@ -1,0 +1,169 @@
+{
+  "schema": "v41-aismad-authentic-frontend-screenshots-1",
+  "auditedAt": "2026-11-29",
+  "captureCount": 2,
+  "status": "captured-and-visually-inspected",
+  "productSummary": "Self-hosted conversations and project documents. Demonstration runs the real backend and frontend with a local model and fictional documents; no production access or absolute privacy claim.",
+  "productSource": {
+    "repository": "Wonderself/AISmad",
+    "commit": "781ea11c7debea526bfba0760ef09d130e00864d",
+    "visibleFrontendName": "Atelier",
+    "uiSourceUnmodified": true
+  },
+  "screenshots": [
+    {
+      "id": "aismad-document-context",
+      "src": "assets/v41/screenshots/aismad-document-context-preview.webp",
+      "width": 1440,
+      "height": 800,
+      "sha256": "2aa1dd3a10b61c215748c1d14273e33887535fbf784c55fec9544bfba1bb3084",
+      "fullSrc": "assets/v41/screenshots/aismad-document-context.webp",
+      "fullWidth": 1440,
+      "fullHeight": 800,
+      "fullSha256": "81762ed858c038f455a9329f0e9fa0a227762dba0f036e666c349f46244c01a6",
+      "bytes": 60726,
+      "fullBytes": 42404,
+      "originalEvidencePath": "research/v41/captures/aismad-document-context.png",
+      "originalSha256": "427227a68d00b066ba1e654ddda24cedfa9fb29a2f1e1035938ebc366bd7164b",
+      "type": "actual-screenshot",
+      "functionalRole": "conversation-with-document-sources",
+      "captureLanguage": "fr-en-native-mixed",
+      "caption": {
+        "fr": "Conversation et sources · démo locale",
+        "en": "Conversation and sources · local demo",
+        "he": "שיחה ומקורות · הדגמה מקומית"
+      },
+      "alt": {
+        "fr": "AISmad : une vraie réponse du modèle local sur le programme fictif de formation, avec les sources documentaires sélectionnées.",
+        "en": "AISmad: a real local-model answer about a fictional training programme, with selected document sources.",
+        "he": "AISmad: תשובה אמיתית של מודל מקומי על תוכנית הדרכה לדוגמה, עם מקורות המסמכים שנבחרו."
+      },
+      "source": {
+        "kind": "native-application-browser-test",
+        "repo": "Wonderself/AISmad",
+        "repository": "Wonderself/AISmad",
+        "commit": "781ea11c7debea526bfba0760ef09d130e00864d",
+        "branch": "main",
+        "date": "2026-11-29T15:28:28.974859+00:00",
+        "url": "https://github.com/Wonderself/AISmad/tree/781ea11c7debea526bfba0760ef09d130e00864d",
+        "sourceRoute": "/?lang=fr",
+        "route": "/?lang=fr",
+        "version": "781ea11c7debea526bfba0760ef09d130e00864d",
+        "dateKind": "actual-capture",
+        "status": "local-demonstration",
+        "language": "fr-en-native-mixed",
+        "evidence": "assets/v41/screenshots/AISMAD-PROVENANCE.json#aismad-document-context",
+        "pageErrors": [],
+        "originalPath": "research/v41/captures/aismad-document-context.png",
+        "originalSha256": "427227a68d00b066ba1e654ddda24cedfa9fb29a2f1e1035938ebc366bd7164b",
+        "originalBytes": 99222,
+        "runtimeOrigin": "http://127.0.0.1:8765",
+        "sourceIsFullPageScreenshot": false,
+        "originalDimensions": {
+          "width": 1440,
+          "height": 800
+        },
+        "crop": null,
+        "captureTool": "Native pytest/Playwright browser fixture; existing system Chromium 156.0.8078.79",
+        "captureOrigin": "Native application browser test extended from AISmad tests/conftest.py and tests/test_cycle42_launch_acceptance_ui.py; real FastAPI, SQLite, documents and local Ollama with no UI/API/model doubles. No portfolio QA.",
+        "captureScript": "research/v41/captures/aismad-native-capture-test.py",
+        "captureScriptSha256": "bda3c9426b44e91fe86ec57bc4d83df9a878ea807238a37dcb18587f63c05de6",
+        "parentScripts": [
+          "tests/conftest.py::browser",
+          "tests/conftest.py::fill_exact",
+          "tests/test_cycle42_launch_acceptance_ui.py::_login_ui",
+          "tests/test_cycle42_launch_acceptance_ui.py::_open_projects",
+          "tests/test_cycle42_launch_acceptance_ui.py::_ask_project_question"
+        ],
+        "access": "isolated-demo-account",
+        "stage": "Local real FastAPI backend and unmodified frontend with synthetic documents; no production availability claim. Native product displays Atelier.",
+        "sourceModified": false,
+        "uiOrApiMocks": false,
+        "AIResponseFabricated": false,
+        "verifiedAt": "2026-11-29"
+      },
+      "derivatives": {
+        "full": "WebP lossless, RGB pixels checked equal to original PNG",
+        "preview": "WebP quality 92, same intrinsic dimensions",
+        "crop": null
+      }
+    },
+    {
+      "id": "aismad-document-library",
+      "src": "assets/v41/screenshots/aismad-document-library-preview.webp",
+      "width": 760,
+      "height": 1080,
+      "sha256": "6917f18b3ceb35328d3f2e6d224f4d8a9e6bf90dabe1799c72d53bb88c7b0971",
+      "fullSrc": "assets/v41/screenshots/aismad-document-library.webp",
+      "fullWidth": 760,
+      "fullHeight": 1080,
+      "fullSha256": "0c7175a5cca5da239ce9928dfd02cb156a8609dd86655b9af799818699033241",
+      "bytes": 30612,
+      "fullBytes": 20022,
+      "originalEvidencePath": "research/v41/captures/aismad-document-library.png",
+      "originalSha256": "2c2ece1781aee7b3e36d171ba951b24bba854b9d0e399eff30596f0653affcdf",
+      "type": "actual-screenshot",
+      "functionalRole": "project-document-library",
+      "captureLanguage": "fr-en-native-mixed",
+      "caption": {
+        "fr": "Documents du projet · démo locale",
+        "en": "Project documents · local demo",
+        "he": "מסמכי הפרויקט · הדגמה מקומית"
+      },
+      "alt": {
+        "fr": "AISmad : bibliothèque du projet de démonstration avec trois documents fictifs importés et leurs commandes de téléchargement et de remplacement.",
+        "en": "AISmad: the demo project library with three imported fictional documents and download and replace controls.",
+        "he": "AISmad: ספריית פרויקט ההדגמה עם שלושה מסמכים לדוגמה ופעולות הורדה והחלפה."
+      },
+      "source": {
+        "kind": "native-application-browser-test",
+        "repo": "Wonderself/AISmad",
+        "repository": "Wonderself/AISmad",
+        "commit": "781ea11c7debea526bfba0760ef09d130e00864d",
+        "branch": "main",
+        "date": "2026-11-29T15:22:21.462702+00:00",
+        "url": "https://github.com/Wonderself/AISmad/tree/781ea11c7debea526bfba0760ef09d130e00864d",
+        "sourceRoute": "/?lang=fr",
+        "route": "/?lang=fr",
+        "version": "781ea11c7debea526bfba0760ef09d130e00864d",
+        "dateKind": "actual-capture",
+        "status": "local-demonstration",
+        "language": "fr-en-native-mixed",
+        "evidence": "assets/v41/screenshots/AISMAD-PROVENANCE.json#aismad-document-library",
+        "pageErrors": [],
+        "originalPath": "research/v41/captures/aismad-document-library.png",
+        "originalSha256": "2c2ece1781aee7b3e36d171ba951b24bba854b9d0e399eff30596f0653affcdf",
+        "originalBytes": 57642,
+        "runtimeOrigin": "http://127.0.0.1:8765",
+        "sourceIsFullPageScreenshot": false,
+        "originalDimensions": {
+          "width": 760,
+          "height": 1080
+        },
+        "crop": null,
+        "captureTool": "Native pytest/Playwright browser fixture; existing system Chromium 156.0.8078.79",
+        "captureOrigin": "Native application browser test extended from AISmad tests/conftest.py and tests/test_cycle42_launch_acceptance_ui.py; real FastAPI, SQLite, documents and local Ollama with no UI/API/model doubles. No portfolio QA.",
+        "captureScript": "research/v41/captures/aismad-native-capture-test.py",
+        "captureScriptSha256": "bda3c9426b44e91fe86ec57bc4d83df9a878ea807238a37dcb18587f63c05de6",
+        "parentScripts": [
+          "tests/conftest.py::browser",
+          "tests/conftest.py::fill_exact",
+          "tests/test_cycle42_launch_acceptance_ui.py::_login_ui",
+          "tests/test_cycle42_launch_acceptance_ui.py::_open_projects",
+          "tests/test_cycle42_launch_acceptance_ui.py::_ask_project_question"
+        ],
+        "access": "isolated-demo-account",
+        "stage": "Local real FastAPI backend and unmodified frontend with synthetic documents; no production availability claim. Native product displays Atelier.",
+        "sourceModified": false,
+        "uiOrApiMocks": false,
+        "AIResponseFabricated": false,
+        "verifiedAt": "2026-11-29"
+      },
+      "derivatives": {
+        "full": "WebP lossless, RGB pixels checked equal to original PNG",
+        "preview": "WebP quality 92, same intrinsic dimensions",
+        "crop": null
+      }
+    }
+  ]
+}

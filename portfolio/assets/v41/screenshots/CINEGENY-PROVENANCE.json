@@ -1,0 +1,117 @@
+{
+  "version": 41,
+  "verifiedAt": "2026-11-29",
+  "status": "visually-inspected-authentic-production-pair",
+  "scope": "Two distinct real public frontend pages: trailer discovery and Studio entry/starting-point selection. These views do not show an authenticated QCM, generation result, back office, open voting or completed purchase.",
+  "captureMethod": "Existing product-native qa.mjs screenshot loop adapted to these routes; installed system Chromium and Playwright, no new browser installed.",
+  "screenshots": [
+    {
+      "id": "cinegeny-catalogue",
+      "src": "assets/v41/screenshots/cinegeny-catalogue-20261129-preview.webp",
+      "width": 1280,
+      "height": 889,
+      "fullSrc": "assets/v41/screenshots/cinegeny-catalogue-20261129.webp",
+      "fullWidth": 1440,
+      "fullHeight": 1000,
+      "type": "actual-screenshot",
+      "functionalRole": "trailer-catalogue",
+      "caption": {
+        "fr": "Bandes-annonces · catalogue (29/11/2026)",
+        "en": "Trailers · catalogue (29 Nov 2026)",
+        "he": "קדימונים · קטלוג (29.11.2026)"
+      },
+      "alt": {
+        "fr": "CineGeny : catalogue des six bandes-annonces, noms des créateurs et commandes de découverte ; les votes sont verrouillés dans cette vue en anglais.",
+        "en": "CineGeny: six-trailer catalogue with creator names and discovery controls; voting is locked in this English-language view.",
+        "he": "CineGeny: קטלוג של שישה קדימונים עם שמות היוצרים ואפשרויות גילוי; ההצבעה נעולה בתצוגה זו באנגלית."
+      },
+      "source": {
+        "kind": "live-production-browser-capture",
+        "url": "https://cinegeny.com/bandes-annonces",
+        "route": "/bandes-annonces",
+        "status": "production",
+        "date": "2026-11-29T15:22:26.177Z",
+        "language": "en",
+        "browser": "System Chromium 156.0.8078.79 via existing Playwright",
+        "viewport": {
+          "width": 1440,
+          "height": 1000,
+          "deviceScaleFactor": 1
+        },
+        "version": "Live deployment observed on 2026-11-29; repository commit not inferred. Public webpack fingerprint: webpack-2639e365e6b79da6.js.",
+        "captureOrigin": "Native product QA screenshot loop adapted from Wonderself/cinegeny-site/scripts/qa.mjs, source blob d03b1d5d0e8202e909db5783608df3e3e3a42533. No portfolio browser QA.",
+        "session": "Anonymous; essential cookies selected using the real consent button. No credentials, account, personal data or fixture injection.",
+        "httpStatus": 200,
+        "pageTitle": "Festival trailers — CINEGENY",
+        "pageErrors": [],
+        "evidence": "assets/v41/screenshots/CINEGENY-PROVENANCE.json#cinegeny-catalogue",
+        "originalPath": "research/v41/cinegeny/raw/cinegeny-catalogue-20261129.png",
+        "originalDimensions": [
+          1440,
+          1000
+        ],
+        "originalSHA256": "185a8b4dce98b667278a7cc545f27e19c5850f316b8b331ed71d2219e89c0f65",
+        "crop": null,
+        "transform": "Full WebP lossless, RGB pixel-identical to native PNG. Preview reduced to width1280 using Lanczos and WebP quality90; no crop, overlay, reconstruction or color filter."
+      },
+      "sha256": "d3f0e1adaebfd0da768de0cb6b7edbe23508f5e9241ecd8e0ccc7e62b74ade79",
+      "fullSha256": "93bcf3e89fbe5b22b29ad62e33da4aeda8ffe9357029aa53a63549b246f4a62d",
+      "bytes": 126272,
+      "fullBytes": 501150
+    },
+    {
+      "id": "cinegeny-create",
+      "src": "assets/v41/screenshots/cinegeny-create-20261129-preview.webp",
+      "width": 1280,
+      "height": 978,
+      "fullSrc": "assets/v41/screenshots/cinegeny-create-20261129.webp",
+      "fullWidth": 1440,
+      "fullHeight": 1100,
+      "type": "actual-screenshot",
+      "functionalRole": "studio-entry-and-path-selection",
+      "caption": {
+        "fr": "Studio · choisir son parcours (29/11/2026)",
+        "en": "Studio · choose a starting point (29 Nov 2026)",
+        "he": "סטודיו · בחירת מסלול (29.11.2026)"
+      },
+      "alt": {
+        "fr": "CineGeny : entrée du studio avec les choix commencer une bande-annonce, utiliser une bande-annonce existante ou consulter l’option film complet à venir ; vue en anglais.",
+        "en": "CineGeny: Studio entry with choices to start a trailer, use an existing trailer, or review the forthcoming full-film option; English-language view.",
+        "he": "CineGeny: הכניסה לסטודיו מציגה התחלת קדימון, שימוש בקדימון קיים ואפשרות עתידית לסרט מלא; התצוגה באנגלית."
+      },
+      "source": {
+        "kind": "live-production-browser-capture",
+        "url": "https://cinegeny.com/create",
+        "route": "/create",
+        "status": "production",
+        "date": "2026-11-29T15:23:09.289Z",
+        "language": "en",
+        "browser": "System Chromium 156.0.8078.79 via existing Playwright",
+        "viewport": {
+          "width": 1440,
+          "height": 1100,
+          "deviceScaleFactor": 1
+        },
+        "version": "Live deployment observed on 2026-11-29; repository commit not inferred. Public webpack fingerprint: webpack-2639e365e6b79da6.js.",
+        "captureOrigin": "Native product QA screenshot loop adapted from Wonderself/cinegeny-site/scripts/qa.mjs, source blob d03b1d5d0e8202e909db5783608df3e3e3a42533. No portfolio browser QA.",
+        "session": "Anonymous; essential cookies selected using the real consent button. No credentials, account, personal data or fixture injection.",
+        "httpStatus": 200,
+        "pageTitle": "Creative studio — CineGeny — CINEGENY",
+        "pageErrors": [],
+        "evidence": "assets/v41/screenshots/CINEGENY-PROVENANCE.json#cinegeny-create",
+        "originalPath": "research/v41/cinegeny/raw/cinegeny-create-20261129.png",
+        "originalDimensions": [
+          1440,
+          1100
+        ],
+        "originalSHA256": "e93b7de1a99f43d52370a1c99edd6b5fc85512bdebb5ba94744f8201ae7d5982",
+        "crop": null,
+        "transform": "Full WebP lossless, RGB pixel-identical to native PNG. Preview reduced to width1280 using Lanczos and WebP quality90; no crop, overlay, reconstruction or color filter."
+      },
+      "sha256": "92b6a1e5abf01e2ce5ba0d57f1eb7d5e8a7148e0d4e8c042b7e767b8e9ce3f95",
+      "fullSha256": "791232be152763306ad52d501f59be66d8f86add223c9000bf95e21fd96f8c59",
+      "bytes": 72902,
+      "fullBytes": 176410
+    }
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "schema": "v49-8-mmax-capture-provenance-1",
+  "projectId": "mmax",
+  "status": "approved-by-root-visual-review",
+  "screenshots": [
+    {
+      "id": "mmax-discovery-20261130",
+      "projectId": "mmax",
+      "type": "actual-screenshot",
+      "isScreenshot": true,
+      "functionalRole": "product-discovery",
+      "src": "assets/v49-8/screenshots/mmax-discovery-20261130.png",
+      "width": 1440,
+      "height": 900,
+      "bytes": 411455,
+      "sha256": "c08da62da28096ac808f70762170ff1dacaaa02bcf93b192c94d6a1a47dc248b",
+      "fullSrc": "assets/v49-8/screenshots/mmax-discovery-20261130.png",
+      "fullWidth": 1440,
+      "fullHeight": 900,
+      "fullBytes": 411455,
+      "fullSha256": "c08da62da28096ac808f70762170ff1dacaaa02bcf93b192c94d6a1a47dc248b",
+      "caption": {
+        "en": "Discovery · local product demonstration (30 Nov 2026)",
+        "fr": "Découverte · démonstration locale du produit (30/11/2026)",
+        "he": "גילוי · הדגמה מקומית של המוצר (30.11.2026)"
+      },
+      "alt": {
+        "en": "MMAX discovery page in French: red and black brand, upcoming event cards, public exploration and free-account actions; genuine local product demonstration.",
+        "fr": "Accueil de découverte MMAX en français : marque rouge et noire, prochains événements, exploration publique et création de compte ; véritable démonstration locale du produit.",
+        "he": "דף הגילוי של MMAX בצרפתית: מיתוג אדום ושחור, אירועים קרובים, גלישה ציבורית ופעולות חשבון; הדגמה מקומית אמיתית של המוצר."
+      },
+      "source": {
+        "kind": "existing-repository-qa-browser-capture",
+        "repo": "Wonderself/mma",
+        "repositoryCommit": "30d4cc51df3ffaa41445e41fbcc2e43272ee062a",
+        "commitMeaning": "Commit containing the original PNG and QA reports, not an asserted runtime capture commit.",
+        "date": "2026-11-30",
+        "language": "fr",
+        "status": "local-demonstration",
+        "captureOrigin": "Existing upstream QA capture, retrieved through the GitHub connector. No browser or screenshot creation in this task.",
+        "sourcePath": "docs/qa/trust-discovery-2026-11-30/guest-visual/after/1440-fr-landing.png",
+        "gitBlob": "28c671960cf0ac8fe41312af43a8df01a8977eaa",
+        "url": "https://mmax.flash-ai.pro/",
+        "capturedAt": "2026-11-30T12:15:28.203Z",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "runtimeVersion": "Qualified local web export; entry-4c4798ec4d3f0141bcde27c0bfa59267.js",
+        "bundleSHA256": "bb7072f0feb3c09c55d60b3785cea3cc18105ebbad7be7d4d7e5401a48ede6e4",
+        "evidence": "docs/qa/trust-discovery-2026-11-30/guest-visual/after/report.json",
+        "transport": "Canonical origin with local real export and actual public API GET reads; no production writes.",
+        "limitations": "Genuine current product UI, not evidence that the local landing export is the deployed production build.",
+        "commit": "30d4cc51df3ffaa41445e41fbcc2e43272ee062a",
+        "version": "Qualified local web export; entry-4c4798ec4d3f0141bcde27c0bfa59267.js",
+        "repositoryFileUrl": "https://github.com/Wonderself/mma/blob/30d4cc51df3ffaa41445e41fbcc2e43272ee062a/docs/qa/trust-discovery-2026-11-30/guest-visual/after/1440-fr-landing.png",
+        "route": "/?lang=fr",
+        "browser": "Existing upstream browser QA; engine/version not retained in the selected report."
+      },
+      "processing": {
+        "transform": "None — exact original PNG bytes",
+        "crop": false,
+        "resized": false,
+        "contentEdited": false,
+        "generatedUI": false
+      }
+    },
+    {
+      "id": "mmax-fighter-demo-20261130",
+      "projectId": "mmax",
+      "type": "actual-screenshot",
+      "isScreenshot": true,
+      "functionalRole": "fighter-profile",
+      "src": "assets/v49-8/screenshots/mmax-fighter-demo-20261130.png",
+      "width": 1440,
+      "height": 900,
+      "bytes": 252019,
+      "sha256": "6f11f57d840abbb0a915ed9a053d40dda75b86ccf48042ad486bc0e000520b8f",
+      "fullSrc": "assets/v49-8/screenshots/mmax-fighter-demo-20261130.png",
+      "fullWidth": 1440,
+      "fullHeight": 900,
+      "fullBytes": 252019,
+      "fullSha256": "6f11f57d840abbb0a915ed9a053d40dda75b86ccf48042ad486bc0e000520b8f",
+      "caption": {
+        "en": "Fighter profile · local demonstration with sample data (30 Nov 2026)",
+        "fr": "Fiche combattant · démonstration locale avec données de test (30/11/2026)",
+        "he": "פרופיל לוחם · הדגמה מקומית עם נתוני בדיקה (30.11.2026)"
+      },
+      "alt": {
+        "en": "Actual MMAX interface in a local demonstration: Georges St-Pierre profile, credited ESPN portrait, follow action and tabs. Sporting figures are sample data.",
+        "fr": "Véritable interface MMAX en démonstration locale : fiche Georges St-Pierre, portrait ESPN crédité, suivi et onglets. Les chiffres sportifs sont des données de test.",
+        "he": "ממשק MMAX אמיתי בהדגמה מקומית: פרופיל ז׳ורז׳ סן־פייר, תמונת ESPN עם קרדיט, מעקב ולשוניות. הנתונים הספורטיביים הם נתוני בדיקה."
+      },
+      "source": {
+        "kind": "existing-repository-qa-browser-capture",
+        "repo": "Wonderself/mma",
+        "repositoryCommit": "30d4cc51df3ffaa41445e41fbcc2e43272ee062a",
+        "commitMeaning": "Commit containing the original PNG and QA reports, not an asserted runtime capture commit.",
+        "date": "2026-11-30",
+        "language": "fr",
+        "status": "local-demonstration",
+        "captureOrigin": "Existing upstream QA capture, retrieved through the GitHub connector. No browser or screenshot creation in this task.",
+        "sourcePath": "docs/qa/trust-discovery-2026-11-30/portrait-frame/1440-Georges-actual-after.png",
+        "gitBlob": "0d889d9c1ec14f0cad549ce164b7be36fbe4b988",
+        "url": "https://mmax.flash-ai.pro/",
+        "viewport": {
+          "width": 1440,
+          "height": 900,
+          "heightBasis": "Original PNG; retained case report explicitly specifies1440px width."
+        },
+        "runtimeBaseCommit": "d4b0567ad1b1ebb85fb4f78e80770b0a5b716c57",
+        "runtimeVersion": "Fresh compiled local export d4b-plus-portrait-contain; entry-fb333c8c86c1de0c04143b1dce052491.js",
+        "bundleSHA256": "439a11e8afcf810ad10f501fb76f7972af199e540ca6c84bdc1279d42da816e0",
+        "componentSourceSHA256": "172760ac41ca3e49561d23d2d7e10db0c77e455f1b8c17ad842d0dfe94d4d112",
+        "evidence": "docs/qa/trust-discovery-2026-11-30/portrait-frame/after-browser.json and README.md",
+        "transport": "Fully simulated backend/Auth; real original unchanged ESPN image bytes; actual compiled FighterAvatar with contain framing; no CSS override.",
+        "limitations": "Sporting totals and records are fixture data. Not a live profile or production-data proof; caption must retain demonstration status. No identity inferred from image. Exact local fixture UUID/URL is not retained in the source report; route is a source-code template, not an observed production URL.",
+        "commit": "30d4cc51df3ffaa41445e41fbcc2e43272ee062a",
+        "version": "Fresh compiled local export d4b-plus-portrait-contain; entry-fb333c8c86c1de0c04143b1dce052491.js",
+        "repositoryFileUrl": "https://github.com/Wonderself/mma/blob/30d4cc51df3ffaa41445e41fbcc2e43272ee062a/docs/qa/trust-discovery-2026-11-30/portrait-frame/1440-Georges-actual-after.png",
+        "route": "/fighter/[id]",
+        "routeIsTemplate": true,
+        "browser": "Existing upstream browser QA; engine/version not retained in the selected report."
+      },
+      "processing": {
+        "transform": "None — exact original PNG bytes",
+        "crop": false,
+        "resized": false,
+        "contentEdited": false,
+        "generatedUI": false
+      }
+    }
+  ],
+  "limitations": [
+    "Only original existing upstream PNGs, byte-for-byte. No fresh browser/capture or screenshot editing in the portfolio task.",
+    "MMAX records are explicitly local demonstrations; its fighter sporting data is simulated."
+  ]
+}

@@ -1,0 +1,225 @@
+{
+  "schema": "v49-8-digitup-capture-provenance-1",
+  "projectId": "regis",
+  "canonicalName": "DIGITUP",
+  "status": "pending-root-visual-review",
+  "retrievedDateUTC": "2026-11-30",
+  "sourceCommit": "9f68ae8d8b9908eda5e9da2d1647b91746389994",
+  "sourceWorkflowRun": 46316005430,
+  "sourceArtifact": {
+    "id": 15332445833,
+    "name": "regis-visual-audit",
+    "bytes": 14846512,
+    "sha256": "42deaf2d8600c9fa0fcd35695a7685768723ab51eb3bbd3312568b4cbf65b959",
+    "url": "https://github.com/Wonderself/Regis/actions/runs/46316005430",
+    "createdAt": "2026-11-29T22:17:02Z",
+    "expiresAt": "2026-12-06T22:17:00Z",
+    "digestVerifiedAgainstGitHub": true
+  },
+  "screenshots": [
+    {
+      "id": "digitup-us-20261130",
+      "projectId": "regis",
+      "canonicalName": "DIGITUP",
+      "type": "actual-screenshot",
+      "isScreenshot": true,
+      "functionalRole": "funding-search-us",
+      "src": "assets/v49-8/screenshots/digitup-us-20261130.png",
+      "width": 1440,
+      "height": 2638,
+      "bytes": 431095,
+      "sha256": "964f2d90e084d6728dff7d2a74bb477b7d49ff06e944f168a3e4831bdce9fbeb",
+      "fullSrc": "assets/v49-8/screenshots/digitup-us-20261130.png",
+      "fullWidth": 1440,
+      "fullHeight": 2638,
+      "fullBytes": 431095,
+      "fullSha256": "964f2d90e084d6728dff7d2a74bb477b7d49ff06e944f168a3e4831bdce9fbeb",
+      "caption": {
+        "en": "United States · funding search",
+        "fr": "États-Unis · recherche de financements",
+        "he": "ארצות הברית · חיפוש מימון"
+      },
+      "alt": {
+        "en": "Current DIGITUP interface in English: country selector, funding search, category filters and US opportunity cards linked to their original sources.",
+        "fr": "Interface actuelle DIGITUP en anglais : choix du pays, recherche de financements, filtres par catégorie et opportunités américaines avec liens vers les sources originales.",
+        "he": "ממשק DIGITUP הנוכחי באנגלית: בחירת מדינה, חיפוש מימון, סינון לפי סוג וכרטיסי הזדמנויות בארצות הברית עם קישורים למקורות המקוריים."
+      },
+      "source": {
+        "kind": "existing-github-actions-qa-browser-capture",
+        "repo": "Wonderself/Regis",
+        "repositoryCommit": "9f68ae8d8b9908eda5e9da2d1647b91746389994",
+        "commit": "9f68ae8d8b9908eda5e9da2d1647b91746389994",
+        "commitMeaning": "Exact workflow checkout and local production-build commit, matching current main and the separately observed live release identity.",
+        "date": "2026-11-29",
+        "retrievedDateUTC": "2026-11-30",
+        "capturedDuringUTC": {
+          "startedAt": "2026-11-29T22:15:59.837Z",
+          "completedAt": "2026-11-29T22:16:55.195Z"
+        },
+        "language": "en-US",
+        "status": "ci-isolated-local-production-build",
+        "captureOrigin": "Existing upstream GitHub Actions QA capture, retrieved through the connected GitHub artifact API. No browser or screenshot creation in this task.",
+        "sourcePath": "visual-audit/funding-us-1440.png",
+        "gitBlob": null,
+        "gitBlobMeaning": "PNG is stored in a GitHub Actions artifact, not a committed repository blob.",
+        "url": "https://regis.flash-ai.pro/funding/us",
+        "route": "/funding/us",
+        "captureBaseURL": "http://localhost:3500",
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "fullPage": true,
+        "runtimeVersion": "9f68ae8d8b9908eda5e9da2d1647b91746389994",
+        "version": "9f68ae8d8b9908eda5e9da2d1647b91746389994",
+        "browser": "Chromium through Playwright; exact browser version not recorded in the retained report.",
+        "workflowRunId": 46316005430,
+        "workflowRunURL": "https://github.com/Wonderself/Regis/actions/runs/46316005430",
+        "workflowConclusion": "success",
+        "artifactId": 15332445833,
+        "artifactArchivePath": "visual-audit/funding-us-1440.png",
+        "artifactArchiveSHA256": "42deaf2d8600c9fa0fcd35695a7685768723ab51eb3bbd3312568b4cbf65b959",
+        "captureScriptPath": "scripts/visual-audit.mjs",
+        "captureScriptGitBlob": "f3d77b52a76cc339a53b759c0f918cf724c62b02",
+        "captureScriptURL": "https://github.com/Wonderself/Regis/blob/9f68ae8d8b9908eda5e9da2d1647b91746389994/scripts/visual-audit.mjs",
+        "evidence": "visual-audit/report.json inside the same artifact",
+        "evidenceSHA256": "97802818398ca2fa75dc0305b6c4e7126e3982f3ba7cb5c668005b256a8e815d",
+        "reportedChecks": {
+          "status": 200,
+          "overflow": 0,
+          "heading": "Find financial support.",
+          "mainCount": 1,
+          "h1Count": 1,
+          "url": "/funding/us",
+          "language": "en-US",
+          "missingStylesheets": [],
+          "brokenImages": [],
+          "privateWorkspaceCount": 0,
+          "operatorKeyCount": 0,
+          "errors": []
+        },
+        "transport": "Isolated local production build; anonymous discovery; no sign-in, private workspace or real credentials; external integrations disabled.",
+        "limitations": "Actual current-source UI captured in CI, not a fresh live-origin browser screenshot. Exact individual capture timestamp not retained; report start/end bound the capture."
+      },
+      "processing": {
+        "transform": "None — exact original PNG bytes",
+        "crop": false,
+        "resized": false,
+        "contentEdited": false,
+        "generatedUI": false
+      }
+    },
+    {
+      "id": "digitup-fr-20261130",
+      "projectId": "regis",
+      "canonicalName": "DIGITUP",
+      "type": "actual-screenshot",
+      "isScreenshot": true,
+      "functionalRole": "funding-search-fr",
+      "src": "assets/v49-8/screenshots/digitup-fr-20261130.png",
+      "width": 1440,
+      "height": 2526,
+      "bytes": 380372,
+      "sha256": "07adaca30533933804b435e9f26f802383723b75bf4a94e9b781ca9516124b2b",
+      "fullSrc": "assets/v49-8/screenshots/digitup-fr-20261130.png",
+      "fullWidth": 1440,
+      "fullHeight": 2526,
+      "fullBytes": 380372,
+      "fullSha256": "07adaca30533933804b435e9f26f802383723b75bf4a94e9b781ca9516124b2b",
+      "caption": {
+        "en": "France · funding search in French",
+        "fr": "France · recherche de financements en français",
+        "he": "צרפת · חיפוש מימון בצרפתית"
+      },
+      "alt": {
+        "en": "Current DIGITUP interface in French: France selected, funding search, six funding categories and cards showing providers, eligibility disclosures and original-source links.",
+        "fr": "Interface actuelle DIGITUP en français : pays France sélectionné, recherche, six catégories de financements et fiches avec organismes, critères repliables et liens vers les sources.",
+        "he": "ממשק DIGITUP הנוכחי בצרפתית: צרפת נבחרת, חיפוש, שש קטגוריות מימון וכרטיסים עם הגופים המציעים, תנאי זכאות נפתחים וקישורים למקורות."
+      },
+      "source": {
+        "kind": "existing-github-actions-qa-browser-capture",
+        "repo": "Wonderself/Regis",
+        "repositoryCommit": "9f68ae8d8b9908eda5e9da2d1647b91746389994",
+        "commit": "9f68ae8d8b9908eda5e9da2d1647b91746389994",
+        "commitMeaning": "Exact workflow checkout and local production-build commit, matching current main and the separately observed live release identity.",
+        "date": "2026-11-29",
+        "retrievedDateUTC": "2026-11-30",
+        "capturedDuringUTC": {
+          "startedAt": "2026-11-29T22:15:59.837Z",
+          "completedAt": "2026-11-29T22:16:55.195Z"
+        },
+        "language": "fr-FR",
+        "status": "ci-isolated-local-production-build",
+        "captureOrigin": "Existing upstream GitHub Actions QA capture, retrieved through the connected GitHub artifact API. No browser or screenshot creation in this task.",
+        "sourcePath": "visual-audit/catalogue-fr-1440.png",
+        "gitBlob": null,
+        "gitBlobMeaning": "PNG is stored in a GitHub Actions artifact, not a committed repository blob.",
+        "url": "https://regis.flash-ai.pro/fr/aides",
+        "route": "/fr/aides",
+        "captureBaseURL": "http://localhost:3500",
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "fullPage": true,
+        "runtimeVersion": "9f68ae8d8b9908eda5e9da2d1647b91746389994",
+        "version": "9f68ae8d8b9908eda5e9da2d1647b91746389994",
+        "browser": "Chromium through Playwright; exact browser version not recorded in the retained report.",
+        "workflowRunId": 46316005430,
+        "workflowRunURL": "https://github.com/Wonderself/Regis/actions/runs/46316005430",
+        "workflowConclusion": "success",
+        "artifactId": 15332445833,
+        "artifactArchivePath": "visual-audit/catalogue-fr-1440.png",
+        "artifactArchiveSHA256": "42deaf2d8600c9fa0fcd35695a7685768723ab51eb3bbd3312568b4cbf65b959",
+        "captureScriptPath": "scripts/visual-audit.mjs",
+        "captureScriptGitBlob": "f3d77b52a76cc339a53b759c0f918cf724c62b02",
+        "captureScriptURL": "https://github.com/Wonderself/Regis/blob/9f68ae8d8b9908eda5e9da2d1647b91746389994/scripts/visual-audit.mjs",
+        "evidence": "visual-audit/report.json inside the same artifact",
+        "evidenceSHA256": "97802818398ca2fa75dc0305b6c4e7126e3982f3ba7cb5c668005b256a8e815d",
+        "reportedChecks": {
+          "status": 200,
+          "overflow": 0,
+          "heading": "Trouvez un financement.",
+          "mainCount": 1,
+          "h1Count": 1,
+          "url": "/fr/aides",
+          "language": "fr-FR",
+          "missingStylesheets": [],
+          "brokenImages": [],
+          "privateWorkspaceCount": 0,
+          "operatorKeyCount": 0,
+          "errors": []
+        },
+        "transport": "Isolated local production build; anonymous discovery; no sign-in, private workspace or real credentials; external integrations disabled.",
+        "limitations": "Actual current-source UI captured in CI, not a fresh live-origin browser screenshot. Exact individual capture timestamp not retained; report start/end bound the capture."
+      },
+      "processing": {
+        "transform": "None — exact original PNG bytes",
+        "crop": false,
+        "resized": false,
+        "contentEdited": false,
+        "generatedUI": false
+      }
+    }
+  ],
+  "sourceReport": {
+    "archivePath": "visual-audit/report.json",
+    "sha256": "97802818398ca2fa75dc0305b6c4e7126e3982f3ba7cb5c668005b256a8e815d",
+    "startedAt": "2026-11-29T22:15:59.837Z",
+    "completedAt": "2026-11-29T22:16:55.195Z",
+    "summary": {
+      "views": 60,
+      "screenshots": 60,
+      "failedViews": 0,
+      "errors": 0,
+      "cancelledPrefetches": 123,
+      "fatalError": null
+    }
+  },
+  "limitations": [
+    "Existing upstream GitHub Actions captures of an isolated local production build; not screenshots taken directly on the live origin.",
+    "The run uses exactly the current main commit. Anonymous live /api/release was separately observed to return this same commit on 2026-11-30; this proves deployed source identity, not identical environment or data at capture time.",
+    "PNG bytes are unchanged. The 20261130 filename suffix records retrieval date; actual capture window is 2026-11-29T22:15:59.837Z–2026-11-29T22:16:55.195Z.",
+    "Old Regis screenshots and their original metadata are untouched."
+  ]
+}

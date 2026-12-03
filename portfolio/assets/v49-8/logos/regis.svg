@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+  <title>DIGITUP</title>
+  <rect width="48" height="48" rx="10" fill="#f8f9f4"/>
+  <path fill="#19221d" fill-rule="evenodd" d="M7 5h14.5C33.6 5 42 12.6 42 24S33.6 43 21.5 43H7V5Zm6 20h6v10h8V25h6L23 13 13 25Z"/>
+</svg>

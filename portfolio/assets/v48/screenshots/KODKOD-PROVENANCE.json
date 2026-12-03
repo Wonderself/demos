@@ -1,0 +1,128 @@
+{
+  "schema": "kodkod-v13-native-sites-deployment-screenshot-1",
+  "reviewedAt": "2026-11-29",
+  "status": "native-deployment-capture-visually-reviewed",
+  "captureCount": 2,
+  "productSource": {
+    "projectId": "appgprj_6b0c418bacb4819184892e0d19b5de45",
+    "version": "Kodkod V13",
+    "commit": "fea720323afae8acae1996f8fd4e656758515b00",
+    "url": "https://tete-au-volant.smadja99.chatgpt.site/",
+    "access": "Public access confirmed by Sites, then anonymous HTTP200 on 29 Nov 2026."
+  },
+  "screenshots": [
+    {
+      "id": "kodkod-home",
+      "src": "assets/v48/screenshots/kodkod-home-preview.webp",
+      "width": 600,
+      "height": 375,
+      "fullSrc": "assets/v48/screenshots/kodkod-home.jpg",
+      "fullWidth": 1200,
+      "fullHeight": 750,
+      "type": "actual-screenshot",
+      "functionalRole": "driving-theory-game-home-and-personal-garage",
+      "caption": {
+        "fr": "Accueil du jeu · interface en français",
+        "en": "Game home · French interface",
+        "he": "מסך הבית של המשחק · ממשק בצרפתית"
+      },
+      "alt": {
+        "fr": "Écran d’accueil de Kodkod : New York de nuit, avatar illustré, voiture turquoise et bouton pour lancer une série de questions.",
+        "en": "Kodkod home screen: New York at night, illustrated avatar, turquoise car and a button to start a set of questions.",
+        "he": "מסך הבית של Kodkod: ניו יורק בלילה, דמות מאוירת, מכונית טורקיז וכפתור להתחלת סדרת שאלות."
+      },
+      "source": {
+        "kind": "sites-production-deployment-capture",
+        "url": "https://tete-au-volant.smadja99.chatgpt.site/",
+        "route": "/",
+        "status": "production",
+        "date": "2026-11-29T21:02:29.355763+00:00",
+        "dateKind": "Deployment completion timestamp; exact screenshot capture time not exposed by Sites.",
+        "commit": "fea720323afae8acae1996f8fd4e656758515b00",
+        "version": "Kodkod V13",
+        "language": "fr",
+        "viewport": {
+          "width": 1200,
+          "height": 750
+        },
+        "evidence": "assets/v48/screenshots/KODKOD-PROVENANCE.json#kodkod-home",
+        "captureOrigin": "Native Sites deployment screenshot returned by the completed V13 publication.",
+        "captureAsset": "sediment://file_000000003c888212b4dcd68f674ee15f",
+        "session": "Session details are not exposed by Sites. Image visually reviewed: illustrated default face; no player photo, personal identity or account details visible.",
+        "originalDimensions": [
+          1200,
+          750
+        ],
+        "originalSHA256": "d9a0384a07a23c8e111b74db00ccbcada77ea43f5928204abddb93d05490690f",
+        "transform": "Full JPEG copied byte for byte. Preview resized to600×375 and encoded as WebP quality60 from the same JPEG; no crop, overlay or editorial content change."
+      },
+      "sha256": "2b149e9a6a422ef36f1dc93e6873e4d8de6a2381708ec316b2753e4bac6d096a",
+      "fullSha256": "d9a0384a07a23c8e111b74db00ccbcada77ea43f5928204abddb93d05490690f",
+      "bytes": 19004,
+      "fullBytes": 123260
+    },
+    {
+      "id": "kodkod-home-he-v12",
+      "src": "assets/v48/screenshots/kodkod-home-he-v12.jpg",
+      "width": 1200,
+      "height": 750,
+      "fullSrc": "assets/v48/screenshots/kodkod-home-he-v12.jpg",
+      "fullWidth": 1200,
+      "fullHeight": 750,
+      "type": "actual-screenshot",
+      "functionalRole": "driving-theory-game-hebrew-rtl-localization-archive",
+      "caption": {
+        "fr": "Accueil en hébreu · Tel Aviv (archive)",
+        "en": "Hebrew home · Tel Aviv (archive)",
+        "he": "מסך הבית בעברית · תל אביב (ארכיון)"
+      },
+      "alt": {
+        "fr": "Accueil d’une version antérieure de Kodkod : interface en hébreu de droite à gauche, décor de Tel Aviv, avatar illustré et voiture turquoise.",
+        "en": "An earlier Kodkod home screen: right-to-left Hebrew interface, Tel Aviv setting, illustrated avatar and turquoise car.",
+        "he": "מסך הבית של גרסה קודמת של Kodkod: ממשק בעברית מימין לשמאל, נוף תל אביב, דמות מאוירת ומכונית בצבע טורקיז."
+      },
+      "source": {
+        "kind": "sites-production-deployment-capture",
+        "url": "https://tete-au-volant.smadja99.chatgpt.site/",
+        "route": "/",
+        "status": "historical-production",
+        "date": "2026-11-29",
+        "dateKind": "Native screenshot retrieved and visually reviewed on this date; exact capture time not exposed by Sites.",
+        "commit": "8a06498f1e102f2147df37e86cb353f24215d19c",
+        "version": "Kodkod V12",
+        "language": "he",
+        "viewport": {
+          "width": 1200,
+          "height": 750
+        },
+        "evidence": "assets/v48/screenshots/KODKOD-PROVENANCE.json#kodkod-home-he-v12",
+        "captureOrigin": "Native Sites V12 deployment screenshot; authentic previous Hebrew home, not a question-screen capture.",
+        "captureAsset": "sediment://file_00000000a02081f8883f22f6929a8f70",
+        "session": "Session details not exposed by Sites. Visually reviewed: illustrated default avatar, zero balance, no player photo or identifying details.",
+        "originalDimensions": [
+          1200,
+          750
+        ],
+        "originalSHA256": "9c1b2e8ca01a870e2fe6d0c0179cf695acc5dc3472ab891c8e601da2f3274a29",
+        "transform": "Original JPEG copied byte for byte and used for both inline and enlarged views; no crop, retouch, overlay or reconstruction."
+      },
+      "sha256": "9c1b2e8ca01a870e2fe6d0c0179cf695acc5dc3472ab891c8e601da2f3274a29",
+      "fullSha256": "9c1b2e8ca01a870e2fe6d0c0179cf695acc5dc3472ab891c8e601da2f3274a29",
+      "bytes": 113019,
+      "fullBytes": 113019
+    }
+  ],
+  "limitations": [
+    "The French home is from V13; the Hebrew home is an authentic V12 historical capture and is labeled as archive. Neither second gameplay nor questions view is claimed.",
+    "No manual browser, sound audibility or installation check is inferred from the Sites screenshots."
+  ],
+  "additionalSources": [
+    {
+      "projectId": "appgprj_6b0c418bacb4819184892e0d19b5de45",
+      "version": "Kodkod V12",
+      "commit": "8a06498f1e102f2147df37e86cb353f24215d19c",
+      "language": "he",
+      "captureAsset": "sediment://file_00000000a02081f8883f22f6929a8f70"
+    }
+  ]
+}

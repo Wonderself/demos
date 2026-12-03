@@ -1,0 +1,156 @@
+{
+  "schema": "v41-apptiv-native-local-demo-screenshots-1",
+  "auditedAt": "2026-11-29",
+  "captureCount": 2,
+  "status": "captured-and-visually-reviewed",
+  "productSource": {
+    "repository": "Wonderself/Apptiv",
+    "commit": "8bca458e01e8193e8a6ce976e7a67b1041d64b54",
+    "frontendModified": false,
+    "backendModified": false,
+    "visibleFunctions": [
+      "Opportunity comparison, scoring and tracking",
+      "Role-specific CV variants and document attachment management"
+    ]
+  },
+  "browserCheck": {
+    "browser": "Chromium 156.0.8078.79",
+    "pageErrors": [],
+    "externalRequests": [],
+    "mocksUsed": false
+  },
+  "screenshots": [
+    {
+      "id": "apptiv-opportunities",
+      "src": "assets/v41/screenshots/apptiv-opportunities-preview.webp",
+      "width": 1280,
+      "height": 800,
+      "sha256": "d56fcf0aa2ba33c79437a96d7a4929e731272f102d995f9b23f47e91c1e52a71",
+      "bytes": 51798,
+      "fullSrc": "assets/v41/screenshots/apptiv-opportunities.webp",
+      "fullWidth": 1440,
+      "fullHeight": 900,
+      "fullSha256": "cbb013a1ac7a5d203c09c68d1c73c9232d8af84ac8ee63893bcd7fb513ea9125",
+      "fullBytes": 52202,
+      "type": "actual-screenshot",
+      "functionalRole": "opportunity-comparison-and-tracking",
+      "captureLanguage": "fr",
+      "caption": {
+        "fr": "Comparer et suivre les opportunités — démo",
+        "en": "Compare and track opportunities — demo",
+        "he": "השוואה ומעקב אחר הזדמנויות — הדגמה"
+      },
+      "alt": {
+        "fr": "Apptiv : tableau d’opportunités fictives avec poste, CV conseillé, score et statut de suivi",
+        "en": "Apptiv demo opportunity table with roles, recommended CVs, scores and tracking status",
+        "he": "טבלת הזדמנויות לדוגמה ב־Apptiv עם תפקידים, קורות חיים מוצעים, ניקוד וסטטוס מעקב"
+      },
+      "source": {
+        "kind": "native-application-browser-test",
+        "repository": "Wonderself/Apptiv",
+        "branch": "main",
+        "commit": "8bca458e01e8193e8a6ce976e7a67b1041d64b54",
+        "url": "https://github.com/Wonderself/Apptiv/tree/8bca458e01e8193e8a6ce976e7a67b1041d64b54",
+        "route": "/workspace?lang=fr",
+        "sourceRoute": "/workspace?lang=fr",
+        "language": "fr",
+        "version": "8bca458e01e8193e8a6ce976e7a67b1041d64b54",
+        "evidence": "assets/v41/screenshots/APPTIV-PROVENANCE.json#apptiv-opportunities",
+        "captureOrigin": "Native application test derived from APPTIV scripts/browser-live-jobs-synthetic.mjs at bc8ae65; actual complete frontend with no route interception or mocks.",
+        "pageErrors": [],
+        "sourceNavigation": "Opportunités",
+        "date": "2026-11-29T15:24:58.171Z",
+        "dateKind": "actual-capture",
+        "status": "local-demonstration",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "originalDimensions": {
+          "width": 1440,
+          "height": 900
+        },
+        "originalPath": "research/v41/captures/apptiv/apptiv-opportunities-original.png",
+        "originalBytes": 117270,
+        "originalSha256": "04a464b38f2fbdab03517b053d5049f71a68bf49d0bfbba3a0df48372d3e0834",
+        "crop": null,
+        "fullConversion": "Lossless WebP, decoded RGB pixels identical to complete original PNG; no crop, reconstruction or UI changes.",
+        "previewConversion": "1280 × 800 WebP quality 92, proportional resize of entire image.",
+        "transform": "Full WebP lossless and pixel-identical to complete PNG; preview proportionally resized to 1280 × 800, quality 92. No crop or UI changes.",
+        "captureDriver": "research/v41/captures/APPTIV-CAPTURE.mjs",
+        "driverParent": "Wonderself/Apptiv@bc8ae65:scripts/browser-live-jobs-synthetic.mjs",
+        "browser": "Chromium 156.0.8078.79",
+        "access": "Disposable fictional local account; complete native Vite/Vinext + Worker + D1 frontend and backend; all navigation through real UI; no API interception or response mocks.",
+        "data": "Three opportunities adapted from existing career-seed.ts fixtures, three CV profiles and one wholly synthetic TXT attachment. No real applicant data, employers contacted or applications submitted.",
+        "verifiedAt": "2026-11-29",
+        "visualReview": "Both complete original PNGs inspected by capture agent with view_image; roles, table columns, native CV usage guidance and attachment controls legible; no loading state or private data. Sidebar transition completed before capture."
+      }
+    },
+    {
+      "id": "apptiv-cv",
+      "src": "assets/v41/screenshots/apptiv-cv-preview.webp",
+      "width": 1280,
+      "height": 800,
+      "sha256": "e3b8086282fca5bb88ac68ec9da4ee934e87e29a36ac234489ec7a337c5029df",
+      "bytes": 79752,
+      "fullSrc": "assets/v41/screenshots/apptiv-cv.webp",
+      "fullWidth": 1440,
+      "fullHeight": 900,
+      "fullSha256": "4bf24ea7bfc3e72ec01d5b48cd041e9b001bc519e89d461e45aa054de2ae45bd",
+      "fullBytes": 70416,
+      "type": "actual-screenshot",
+      "functionalRole": "cv-variants-and-document-management",
+      "captureLanguage": "fr",
+      "caption": {
+        "fr": "Préparer ses variantes de CV — démo",
+        "en": "Prepare role-specific CV variants — demo",
+        "he": "הכנת גרסאות קורות חיים לפי תפקיד — הדגמה"
+      },
+      "alt": {
+        "fr": "Apptiv : trois variantes de CV par type de poste, conseils d’usage et fichier de démonstration joint",
+        "en": "Apptiv with three CV variants by role, usage guidance and an attached fictional demonstration file",
+        "he": "שלוש גרסאות קורות חיים ב־Apptiv לפי תפקיד, המלצות שימוש וקובץ הדגמה מצורף"
+      },
+      "source": {
+        "kind": "native-application-browser-test",
+        "repository": "Wonderself/Apptiv",
+        "branch": "main",
+        "commit": "8bca458e01e8193e8a6ce976e7a67b1041d64b54",
+        "url": "https://github.com/Wonderself/Apptiv/tree/8bca458e01e8193e8a6ce976e7a67b1041d64b54",
+        "route": "/workspace?lang=fr",
+        "sourceRoute": "/workspace?lang=fr",
+        "language": "fr",
+        "version": "8bca458e01e8193e8a6ce976e7a67b1041d64b54",
+        "evidence": "assets/v41/screenshots/APPTIV-PROVENANCE.json#apptiv-cv",
+        "captureOrigin": "Native application test derived from APPTIV scripts/browser-live-jobs-synthetic.mjs at bc8ae65; actual complete frontend with no route interception or mocks.",
+        "pageErrors": [],
+        "sourceNavigation": "CV Vault",
+        "date": "2026-11-29T15:24:58.434Z",
+        "dateKind": "actual-capture",
+        "status": "local-demonstration",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "originalDimensions": {
+          "width": 1440,
+          "height": 900
+        },
+        "originalPath": "research/v41/captures/apptiv/apptiv-cv-original.png",
+        "originalBytes": 148152,
+        "originalSha256": "c696495abe96e2071b4c9cae37fe45ce2a83ec1f42b036975ae60596c44906cd",
+        "crop": null,
+        "fullConversion": "Lossless WebP, decoded RGB pixels identical to complete original PNG; no crop, reconstruction or UI changes.",
+        "previewConversion": "1280 × 800 WebP quality 92, proportional resize of entire image.",
+        "transform": "Full WebP lossless and pixel-identical to complete PNG; preview proportionally resized to 1280 × 800, quality 92. No crop or UI changes.",
+        "captureDriver": "research/v41/captures/APPTIV-CAPTURE.mjs",
+        "driverParent": "Wonderself/Apptiv@bc8ae65:scripts/browser-live-jobs-synthetic.mjs",
+        "browser": "Chromium 156.0.8078.79",
+        "access": "Disposable fictional local account; complete native Vite/Vinext + Worker + D1 frontend and backend; all navigation through real UI; no API interception or response mocks.",
+        "data": "Three opportunities adapted from existing career-seed.ts fixtures, three CV profiles and one wholly synthetic TXT attachment. No real applicant data, employers contacted or applications submitted.",
+        "verifiedAt": "2026-11-29",
+        "visualReview": "Both complete original PNGs inspected by capture agent with view_image; roles, table columns, native CV usage guidance and attachment controls legible; no loading state or private data. Sidebar transition completed before capture."
+      }
+    }
+  ]
+}

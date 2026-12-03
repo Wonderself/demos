@@ -1,0 +1,346 @@
+{
+  "schemaVersion": 1,
+  "reviewedAt": "2026-11-30",
+  "scope": "Verified native URL language contracts. Where a project uses its own selector or lacks a requested language, the portfolio preserves its canonical entry and discloses the limitation.",
+  "projects": [
+    {
+      "id": "cinegeny",
+      "hrefByLanguage": {
+        "en": "https://cinegeny.com",
+        "fr": "https://cinegeny.com",
+        "he": "https://cinegeny.com"
+      },
+      "noteByLanguage": {
+        "en": "Language selected on the CineGeny site",
+        "fr": "Langue à choisir sur le site CineGeny",
+        "he": "בחירת השפה באתר CineGeny"
+      },
+      "mechanism": "Native selector calls setLocaleAction; server writes cookie locale. request.ts reads that cookie only and otherwise defaults to en. No language-specific pathname or query parameter is implemented in the inspected main/candidate code.",
+      "sourceCommit": "e47114751fe43e9fdcbc4c2ffe7a30bccbd60ef8",
+      "sourceEvidence": [
+        {
+          "path": "cinegeny/src/i18n/request.ts",
+          "blob": "3acc8ac92561b496615152d00a36c99d06b7e3d0"
+        },
+        {
+          "path": "cinegeny/src/i18n/config.ts",
+          "blob": "569a65841e0e0c6718ea784b7329d3b882db2808"
+        },
+        {
+          "path": "cinegeny/src/app/actions/locale.ts",
+          "blob": "0f9e875e19d9356dfd89841da7330c4a5eb2e061"
+        },
+        {
+          "path": "cinegeny/src/components/layout/locale-switcher.tsx",
+          "blob": "45757118045bb5622fcc603974b4c103011bee04"
+        }
+      ],
+      "matchingLocaleGuaranteed": {
+        "en": false,
+        "fr": false,
+        "he": false
+      }
+    },
+    {
+      "id": "aismad",
+      "hrefByLanguage": {
+        "en": "https://cg0k44wckw8gokwos4c0s4ko.188.245.182.200.sslip.io/?lang=en",
+        "fr": "https://cg0k44wckw8gokwos4c0s4ko.188.245.182.200.sslip.io/?lang=fr",
+        "he": "https://cg0k44wckw8gokwos4c0s4ko.188.245.182.200.sslip.io/?lang=en"
+      },
+      "noteByLanguage": {
+        "en": "",
+        "fr": "",
+        "he": "ממשק באנגלית"
+      },
+      "mechanism": "Current frontend explicitly recognises query lang=en/fr, before cookie lang and localStorage atelier_lang. setLang writes FR query and removes it for EN; explicit ?lang=en is nevertheless supported and deterministic.",
+      "sourceEvidence": [
+        "https://github.com/Wonderself/AISmad/blob/781ea11c7debea526bfba0760ef09d130e00864d/static/app.js#L139",
+        "https://github.com/Wonderself/AISmad/blob/781ea11c7debea526bfba0760ef09d130e00864d/static/app.js#L171",
+        "https://github.com/Wonderself/AISmad/blob/781ea11c7debea526bfba0760ef09d130e00864d/services/i18n.py#L395"
+      ],
+      "matchingLocaleGuaranteed": {
+        "en": true,
+        "fr": true,
+        "he": false
+      },
+      "sourceCommit": "781ea11c7debea526bfba0760ef09d130e00864d"
+    },
+    {
+      "id": "regis",
+      "hrefByLanguage": {
+        "en": "https://regis.flash-ai.pro/",
+        "fr": "https://regis.flash-ai.pro/fr",
+        "he": "https://regis.flash-ai.pro/"
+      },
+      "noteByLanguage": {
+        "en": "",
+        "fr": "",
+        "he": "ממשק באנגלית"
+      },
+      "mechanism": "English canonical paths have no prefix. French document paths use /fr. The public home redirects to its product-defined default market.",
+      "sourceCommit": "9f68ae8d8b9908eda5e9da2d1647b91746389994",
+      "sourceEvidence": [
+        {
+          "path": "src/lib/regis/i18n.ts",
+          "facts": "SUPPORTED_LOCALES=['en','fr']; English default; documentLocaleForPathname and localizedRegisPath implement /fr and preserve query/hash."
+        },
+        {
+          "path": "src/proxy.ts",
+          "facts": "Reads the document locale from the path, sets locale headers and rewrites French paths to their shared route."
+        },
+        {
+          "path": "src/app/page.tsx",
+          "facts": "Anonymous visitors redirect to /funding/fr for French and /funding/us otherwise."
+        },
+        {
+          "path": "src/lib/digitup/market.ts",
+          "facts": "Funding locale is tied to each country's declared languages. Canada supports en-CA/fr-CA; France only fr-FR. marketPath only appends a secondary supported language."
+        },
+        {
+          "path": "src/app/funding/[country]/[[...language]]/page.tsx",
+          "facts": "Invalid country/language combinations call notFound; canonical primary language redirects remove redundant suffixes."
+        },
+        {
+          "path": "src/components/regis/language-switcher.tsx",
+          "facts": "Real EN/FR switcher preserves path, query and hash."
+        }
+      ],
+      "matchingLocaleGuaranteed": {
+        "en": true,
+        "fr": true,
+        "he": false
+      }
+    },
+    {
+      "id": "apptiv",
+      "hrefByLanguage": {
+        "en": "https://apptiv.flash-ai.pro/?lang=en",
+        "fr": "https://apptiv.flash-ai.pro/?lang=fr",
+        "he": "https://apptiv.flash-ai.pro/?lang=en"
+      },
+      "noteByLanguage": {
+        "en": "",
+        "fr": "",
+        "he": "ממשק באנגלית"
+      },
+      "mechanism": "Verified lang=en/fr query parameter on the public landing.",
+      "sourceCommit": "5992801d9363fc1ab61c946f1f91e46beb8f2c34",
+      "sourceEvidence": [
+        {
+          "path": "app/page.tsx",
+          "line": 62,
+          "facts": "lang=fr selects FrenchLanding; other values use English. French landing links retain lang=fr for the workspace."
+        },
+        {
+          "path": "lib/career-types.ts",
+          "line": 1,
+          "facts": "Language is the union 'fr'|'en'."
+        },
+        {
+          "path": "app/workspace/page.tsx",
+          "line": 38,
+          "facts": "Reads the supported lang query for login/onboarding."
+        },
+        {
+          "path": "components/career/career-app.tsx",
+          "line": 257,
+          "facts": "Initial UI language comes from initialUser.language."
+        }
+      ],
+      "matchingLocaleGuaranteed": {
+        "en": true,
+        "fr": true,
+        "he": false
+      }
+    },
+    {
+      "id": "mmax",
+      "hrefByLanguage": {
+        "en": "https://mmax.flash-ai.pro/?lang=en",
+        "fr": "https://mmax.flash-ai.pro/?lang=fr",
+        "he": "https://mmax.flash-ai.pro/?lang=en"
+      },
+      "noteByLanguage": {
+        "en": "",
+        "fr": "",
+        "he": "ממשק באנגלית"
+      },
+      "mechanism": "Verified lang=en/fr query is explicitly prioritized over persisted preferences and profile language.",
+      "sourceCommit": "40d9679a9eda7bdae022fd02e077283c7f6453f4",
+      "sourceEvidence": [
+        {
+          "path": "i18n/languagePreference.ts",
+          "line": 8,
+          "facts": "Exact supported languages en/fr/pt/es; stable English fallback; URL preference wins."
+        },
+        {
+          "path": "i18n/index.ts",
+          "line": 44,
+          "facts": "Reads URLSearchParams(...).get('lang')."
+        },
+        {
+          "path": "features/i18n/LanguageHydrator.tsx",
+          "line": 50,
+          "facts": "Preserves explicit URL language through SPA navigation/reload without mutating the profile."
+        },
+        {
+          "path": "app/+html.tsx",
+          "line": 44,
+          "facts": "Pre-paint bootstrap reads the supported locale parameter."
+        }
+      ],
+      "matchingLocaleGuaranteed": {
+        "en": true,
+        "fr": true,
+        "he": false
+      }
+    },
+    {
+      "id": "kodkod",
+      "hrefByLanguage": {
+        "en": "https://kodkod.smadja99.chatgpt.site/",
+        "fr": "https://kodkod.smadja99.chatgpt.site/",
+        "he": "https://kodkod.smadja99.chatgpt.site/"
+      },
+      "noteByLanguage": {
+        "en": "Language follows your question bank",
+        "fr": "La langue suit votre banque de questions",
+        "he": "השפה נקבעת לפי מאגר השאלות"
+      },
+      "mechanism": "No URL locale/bank contract found. Interface language is derived from the persisted profile.bank suffix and changed by selectBank.",
+      "sourceCommit": "fea720323afae8acae1996f8fd4e656758515b00",
+      "sourceEvidence": [
+        {
+          "path": "dist/client.mjs",
+          "line": 43,
+          "facts": "Reads saved profile from localStorage; no entry URLSearchParams/location.search handler found."
+        },
+        {
+          "path": "dist/client.mjs",
+          "line": 73,
+          "facts": "refresh() calls setLanguage from profile.bank ending in -he or -en, otherwise fr."
+        },
+        {
+          "path": "dist/client.mjs",
+          "line": 167,
+          "facts": "selectBank changes profile.bank, saves the profile, refreshes and loads the chosen question bank."
+        },
+        {
+          "path": "dist/core.mjs",
+          "line": 49,
+          "facts": "createProfile defaults a new profile to bank IL-he."
+        },
+        {
+          "path": "dist/i18n.mjs",
+          "line": 563,
+          "facts": "setLanguage supports fr/en/he and changes html lang/dir."
+        },
+        {
+          "path": "dist/data/catalog.json",
+          "facts": "IL-he/IL-fr/IL-en are three real language versions of the Israeli question bank. Other countries have their own supported banks and languages."
+        }
+      ],
+      "matchingLocaleGuaranteed": {
+        "en": false,
+        "fr": false,
+        "he": false
+      }
+    },
+    {
+      "id": "trapeze",
+      "hrefByLanguage": {
+        "en": "https://wonderself.github.io/trapeze/",
+        "fr": "https://wonderself.github.io/trapeze/",
+        "he": "https://wonderself.github.io/trapeze/"
+      },
+      "noteByLanguage": {
+        "en": "",
+        "fr": "Interface en anglais",
+        "he": "ממשק באנגלית"
+      },
+      "mechanism": "Single English UI at the canonical URL; no locale parameter/router found.",
+      "sourceCommit": "4bd30bcda9dbc13ad8feeb3a763f4347b628db0f",
+      "sourceEvidence": [
+        {
+          "path": "game3d/index.html",
+          "line": 2,
+          "facts": "html lang=en, title and controls in English."
+        },
+        {
+          "path": "game3d/src/menu-state.js",
+          "facts": "Settings cover sound/effects/automatic opening, without a language preference."
+        },
+        {
+          "path": "game3d/src/menu-shell.js",
+          "facts": "English menu strings and no locale routing."
+        },
+        {
+          "path": "game3d/src/main.js",
+          "facts": "English UI strings and no locale query reader."
+        },
+        {
+          "path": "game3d/src/show-ui.js",
+          "facts": "English show UI and no language router."
+        }
+      ],
+      "matchingLocaleGuaranteed": {
+        "en": true,
+        "fr": false,
+        "he": false
+      }
+    },
+    {
+      "id": "eternal-jew",
+      "hrefByLanguage": {
+        "en": "https://eternal-odyssey-game.smadja99.chatgpt.site/",
+        "fr": "https://eternal-odyssey-game.smadja99.chatgpt.site/",
+        "he": "https://eternal-odyssey-game.smadja99.chatgpt.site/"
+      },
+      "noteByLanguage": {
+        "fr": "Sélecteur de langue dans le jeu · capture en anglais",
+        "en": "In-game language selector · English capture",
+        "he": "בחירת שפה בתוך המשחק · צילום באנגלית"
+      },
+      "mechanism": "Canonical restricted preview with an in-game language selector. Locale URL forwarding is not verified. The displayed V25 screenshot is English.",
+      "sourceCommit": "282722ea9598f1549cf8213fea5b0676db0577e3",
+      "sourceEvidence": [
+        {
+          "path": "assets/v49-12/games/GAMES.json#eternal-jew",
+          "facts": "Native saved-version and successful deployment metadata with original screenshot review. Restricted access retained."
+        }
+      ],
+      "matchingLocaleGuaranteed": {
+        "en": false,
+        "fr": false,
+        "he": false
+      }
+    },
+    {
+      "id": "storia",
+      "hrefByLanguage": {
+        "en": "https://storia-studio-mx3fxrv3.smadja99.chatgpt.site/",
+        "fr": "https://storia-studio-mx3fxrv3.smadja99.chatgpt.site/",
+        "he": "https://storia-studio-mx3fxrv3.smadja99.chatgpt.site/"
+      },
+      "noteByLanguage": {
+        "fr": "Interface en français",
+        "en": "French interface",
+        "he": "ממשק בצרפתית"
+      },
+      "mechanism": "Canonical restricted preview with French library UI in the displayed V15 capture; latest saved version is V17. No locale URL forwarding is verified.",
+      "sourceCommit": "03a16624a12896c370745ec20c58a2d098d0cb2e",
+      "sourceEvidence": [
+        {
+          "path": "assets/v49-12/games/GAMES.json#storia",
+          "facts": "Native saved-version and successful deployment metadata with original screenshot review. Restricted access retained."
+        }
+      ],
+      "matchingLocaleGuaranteed": {
+        "en": false,
+        "fr": false,
+        "he": false
+      }
+    }
+  ]
+}
