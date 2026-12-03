@@ -195,6 +195,7 @@ button.scene-shot{display:block;width:100%;border:0;padding:0;text-align:inherit
 .game-summary-heading .brand-kodkod{padding:0}
 .game-summary-copy{display:block;min-width:0}
 .game-summary-title{display:block;min-width:0;font:inherit;letter-spacing:inherit}
+html[lang=he] :is([data-game-choice="eternal-jew"],#game-eternal-jew [data-game-title]){font-family:var(--display);letter-spacing:0}
 .brand-eternal-jew .project-wordmark{font:700 20px/1 var(--latin-display);letter-spacing:-.03em}
 .game-summary-category{display:grid;grid-template-columns:18px minmax(0,1fr);align-items:start;gap:8px;margin-top:6px;font:400 .875rem/1.5 var(--body);letter-spacing:0;color:var(--muted)}
 .games-toggle-icon{position:relative;display:block;width:20px;height:20px;color:var(--red)}

@@ -27,26 +27,27 @@
   </style>
 </head>
 <body>
-  <header><a id="back" href="../index.html#games">Back to portfolio</a><strong id="current"></strong></header>
+  <header><a id="back" href="../index.html#games">Back to portfolio</a><strong id="current" dir="auto"></strong></header>
   <main>
     <section id="preview" hidden>
-      <h1 id="title"></h1>
+      <h1 id="title" dir="auto"></h1>
       <p id="description"></p>
       <div class="actions"><a id="request" class="control primary"></a><a id="launch" class="control"></a></div>
       <img id="shot" alt="" width="1200" height="750">
     </section>
   </main>
-  <noscript><p><a href="../index.html#games">Return to the portfolio to explore the games.</a></p></noscript>
-  <script>
+  <noscript><p><a href="../index.html#games">Return to the games</a> · <a lang="fr" href="../fr.html#games">Retour aux jeux</a> · <a lang="he" dir="rtl" href="../he.html#games">חזרה למשחקים</a></p></noscript>
+  <script type="module">
+    import {getProject} from "../v48-data.js?v=49.22";
     const translations = {
       en: {back:'Back to portfolio', access:'This game is available by invitation. To try it, request access from Emmanuel.', request:'Request access', launch:'I have access · Launch game', preview:'Game preview', unavailable:'Game unavailable'},
       fr: {back:'Retour au portfolio', access:'Ce jeu est accessible sur invitation. Pour le découvrir, demandez un accès à Emmanuel.', request:'Demander un accès', launch:'J’ai déjà accès · Ouvrir le jeu', preview:'Aperçu du jeu', unavailable:'Jeu indisponible'},
       he: {back:'חזרה לתיק העבודות', access:'המשחק זמין בהזמנה. כדי להתנסות בו, אפשר לבקש גישה מעמנואל.', request:'בקשת גישה', launch:'כבר יש לי גישה · פתיחת המשחק', preview:'תצוגה מקדימה של המשחק', unavailable:'המשחק אינו זמין'}
     };
     const games = {
-      kodkod: {name:'Kodkod', url:'https://kodkod.flash-ai.pro/'},
-      'eternal-jew': {name:'Les 100 plus grandes batailles de l’histoire', url:'https://batailles.flash-ai.pro/', shot:'../assets/v49-12/games/batailles-native-v25.jpg'},
-      storia: {name:'Storia', url:'https://storia.flash-ai.pro/', shot:'../assets/v49-12/games/storia-native-v15.jpg'}
+      kodkod: {url:'https://kodkod.flash-ai.pro/'},
+      'eternal-jew': {url:'https://batailles.flash-ai.pro/', shot:'../assets/v49-12/games/batailles-native-v25.jpg'},
+      storia: {url:'https://storia.flash-ai.pro/', shot:'../assets/v49-12/games/storia-native-v15.jpg'}
     };
     const params = new URLSearchParams(location.search);
     const lang = ['en','fr','he'].includes(params.get('lang')) ? params.get('lang') : 'en';
@@ -54,19 +55,20 @@
     const text = translations[lang];
     const id = params.get('game');
     const game = Object.hasOwn(games,id) ? games[id] : null;
+    const gameName = game ? getProject(id, lang).name : text.unavailable;
     const byId = id => document.getElementById(id);
     document.documentElement.lang = lang;
     document.documentElement.dir = lang === 'he' ? 'rtl' : 'ltr';
     byId('back').href = page + (game ? '#game-' + id : '#games');
     byId('back').textContent = text.back;
-    byId('current').textContent = game?.name || text.unavailable;
+    byId('current').textContent = gameName;
     document.title = byId('current').textContent + ' · Emmanuel Smadja';
     if (game?.shot) {
       byId('preview').hidden = false;
-      byId('title').textContent = game.name;
+      byId('title').textContent = gameName;
       byId('description').textContent = text.access;
       byId('shot').src = game.shot;
-      byId('shot').alt = text.preview + ' · ' + game.name;
+      byId('shot').alt = text.preview + ' · ' + gameName;
       byId('request').textContent = text.request;
       byId('request').href = page + '#contact';
       byId('launch').textContent = text.launch;
