@@ -141,141 +141,6 @@ export const PROJECTS=Object.freeze([
     }
   },
   {
-    "id": "regis",
-    "name": "DIGITUP",
-    "access": "public-website",
-    "screenshots": [
-      {
-        "functionalRole": "workflow",
-        "type": "actual-screenshot",
-        "locales": {
-          "en": {
-            "src": "assets/v49-23/views/regis/en-1-thumb.webp",
-            "fullSrc": "assets/v49-23/views/regis/en-1.webp",
-            "width": 576,
-            "height": 360,
-            "fullWidth": 1440,
-            "fullHeight": 900,
-            "caption": "Aid workspace overview",
-            "alt": "DIGITUP · Aid workspace overview · Desktop",
-            "translated": false
-          },
-          "fr": {
-            "src": "assets/v49-23/views/regis/fr-1-thumb.webp",
-            "fullSrc": "assets/v49-23/views/regis/fr-1.webp",
-            "width": 576,
-            "height": 360,
-            "fullWidth": 1440,
-            "fullHeight": 900,
-            "caption": "Vue d’ensemble des aides",
-            "alt": "DIGITUP · Vue d’ensemble des aides · Ordinateur",
-            "translated": false
-          },
-          "he": {
-            "src": "assets/v49-23/views/regis/he-1-thumb.webp",
-            "fullSrc": "assets/v49-23/views/regis/he-1.webp",
-            "width": 576,
-            "height": 360,
-            "fullWidth": 1440,
-            "fullHeight": 900,
-            "caption": "סקירת הסיוע במרחב האישי",
-            "alt": "DIGITUP · סקירת הסיוע במרחב האישי · מחשב",
-            "translated": true
-          }
-        }
-      },
-      {
-        "functionalRole": "workspace",
-        "type": "actual-screenshot",
-        "locales": {
-          "en": {
-            "src": "assets/v49-23/views/regis/en-2-thumb.webp",
-            "fullSrc": "assets/v49-23/views/regis/en-2.webp",
-            "width": 576,
-            "height": 360,
-            "fullWidth": 1440,
-            "fullHeight": 900,
-            "caption": "Beneficiary’s application tracker",
-            "alt": "DIGITUP · Beneficiary’s application tracker · Desktop",
-            "translated": true
-          },
-          "fr": {
-            "src": "assets/v49-23/views/regis/fr-2-thumb.webp",
-            "fullSrc": "assets/v49-23/views/regis/fr-2.webp",
-            "width": 576,
-            "height": 360,
-            "fullWidth": 1440,
-            "fullHeight": 900,
-            "caption": "Suivi des dossiers du bénéficiaire",
-            "alt": "DIGITUP · Suivi des dossiers du bénéficiaire · Ordinateur",
-            "translated": false
-          },
-          "he": {
-            "src": "assets/v49-23/views/regis/he-2-thumb.webp",
-            "fullSrc": "assets/v49-23/views/regis/he-2.webp",
-            "width": 576,
-            "height": 360,
-            "fullWidth": 1440,
-            "fullHeight": 900,
-            "caption": "מעקב אחר הבקשות של מקבל הסיוע",
-            "alt": "DIGITUP · מעקב אחר הבקשות של מקבל הסיוע · מחשב",
-            "translated": true
-          }
-        }
-      },
-      {
-        "functionalRole": "mobile",
-        "type": "actual-screenshot",
-        "locales": {
-          "en": {
-            "src": "assets/v49-23/views/regis/en-3-thumb.webp",
-            "fullSrc": "assets/v49-23/views/regis/en-3.webp",
-            "width": 185,
-            "height": 400,
-            "fullWidth": 390,
-            "fullHeight": 844,
-            "caption": "Finding financial assistance on mobile",
-            "alt": "DIGITUP · Finding financial assistance on mobile · Mobile",
-            "translated": true
-          },
-          "fr": {
-            "src": "assets/v49-23/views/regis/fr-3-thumb.webp",
-            "fullSrc": "assets/v49-23/views/regis/fr-3.webp",
-            "width": 185,
-            "height": 400,
-            "fullWidth": 390,
-            "fullHeight": 844,
-            "caption": "Recherche d’aides sur mobile",
-            "alt": "DIGITUP · Recherche d’aides sur mobile · Téléphone",
-            "translated": false
-          },
-          "he": {
-            "src": "assets/v49-23/views/regis/he-3-thumb.webp",
-            "fullSrc": "assets/v49-23/views/regis/he-3.webp",
-            "width": 185,
-            "height": 400,
-            "fullWidth": 390,
-            "fullHeight": 844,
-            "caption": "חיפוש סיוע כספי בטלפון",
-            "alt": "DIGITUP · חיפוש סיוע כספי בטלפון · טלפון",
-            "translated": true
-          }
-        }
-      }
-    ],
-    "href": "https://regis.flash-ai.pro/",
-    "hrefByLanguage": {
-      "en": "https://regis.flash-ai.pro/",
-      "fr": "https://regis.flash-ai.pro/fr",
-      "he": "https://regis.flash-ai.pro/"
-    },
-    "destinationNote": {
-      "en": "",
-      "fr": "",
-      "he": "ממשק באנגלית"
-    }
-  },
-  {
     "id": "cinegeny",
     "name": "CineGeny",
     "href": "https://cinegeny.com",
@@ -538,6 +403,141 @@ export const PROJECTS=Object.freeze([
       "en": "https://apptiv.flash-ai.pro/?lang=en",
       "fr": "https://apptiv.flash-ai.pro/?lang=fr",
       "he": "https://apptiv.flash-ai.pro/?lang=en"
+    },
+    "destinationNote": {
+      "en": "",
+      "fr": "",
+      "he": "ממשק באנגלית"
+    }
+  },
+  {
+    "id": "regis",
+    "name": "DIGITUP",
+    "access": "public-website",
+    "screenshots": [
+      {
+        "functionalRole": "workflow",
+        "type": "actual-screenshot",
+        "locales": {
+          "en": {
+            "src": "assets/v49-23/views/regis/en-1-thumb.webp",
+            "fullSrc": "assets/v49-23/views/regis/en-1.webp",
+            "width": 576,
+            "height": 360,
+            "fullWidth": 1440,
+            "fullHeight": 900,
+            "caption": "Aid workspace overview",
+            "alt": "DIGITUP · Aid workspace overview · Desktop",
+            "translated": false
+          },
+          "fr": {
+            "src": "assets/v49-23/views/regis/fr-1-thumb.webp",
+            "fullSrc": "assets/v49-23/views/regis/fr-1.webp",
+            "width": 576,
+            "height": 360,
+            "fullWidth": 1440,
+            "fullHeight": 900,
+            "caption": "Vue d’ensemble des aides",
+            "alt": "DIGITUP · Vue d’ensemble des aides · Ordinateur",
+            "translated": false
+          },
+          "he": {
+            "src": "assets/v49-23/views/regis/he-1-thumb.webp",
+            "fullSrc": "assets/v49-23/views/regis/he-1.webp",
+            "width": 576,
+            "height": 360,
+            "fullWidth": 1440,
+            "fullHeight": 900,
+            "caption": "סקירת הסיוע במרחב האישי",
+            "alt": "DIGITUP · סקירת הסיוע במרחב האישי · מחשב",
+            "translated": true
+          }
+        }
+      },
+      {
+        "functionalRole": "workspace",
+        "type": "actual-screenshot",
+        "locales": {
+          "en": {
+            "src": "assets/v49-23/views/regis/en-2-thumb.webp",
+            "fullSrc": "assets/v49-23/views/regis/en-2.webp",
+            "width": 576,
+            "height": 360,
+            "fullWidth": 1440,
+            "fullHeight": 900,
+            "caption": "Beneficiary’s application tracker",
+            "alt": "DIGITUP · Beneficiary’s application tracker · Desktop",
+            "translated": true
+          },
+          "fr": {
+            "src": "assets/v49-23/views/regis/fr-2-thumb.webp",
+            "fullSrc": "assets/v49-23/views/regis/fr-2.webp",
+            "width": 576,
+            "height": 360,
+            "fullWidth": 1440,
+            "fullHeight": 900,
+            "caption": "Suivi des dossiers du bénéficiaire",
+            "alt": "DIGITUP · Suivi des dossiers du bénéficiaire · Ordinateur",
+            "translated": false
+          },
+          "he": {
+            "src": "assets/v49-23/views/regis/he-2-thumb.webp",
+            "fullSrc": "assets/v49-23/views/regis/he-2.webp",
+            "width": 576,
+            "height": 360,
+            "fullWidth": 1440,
+            "fullHeight": 900,
+            "caption": "מעקב אחר הבקשות של מקבל הסיוע",
+            "alt": "DIGITUP · מעקב אחר הבקשות של מקבל הסיוע · מחשב",
+            "translated": true
+          }
+        }
+      },
+      {
+        "functionalRole": "mobile",
+        "type": "actual-screenshot",
+        "locales": {
+          "en": {
+            "src": "assets/v49-23/views/regis/en-3-thumb.webp",
+            "fullSrc": "assets/v49-23/views/regis/en-3.webp",
+            "width": 185,
+            "height": 400,
+            "fullWidth": 390,
+            "fullHeight": 844,
+            "caption": "Finding financial assistance on mobile",
+            "alt": "DIGITUP · Finding financial assistance on mobile · Mobile",
+            "translated": true
+          },
+          "fr": {
+            "src": "assets/v49-23/views/regis/fr-3-thumb.webp",
+            "fullSrc": "assets/v49-23/views/regis/fr-3.webp",
+            "width": 185,
+            "height": 400,
+            "fullWidth": 390,
+            "fullHeight": 844,
+            "caption": "Recherche d’aides sur mobile",
+            "alt": "DIGITUP · Recherche d’aides sur mobile · Téléphone",
+            "translated": false
+          },
+          "he": {
+            "src": "assets/v49-23/views/regis/he-3-thumb.webp",
+            "fullSrc": "assets/v49-23/views/regis/he-3.webp",
+            "width": 185,
+            "height": 400,
+            "fullWidth": 390,
+            "fullHeight": 844,
+            "caption": "חיפוש סיוע כספי בטלפון",
+            "alt": "DIGITUP · חיפוש סיוע כספי בטלפון · טלפון",
+            "translated": true
+          }
+        }
+      }
+    ],
+    "href": "https://regis.flash-ai.pro/",
+    "hrefByLanguage": {
+      "en": "https://regis.flash-ai.pro/",
+      "fr": "https://regis.flash-ai.pro/fr",
+      "he": "https://regis.flash-ai.pro/"
     },
     "destinationNote": {
       "en": "",
@@ -827,47 +827,47 @@ export const PROJECTS=Object.freeze([
     }
   },
   {
-    "id": "trapeze",
+    "id": "storia",
     "portfolioGroup": "games",
-    "name": "Trapeze Stars",
-    "href": "https://wonderself.github.io/trapeze/",
-    "access": "public-game",
+    "name": "Storia",
+    "href": "https://storia-studio-mx3fxrv3.smadja99.chatgpt.site/",
+    "access": "restricted-site",
     "screenshots": [
       {
         "functionalRole": "workflow",
         "type": "actual-screenshot",
         "locales": {
           "en": {
-            "src": "assets/v49-23/views/trapeze/en-1-thumb.webp",
-            "fullSrc": "assets/v49-23/views/trapeze/en-1.webp",
+            "src": "assets/v49-23/views/storia/en-1-thumb.webp",
+            "fullSrc": "assets/v49-23/views/storia/en-1.webp",
             "width": 576,
             "height": 360,
             "fullWidth": 1280,
             "fullHeight": 800,
-            "caption": "Above the circus ring",
-            "alt": "Trapeze Stars · Above the circus ring · Desktop",
-            "translated": false
-          },
-          "fr": {
-            "src": "assets/v49-23/views/trapeze/fr-1-thumb.webp",
-            "fullSrc": "assets/v49-23/views/trapeze/fr-1.webp",
-            "width": 576,
-            "height": 360,
-            "fullWidth": 1280,
-            "fullHeight": 800,
-            "caption": "Au-dessus de la piste",
-            "alt": "Trapeze Stars · Au-dessus de la piste · Ordinateur",
+            "caption": "An illustrated story on desktop",
+            "alt": "Storia · An illustrated story on desktop · Desktop",
             "translated": true
           },
-          "he": {
-            "src": "assets/v49-23/views/trapeze/he-1-thumb.webp",
-            "fullSrc": "assets/v49-23/views/trapeze/he-1.webp",
+          "fr": {
+            "src": "assets/v49-23/views/storia/fr-1-thumb.webp",
+            "fullSrc": "assets/v49-23/views/storia/fr-1.webp",
             "width": 576,
             "height": 360,
             "fullWidth": 1280,
             "fullHeight": 800,
-            "caption": "מעל זירת הקרקס",
-            "alt": "Trapeze Stars · מעל זירת הקרקס · מחשב",
+            "caption": "Lire une histoire illustrée sur ordinateur",
+            "alt": "Storia · Lire une histoire illustrée sur ordinateur · Ordinateur",
+            "translated": false
+          },
+          "he": {
+            "src": "assets/v49-23/views/storia/he-1-thumb.webp",
+            "fullSrc": "assets/v49-23/views/storia/he-1.webp",
+            "width": 576,
+            "height": 360,
+            "fullWidth": 1280,
+            "fullHeight": 800,
+            "caption": "סיפור מאויר במחשב",
+            "alt": "Storia · סיפור מאויר במחשב · מחשב",
             "translated": true
           }
         }
@@ -877,36 +877,36 @@ export const PROJECTS=Object.freeze([
         "type": "actual-screenshot",
         "locales": {
           "en": {
-            "src": "assets/v49-23/views/trapeze/en-2-thumb.webp",
-            "fullSrc": "assets/v49-23/views/trapeze/en-2.webp",
+            "src": "assets/v49-23/views/storia/en-2-thumb.webp",
+            "fullSrc": "assets/v49-23/views/storia/en-2.webp",
             "width": 576,
             "height": 360,
             "fullWidth": 1280,
             "fullHeight": 800,
-            "caption": "My unlocked levels",
-            "alt": "Trapeze Stars · My unlocked levels · Desktop",
-            "translated": false
-          },
-          "fr": {
-            "src": "assets/v49-23/views/trapeze/fr-2-thumb.webp",
-            "fullSrc": "assets/v49-23/views/trapeze/fr-2.webp",
-            "width": 576,
-            "height": 360,
-            "fullWidth": 1280,
-            "fullHeight": 800,
-            "caption": "Mes niveaux débloqués",
-            "alt": "Trapeze Stars · Mes niveaux débloqués · Ordinateur",
+            "caption": "My saved stories",
+            "alt": "Storia · My saved stories · Desktop",
             "translated": true
           },
-          "he": {
-            "src": "assets/v49-23/views/trapeze/he-2-thumb.webp",
-            "fullSrc": "assets/v49-23/views/trapeze/he-2.webp",
+          "fr": {
+            "src": "assets/v49-23/views/storia/fr-2-thumb.webp",
+            "fullSrc": "assets/v49-23/views/storia/fr-2.webp",
             "width": 576,
             "height": 360,
             "fullWidth": 1280,
             "fullHeight": 800,
-            "caption": "השלבים שפתחתי",
-            "alt": "Trapeze Stars · השלבים שפתחתי · מחשב",
+            "caption": "Mes histoires enregistrées",
+            "alt": "Storia · Mes histoires enregistrées · Ordinateur",
+            "translated": false
+          },
+          "he": {
+            "src": "assets/v49-23/views/storia/he-2-thumb.webp",
+            "fullSrc": "assets/v49-23/views/storia/he-2.webp",
+            "width": 576,
+            "height": 360,
+            "fullWidth": 1280,
+            "fullHeight": 800,
+            "caption": "הסיפורים ששמרתי",
+            "alt": "Storia · הסיפורים ששמרתי · מחשב",
             "translated": true
           }
         }
@@ -916,50 +916,50 @@ export const PROJECTS=Object.freeze([
         "type": "actual-screenshot",
         "locales": {
           "en": {
-            "src": "assets/v49-23/views/trapeze/en-3-thumb.webp",
-            "fullSrc": "assets/v49-23/views/trapeze/en-3.webp",
+            "src": "assets/v49-23/views/storia/en-3-thumb.webp",
+            "fullSrc": "assets/v49-23/views/storia/en-3.webp",
             "width": 185,
             "height": 400,
             "fullWidth": 390,
             "fullHeight": 844,
-            "caption": "Swinging through the jungle",
-            "alt": "Trapeze Stars · Swinging through the jungle · Mobile",
-            "translated": false
-          },
-          "fr": {
-            "src": "assets/v49-23/views/trapeze/fr-3-thumb.webp",
-            "fullSrc": "assets/v49-23/views/trapeze/fr-3.webp",
-            "width": 185,
-            "height": 400,
-            "fullWidth": 390,
-            "fullHeight": 844,
-            "caption": "Envol dans la jungle",
-            "alt": "Trapeze Stars · Envol dans la jungle · Téléphone",
+            "caption": "Reading an episode on mobile",
+            "alt": "Storia · Reading an episode on mobile · Mobile",
             "translated": true
           },
-          "he": {
-            "src": "assets/v49-23/views/trapeze/he-3-thumb.webp",
-            "fullSrc": "assets/v49-23/views/trapeze/he-3.webp",
+          "fr": {
+            "src": "assets/v49-23/views/storia/fr-3-thumb.webp",
+            "fullSrc": "assets/v49-23/views/storia/fr-3.webp",
             "width": 185,
             "height": 400,
             "fullWidth": 390,
             "fullHeight": 844,
-            "caption": "תנופה בג׳ונגל",
-            "alt": "Trapeze Stars · תנופה בג׳ונגל · טלפון",
+            "caption": "Lire un épisode sur mobile",
+            "alt": "Storia · Lire un épisode sur mobile · Téléphone",
+            "translated": false
+          },
+          "he": {
+            "src": "assets/v49-23/views/storia/he-3-thumb.webp",
+            "fullSrc": "assets/v49-23/views/storia/he-3.webp",
+            "width": 185,
+            "height": 400,
+            "fullWidth": 390,
+            "fullHeight": 844,
+            "caption": "קריאת פרק בטלפון",
+            "alt": "Storia · קריאת פרק בטלפון · טלפון",
             "translated": true
           }
         }
       }
     ],
     "hrefByLanguage": {
-      "en": "https://wonderself.github.io/trapeze/",
-      "fr": "https://wonderself.github.io/trapeze/",
-      "he": "https://wonderself.github.io/trapeze/"
+      "en": "https://storia-studio-mx3fxrv3.smadja99.chatgpt.site/",
+      "fr": "https://storia-studio-mx3fxrv3.smadja99.chatgpt.site/",
+      "he": "https://storia-studio-mx3fxrv3.smadja99.chatgpt.site/"
     },
     "destinationNote": {
-      "en": "",
-      "fr": "Interface en anglais",
-      "he": "ממשק באנגלית"
+      "fr": "Interface en français",
+      "en": "French interface",
+      "he": "ממשק בצרפתית"
     }
   },
   {
@@ -1099,47 +1099,47 @@ export const PROJECTS=Object.freeze([
     }
   },
   {
-    "id": "storia",
+    "id": "trapeze",
     "portfolioGroup": "games",
-    "name": "Storia",
-    "href": "https://storia-studio-mx3fxrv3.smadja99.chatgpt.site/",
-    "access": "restricted-site",
+    "name": "Trapeze Stars",
+    "href": "https://wonderself.github.io/trapeze/",
+    "access": "public-game",
     "screenshots": [
       {
         "functionalRole": "workflow",
         "type": "actual-screenshot",
         "locales": {
           "en": {
-            "src": "assets/v49-23/views/storia/en-1-thumb.webp",
-            "fullSrc": "assets/v49-23/views/storia/en-1.webp",
+            "src": "assets/v49-23/views/trapeze/en-1-thumb.webp",
+            "fullSrc": "assets/v49-23/views/trapeze/en-1.webp",
             "width": 576,
             "height": 360,
             "fullWidth": 1280,
             "fullHeight": 800,
-            "caption": "An illustrated story on desktop",
-            "alt": "Storia · An illustrated story on desktop · Desktop",
-            "translated": true
-          },
-          "fr": {
-            "src": "assets/v49-23/views/storia/fr-1-thumb.webp",
-            "fullSrc": "assets/v49-23/views/storia/fr-1.webp",
-            "width": 576,
-            "height": 360,
-            "fullWidth": 1280,
-            "fullHeight": 800,
-            "caption": "Lire une histoire illustrée sur ordinateur",
-            "alt": "Storia · Lire une histoire illustrée sur ordinateur · Ordinateur",
+            "caption": "Above the circus ring",
+            "alt": "Trapeze Stars · Above the circus ring · Desktop",
             "translated": false
           },
-          "he": {
-            "src": "assets/v49-23/views/storia/he-1-thumb.webp",
-            "fullSrc": "assets/v49-23/views/storia/he-1.webp",
+          "fr": {
+            "src": "assets/v49-23/views/trapeze/fr-1-thumb.webp",
+            "fullSrc": "assets/v49-23/views/trapeze/fr-1.webp",
             "width": 576,
             "height": 360,
             "fullWidth": 1280,
             "fullHeight": 800,
-            "caption": "סיפור מאויר במחשב",
-            "alt": "Storia · סיפור מאויר במחשב · מחשב",
+            "caption": "Au-dessus de la piste",
+            "alt": "Trapeze Stars · Au-dessus de la piste · Ordinateur",
+            "translated": true
+          },
+          "he": {
+            "src": "assets/v49-23/views/trapeze/he-1-thumb.webp",
+            "fullSrc": "assets/v49-23/views/trapeze/he-1.webp",
+            "width": 576,
+            "height": 360,
+            "fullWidth": 1280,
+            "fullHeight": 800,
+            "caption": "מעל זירת הקרקס",
+            "alt": "Trapeze Stars · מעל זירת הקרקס · מחשב",
             "translated": true
           }
         }
@@ -1149,36 +1149,36 @@ export const PROJECTS=Object.freeze([
         "type": "actual-screenshot",
         "locales": {
           "en": {
-            "src": "assets/v49-23/views/storia/en-2-thumb.webp",
-            "fullSrc": "assets/v49-23/views/storia/en-2.webp",
+            "src": "assets/v49-23/views/trapeze/en-2-thumb.webp",
+            "fullSrc": "assets/v49-23/views/trapeze/en-2.webp",
             "width": 576,
             "height": 360,
             "fullWidth": 1280,
             "fullHeight": 800,
-            "caption": "My saved stories",
-            "alt": "Storia · My saved stories · Desktop",
-            "translated": true
-          },
-          "fr": {
-            "src": "assets/v49-23/views/storia/fr-2-thumb.webp",
-            "fullSrc": "assets/v49-23/views/storia/fr-2.webp",
-            "width": 576,
-            "height": 360,
-            "fullWidth": 1280,
-            "fullHeight": 800,
-            "caption": "Mes histoires enregistrées",
-            "alt": "Storia · Mes histoires enregistrées · Ordinateur",
+            "caption": "My unlocked levels",
+            "alt": "Trapeze Stars · My unlocked levels · Desktop",
             "translated": false
           },
-          "he": {
-            "src": "assets/v49-23/views/storia/he-2-thumb.webp",
-            "fullSrc": "assets/v49-23/views/storia/he-2.webp",
+          "fr": {
+            "src": "assets/v49-23/views/trapeze/fr-2-thumb.webp",
+            "fullSrc": "assets/v49-23/views/trapeze/fr-2.webp",
             "width": 576,
             "height": 360,
             "fullWidth": 1280,
             "fullHeight": 800,
-            "caption": "הסיפורים ששמרתי",
-            "alt": "Storia · הסיפורים ששמרתי · מחשב",
+            "caption": "Mes niveaux débloqués",
+            "alt": "Trapeze Stars · Mes niveaux débloqués · Ordinateur",
+            "translated": true
+          },
+          "he": {
+            "src": "assets/v49-23/views/trapeze/he-2-thumb.webp",
+            "fullSrc": "assets/v49-23/views/trapeze/he-2.webp",
+            "width": 576,
+            "height": 360,
+            "fullWidth": 1280,
+            "fullHeight": 800,
+            "caption": "השלבים שפתחתי",
+            "alt": "Trapeze Stars · השלבים שפתחתי · מחשב",
             "translated": true
           }
         }
@@ -1188,50 +1188,50 @@ export const PROJECTS=Object.freeze([
         "type": "actual-screenshot",
         "locales": {
           "en": {
-            "src": "assets/v49-23/views/storia/en-3-thumb.webp",
-            "fullSrc": "assets/v49-23/views/storia/en-3.webp",
+            "src": "assets/v49-23/views/trapeze/en-3-thumb.webp",
+            "fullSrc": "assets/v49-23/views/trapeze/en-3.webp",
             "width": 185,
             "height": 400,
             "fullWidth": 390,
             "fullHeight": 844,
-            "caption": "Reading an episode on mobile",
-            "alt": "Storia · Reading an episode on mobile · Mobile",
-            "translated": true
-          },
-          "fr": {
-            "src": "assets/v49-23/views/storia/fr-3-thumb.webp",
-            "fullSrc": "assets/v49-23/views/storia/fr-3.webp",
-            "width": 185,
-            "height": 400,
-            "fullWidth": 390,
-            "fullHeight": 844,
-            "caption": "Lire un épisode sur mobile",
-            "alt": "Storia · Lire un épisode sur mobile · Téléphone",
+            "caption": "Swinging through the jungle",
+            "alt": "Trapeze Stars · Swinging through the jungle · Mobile",
             "translated": false
           },
-          "he": {
-            "src": "assets/v49-23/views/storia/he-3-thumb.webp",
-            "fullSrc": "assets/v49-23/views/storia/he-3.webp",
+          "fr": {
+            "src": "assets/v49-23/views/trapeze/fr-3-thumb.webp",
+            "fullSrc": "assets/v49-23/views/trapeze/fr-3.webp",
             "width": 185,
             "height": 400,
             "fullWidth": 390,
             "fullHeight": 844,
-            "caption": "קריאת פרק בטלפון",
-            "alt": "Storia · קריאת פרק בטלפון · טלפון",
+            "caption": "Envol dans la jungle",
+            "alt": "Trapeze Stars · Envol dans la jungle · Téléphone",
+            "translated": true
+          },
+          "he": {
+            "src": "assets/v49-23/views/trapeze/he-3-thumb.webp",
+            "fullSrc": "assets/v49-23/views/trapeze/he-3.webp",
+            "width": 185,
+            "height": 400,
+            "fullWidth": 390,
+            "fullHeight": 844,
+            "caption": "תנופה בג׳ונגל",
+            "alt": "Trapeze Stars · תנופה בג׳ונגל · טלפון",
             "translated": true
           }
         }
       }
     ],
     "hrefByLanguage": {
-      "en": "https://storia-studio-mx3fxrv3.smadja99.chatgpt.site/",
-      "fr": "https://storia-studio-mx3fxrv3.smadja99.chatgpt.site/",
-      "he": "https://storia-studio-mx3fxrv3.smadja99.chatgpt.site/"
+      "en": "https://wonderself.github.io/trapeze/",
+      "fr": "https://wonderself.github.io/trapeze/",
+      "he": "https://wonderself.github.io/trapeze/"
     },
     "destinationNote": {
-      "fr": "Interface en français",
-      "en": "French interface",
-      "he": "ממשק בצרפתית"
+      "en": "",
+      "fr": "Interface en anglais",
+      "he": "ממשק באנגלית"
     }
   }
 ]);
