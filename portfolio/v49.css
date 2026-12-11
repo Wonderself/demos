@@ -181,9 +181,9 @@ html[lang=he] .hero-title-text{font-size:min(1em,11.8cqi)}
 .connection-copy>span{display:block;font-size:.9375rem;line-height:1.65;color:var(--muted)}
 .project-connection:hover .connection-copy strong,.project-connection:focus-visible .connection-copy strong{text-decoration:underline;text-underline-offset:5px}
 .chapter-actions .destination-note{flex-basis:100%;font-size:.875rem;line-height:1.6;color:var(--muted)}
-.brand-aismad .project-wordmark{font-family:var(--latin-display);font-weight:650;font-size:32px;letter-spacing:-.04em;line-height:1.2;color:var(--ink);font-variation-settings:'opsz' 72,'wdth' 95}
+.brand-aismad .project-wordmark,.brand-jobber .project-wordmark{font-family:var(--latin-display);font-weight:650;font-size:32px;letter-spacing:-.04em;line-height:1.2;color:var(--ink);font-variation-settings:'opsz' 72,'wdth' 95}
 .wordmark-prefix{font-weight:750;color:var(--red)}
-@media(max-width:480px){.chapter-title{font-size:clamp(2.35rem,12.5vw,3.375rem)}.section-title,.services .section-title{font-size:clamp(2rem,9.7vw,2.5rem)}.about-copy h2{font-size:clamp(2rem,10.5vw,2.75rem)}.contact-title{font-size:clamp(2.4rem,12vw,3.125rem)}.project-capabilities{gap:9px 14px}.brand-aismad .project-wordmark{font-size:29px}.project-connection{padding-block:16px;gap:10px}}
+@media(max-width:480px){.chapter-title{font-size:clamp(2.35rem,12.5vw,3.375rem)}.section-title,.services .section-title{font-size:clamp(2rem,9.7vw,2.5rem)}.about-copy h2{font-size:clamp(2rem,10.5vw,2.75rem)}.contact-title{font-size:clamp(2.4rem,12vw,3.125rem)}.project-capabilities{gap:9px 14px}.brand-aismad .project-wordmark,.brand-jobber .project-wordmark{font-size:29px}.project-connection{padding-block:16px;gap:10px}}
 /* All game names stay visible; native rows reveal each full project independently. */
 .games-section{margin-top:80px;border-top:1px solid var(--line)}
 .games-heading{display:grid;grid-template-columns:.85fr 1.15fr;align-items:end;gap:16px 48px;padding-block:36px 24px}

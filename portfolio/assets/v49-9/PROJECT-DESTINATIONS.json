@@ -155,6 +155,31 @@
       }
     },
     {
+      "id": "jobber",
+      "hrefByLanguage": {
+        "en": "https://jobber.ai.studio/",
+        "fr": "https://jobber.ai.studio/",
+        "he": "https://jobber.ai.studio/"
+      },
+      "noteByLanguage": {
+        "en": "French interface",
+        "fr": "",
+        "he": "ממשק בצרפתית"
+      },
+      "mechanism": "Direct application entry with a French access-code screen.",
+      "sourceEvidence": [
+        {
+          "path": "https://jobber.ai.studio/",
+          "facts": "Public French application title, description and access screen reviewed on 2026-12-11."
+        }
+      ],
+      "matchingLocaleGuaranteed": {
+        "en": false,
+        "fr": true,
+        "he": false
+      }
+    },
+    {
       "id": "mmax",
       "hrefByLanguage": {
         "en": "https://mmax.flash-ai.pro/?lang=en",
@@ -199,9 +224,9 @@
     {
       "id": "kodkod",
       "hrefByLanguage": {
-        "en": "https://kodkod.smadja99.chatgpt.site/",
-        "fr": "https://kodkod.smadja99.chatgpt.site/",
-        "he": "https://kodkod.smadja99.chatgpt.site/"
+        "en": "https://kodkod.flash-ai.pro/",
+        "fr": "https://kodkod.flash-ai.pro/",
+        "he": "https://kodkod.flash-ai.pro/"
       },
       "noteByLanguage": {
         "en": "Language follows your question bank",
@@ -293,21 +318,25 @@
     {
       "id": "eternal-jew",
       "hrefByLanguage": {
-        "en": "https://eternal-odyssey-game.smadja99.chatgpt.site/",
-        "fr": "https://eternal-odyssey-game.smadja99.chatgpt.site/",
-        "he": "https://eternal-odyssey-game.smadja99.chatgpt.site/"
+        "en": "https://batailles.flash-ai.pro/",
+        "fr": "https://batailles.flash-ai.pro/",
+        "he": "https://batailles.flash-ai.pro/"
       },
       "noteByLanguage": {
         "fr": "Langue à choisir dans le jeu",
         "en": "Choose your language in the game",
         "he": "בחירת שפה בתוך המשחק"
       },
-      "mechanism": "Canonical restricted preview with an in-game language selector. Locale URL forwarding is not verified. The displayed V25 screenshot is English.",
+      "mechanism": "Direct game domain. The game manages access and language selection.",
       "sourceCommit": "282722ea9598f1549cf8213fea5b0676db0577e3",
       "sourceEvidence": [
         {
           "path": "assets/v49-12/games/GAMES.json#eternal-jew",
           "facts": "Native saved-version and successful deployment metadata with original screenshot review. Restricted access retained."
+        },
+        {
+          "path": "https://batailles.flash-ai.pro/",
+          "facts": "Current custom domain verified in Sites and over HTTPS on 2026-12-11."
         }
       ],
       "matchingLocaleGuaranteed": {
@@ -319,21 +348,25 @@
     {
       "id": "storia",
       "hrefByLanguage": {
-        "en": "https://storia-studio-mx3fxrv3.smadja99.chatgpt.site/",
-        "fr": "https://storia-studio-mx3fxrv3.smadja99.chatgpt.site/",
-        "he": "https://storia-studio-mx3fxrv3.smadja99.chatgpt.site/"
+        "en": "https://storia.flash-ai.pro/",
+        "fr": "https://storia.flash-ai.pro/",
+        "he": "https://storia.flash-ai.pro/"
       },
       "noteByLanguage": {
         "fr": "Interface en français",
         "en": "French interface",
         "he": "ממשק בצרפתית"
       },
-      "mechanism": "Canonical restricted preview with French library UI in the displayed V15 capture; latest saved version is V17. No locale URL forwarding is verified.",
+      "mechanism": "Direct game domain. The game manages access and language selection.",
       "sourceCommit": "03a16624a12896c370745ec20c58a2d098d0cb2e",
       "sourceEvidence": [
         {
           "path": "assets/v49-12/games/GAMES.json#storia",
           "facts": "Native saved-version and successful deployment metadata with original screenshot review. Restricted access retained."
+        },
+        {
+          "path": "https://storia.flash-ai.pro/",
+          "facts": "Current custom domain verified in Sites and over HTTPS on 2026-12-11."
         }
       ],
       "matchingLocaleGuaranteed": {

@@ -411,6 +411,19 @@ export const PROJECTS=Object.freeze([
     }
   },
   {
+    "id": "jobber",
+    "name": "Jobber",
+    "categoryIcon": "apptiv",
+    "href": "https://jobber.ai.studio/",
+    "access": "password-required",
+    "screenshots": [],
+    "destinationNote": {
+      "en": "French interface",
+      "fr": "",
+      "he": "ממשק בצרפתית"
+    }
+  },
+  {
     "id": "regis",
     "name": "DIGITUP",
     "access": "public-website",
@@ -687,7 +700,7 @@ export const PROJECTS=Object.freeze([
     "image": "assets/v48/screenshots/kodkod-home-preview.webp",
     "imageWidth": 600,
     "imageHeight": 375,
-    "href": "https://kodkod.smadja99.chatgpt.site/",
+    "href": "https://kodkod.flash-ai.pro/",
     "visualKind": "actual-screenshot",
     "access": "public-website",
     "demoType": null,
@@ -816,9 +829,9 @@ export const PROJECTS=Object.freeze([
     "screenshotsState": "verified-pair",
     "sourceMissing": null,
     "hrefByLanguage": {
-      "en": "https://kodkod.smadja99.chatgpt.site/",
-      "fr": "https://kodkod.smadja99.chatgpt.site/",
-      "he": "https://kodkod.smadja99.chatgpt.site/"
+      "en": "https://kodkod.flash-ai.pro/",
+      "fr": "https://kodkod.flash-ai.pro/",
+      "he": "https://kodkod.flash-ai.pro/"
     },
     "destinationNote": {
       "en": "Language follows your question bank",
@@ -830,7 +843,7 @@ export const PROJECTS=Object.freeze([
     "id": "storia",
     "portfolioGroup": "games",
     "name": "Storia",
-    "href": "https://storia-studio-mx3fxrv3.smadja99.chatgpt.site/",
+    "href": "https://storia.flash-ai.pro/",
     "access": "restricted-site",
     "screenshots": [
       {
@@ -952,9 +965,9 @@ export const PROJECTS=Object.freeze([
       }
     ],
     "hrefByLanguage": {
-      "en": "https://storia-studio-mx3fxrv3.smadja99.chatgpt.site/",
-      "fr": "https://storia-studio-mx3fxrv3.smadja99.chatgpt.site/",
-      "he": "https://storia-studio-mx3fxrv3.smadja99.chatgpt.site/"
+      "en": "https://storia.flash-ai.pro/",
+      "fr": "https://storia.flash-ai.pro/",
+      "he": "https://storia.flash-ai.pro/"
     },
     "destinationNote": {
       "fr": "Interface en français",
@@ -966,7 +979,7 @@ export const PROJECTS=Object.freeze([
     "id": "eternal-jew",
     "portfolioGroup": "games",
     "name": "Les 100 plus grandes batailles de l’histoire",
-    "href": "https://eternal-odyssey-game.smadja99.chatgpt.site/",
+    "href": "https://batailles.flash-ai.pro/",
     "access": "restricted-site",
     "screenshots": [
       {
@@ -1088,9 +1101,9 @@ export const PROJECTS=Object.freeze([
       }
     ],
     "hrefByLanguage": {
-      "en": "https://eternal-odyssey-game.smadja99.chatgpt.site/",
-      "fr": "https://eternal-odyssey-game.smadja99.chatgpt.site/",
-      "he": "https://eternal-odyssey-game.smadja99.chatgpt.site/"
+      "en": "https://batailles.flash-ai.pro/",
+      "fr": "https://batailles.flash-ai.pro/",
+      "he": "https://batailles.flash-ai.pro/"
     },
     "destinationNote": {
       "fr": "Langue à choisir dans le jeu",
@@ -1290,7 +1303,7 @@ export const COPY=Object.freeze({
         "category": "LLM privé sur mesure",
         "tagline": "Votre LLM, sur mesure.",
         "description": "AISmad est un espace privé où une équipe peut interroger ses propres documents. Le modèle de langage s’appuie sur les passages pertinents retrouvés dans les fichiers de chaque projet pour répondre. Documents, conversations et contexte peuvent rester sur le serveur de l’entreprise.",
-        "status": "Connexion requise · démonstration locale présentée",
+        "status": "Application en ligne · Connexion requise",
         "linkLabel": "Découvrir AISmad",
         "secondary": "Atelier est le nom de son interface documentaire.",
         "connection": {
@@ -1320,6 +1333,12 @@ export const COPY=Object.freeze({
         "linkLabel": "Découvrir APPTIV",
         "secondary": ""
       },
+      "jobber": {
+        "category": "Recherche d’emploi ludique",
+        "description": "Avec Jobber, explorez les offres d’emploi à Tel Aviv, choisissez celles qui vous intéressent et préparez votre CV.",
+        "status": "Mot de passe requis à l’entrée",
+        "linkLabel": "Ouvrir Jobber"
+      },
       "mmax": {
         "category": "Univers MMA et salles de sport",
         "tagline": "Suivre le sport. Trouver où s’entraîner.",
@@ -1348,7 +1367,7 @@ export const COPY=Object.freeze({
         "category": "Jeu et découverte historique",
         "tagline": "Cent batailles, des siècles à explorer.",
         "description": "Explorez 100 grandes batailles, de l’Antiquité au XXe siècle. Choisissez une bataille, jouez et découvrez son récit historique. Un musée prolonge l’exploration.",
-        "status": "Aperçu privé · Accès réservé",
+        "status": "Jeu en ligne · Accès réservé",
         "linkLabel": "Découvrir le jeu",
         "secondary": "",
         "name": "Les 100 batailles de l’histoire"
@@ -1357,7 +1376,7 @@ export const COPY=Object.freeze({
         "category": "Histoires interactives et création",
         "tagline": "Une histoire. Tes choix.",
         "description": "Une bibliothèque d’histoires illustrées où vos choix changent la suite. Explorez les univers, retrouvez vos favoris et choisissez vos héros. Le studio permet aussi de personnaliser les personnages et les récits.",
-        "status": "Aperçu privé · Accès réservé",
+        "status": "Jeu en ligne · Accès réservé",
         "linkLabel": "Découvrir le jeu",
         "secondary": ""
       }
@@ -1489,7 +1508,7 @@ export const COPY=Object.freeze({
         "category": "Private, tailored LLM",
         "tagline": "Your own, purpose-trained AI.",
         "description": "AISmad is a private workspace for asking questions about your own documents. Its language model retrieves relevant passages from the files in each project to inform its answers. Teams can keep their documents, conversations and project context on their own server.",
-        "status": "Sign-in required · local demonstration shown",
+        "status": "Online app · Sign-in required",
         "linkLabel": "Explore AISmad",
         "secondary": "Atelier is the name of its document-workspace interface.",
         "connection": {
@@ -1519,6 +1538,12 @@ export const COPY=Object.freeze({
         "linkLabel": "Explore APPTIV",
         "secondary": ""
       },
+      "jobber": {
+        "category": "Gamified job search",
+        "description": "Jobber helps you look for work in Tel Aviv. Browse job openings, choose which ones to pursue and prepare your CV.",
+        "status": "Password required",
+        "linkLabel": "Open Jobber"
+      },
       "mmax": {
         "category": "MMA discovery & local gyms",
         "tagline": "Follow the sport. Find somewhere to train.",
@@ -1547,7 +1572,7 @@ export const COPY=Object.freeze({
         "category": "Historical game and discovery",
         "tagline": "A hundred battles, centuries to explore.",
         "description": "Explore 100 major battles, from antiquity to the twentieth century. Pick a battle, play and read its historical account, then continue exploring in the museum.",
-        "status": "Private preview · Restricted access",
+        "status": "Online game · Restricted access",
         "linkLabel": "View the game",
         "secondary": "",
         "name": "100 Battles in History"
@@ -1556,7 +1581,7 @@ export const COPY=Object.freeze({
         "category": "Interactive stories and creation",
         "tagline": "One story. Your choices.",
         "description": "An illustrated story library where your choices shape what happens next. Explore its worlds, find your favourites and choose your heroes. The studio also lets you personalise characters and stories.",
-        "status": "Private preview · Restricted access",
+        "status": "Online game · Restricted access",
         "linkLabel": "View the game",
         "secondary": ""
       }
@@ -1688,7 +1713,7 @@ export const COPY=Object.freeze({
         "category": "מודל שפה פרטי ומותאם",
         "tagline": "מודל AI, מותאם לכם.",
         "description": "AISmad היא סביבת עבודה פרטית שבה הצוות יכול לשאול שאלות על המסמכים שלו. מודל השפה נעזר בקטעים רלוונטיים שאוחזרו מקובצי הפרויקט כדי לגבש תשובה. המסמכים, השיחות וההקשר של כל פרויקט יכולים להישאר בשרת של הארגון.",
-        "status": "נדרשת התחברות · מוצגת הדגמה מקומית",
+        "status": "יישום מקוון · נדרשת התחברות",
         "linkLabel": "להכיר את AISmad",
         "secondary": "Atelier הוא שם ממשק העבודה עם המסמכים.",
         "connection": {
@@ -1718,6 +1743,12 @@ export const COPY=Object.freeze({
         "linkLabel": "להכיר את APPTIV",
         "secondary": ""
       },
+      "jobber": {
+        "category": "חיפוש עבודה דרך משחק",
+        "description": "עם Jobber אפשר לחפש משרות בתל אביב, לבחור לאילו משרות להגיש מועמדות ולהכין קורות חיים.",
+        "status": "הכניסה באמצעות סיסמה",
+        "linkLabel": "פתיחת Jobber"
+      },
       "mmax": {
         "category": "גילוי MMA ומועדונים",
         "tagline": "לעקוב אחרי הספורט ולמצוא מקום להתאמן.",
@@ -1746,7 +1777,7 @@ export const COPY=Object.freeze({
         "category": "משחק וגילוי היסטורי",
         "tagline": "מאה קרבות, מאות שנים לגלות.",
         "description": "גלו מאה קרבות גדולים, מהעת העתיקה ועד המאה העשרים. בחרו קרב, שחקו וקראו את הסיפור ההיסטורי שלו. המוזיאון מרחיב את המסע.",
-        "status": "תצוגה מקדימה פרטית · גישה מוגבלת",
+        "status": "משחק מקוון · הגישה מוגבלת",
         "linkLabel": "לגלות את המשחק",
         "secondary": "",
         "name": "100 קרבות בהיסטוריה"
@@ -1755,7 +1786,7 @@ export const COPY=Object.freeze({
         "category": "סיפורים אינטראקטיביים ויצירה",
         "tagline": "סיפור אחד. הבחירות שלכם.",
         "description": "ספרייה של סיפורים מאוירים שבה הבחירות שלכם משנות את ההמשך. גלו עולמות, חזרו למועדפים ובחרו גיבורים. הסטודיו מאפשר גם להתאים דמויות וסיפורים.",
-        "status": "תצוגה מקדימה פרטית · גישה מוגבלת",
+        "status": "משחק מקוון · הגישה מוגבלת",
         "linkLabel": "לגלות את המשחק",
         "secondary": ""
       }
