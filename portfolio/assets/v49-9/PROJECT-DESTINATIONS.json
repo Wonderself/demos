@@ -327,16 +327,16 @@
         "en": "Choose your language in the game",
         "he": "בחירת שפה בתוך המשחק"
       },
-      "mechanism": "Direct game domain. The game manages access and language selection.",
+      "mechanism": "Direct link to the public game.",
       "sourceCommit": "282722ea9598f1549cf8213fea5b0676db0577e3",
       "sourceEvidence": [
         {
           "path": "assets/v49-12/games/GAMES.json#eternal-jew",
-          "facts": "Native saved-version and successful deployment metadata with original screenshot review. Restricted access retained."
+          "facts": "Native saved-version and successful deployment metadata with original screenshot review. Access was restricted when the screenshots were captured."
         },
         {
           "path": "https://batailles.flash-ai.pro/",
-          "facts": "Current custom domain verified in Sites and over HTTPS on 2026-12-11."
+          "facts": "Public audience enabled in Sites on 2026-12-11."
         }
       ],
       "matchingLocaleGuaranteed": {
@@ -357,16 +357,16 @@
         "en": "French interface",
         "he": "ממשק בצרפתית"
       },
-      "mechanism": "Direct game domain. The game manages access and language selection.",
+      "mechanism": "Direct link to the public game.",
       "sourceCommit": "03a16624a12896c370745ec20c58a2d098d0cb2e",
       "sourceEvidence": [
         {
           "path": "assets/v49-12/games/GAMES.json#storia",
-          "facts": "Native saved-version and successful deployment metadata with original screenshot review. Restricted access retained."
+          "facts": "Native saved-version and successful deployment metadata with original screenshot review. Access was restricted when the screenshots were captured."
         },
         {
           "path": "https://storia.flash-ai.pro/",
-          "facts": "Current custom domain verified in Sites and over HTTPS on 2026-12-11."
+          "facts": "Public audience enabled in Sites on 2026-12-11."
         }
       ],
       "matchingLocaleGuaranteed": {

@@ -844,7 +844,7 @@ export const PROJECTS=Object.freeze([
     "portfolioGroup": "games",
     "name": "Storia",
     "href": "https://storia.flash-ai.pro/",
-    "access": "restricted-site",
+    "access": "public-game",
     "screenshots": [
       {
         "functionalRole": "workflow",
@@ -980,7 +980,7 @@ export const PROJECTS=Object.freeze([
     "portfolioGroup": "games",
     "name": "Les 100 plus grandes batailles de l’histoire",
     "href": "https://batailles.flash-ai.pro/",
-    "access": "restricted-site",
+    "access": "public-game",
     "screenshots": [
       {
         "functionalRole": "workflow",
@@ -1328,14 +1328,14 @@ export const COPY=Object.freeze({
       "apptiv": {
         "category": "Assistant de recherche d’emploi",
         "tagline": "Conseils, recherche et suivi d’emploi.",
-        "description": "APPTIV vous aide à préparer votre CV, définir vos critères et rechercher des opportunités. Les offres compatibles et les informations à vérifier restent distinctes. Candidatures, contacts, relances et entretiens se suivent dans un même espace, avec chaque envoi sous votre contrôle.",
+        "description": "J’ai conçu APPTIV sur mesure pour accompagner une personne dans sa recherche d’emploi. Elle peut préparer son CV, définir ses critères et suivre ses candidatures, ses contacts, ses relances et ses entretiens au même endroit. L’application distingue les offres compatibles des informations à vérifier. Chaque envoi reste sous son contrôle.",
         "status": "Inscription gratuite · Connexion requise",
         "linkLabel": "Découvrir APPTIV",
         "secondary": ""
       },
       "jobber": {
         "category": "Recherche d’emploi ludique",
-        "description": "Avec Jobber, explorez les offres d’emploi à Tel Aviv, choisissez celles qui vous intéressent et préparez votre CV.",
+        "description": "Jobber répond au même besoin qu’APPTIV. Je l’ai créé sur mesure pour une autre personne, qui peut y explorer les offres d’emploi à Tel Aviv, choisir celles qui l’intéressent et préparer son CV.",
         "status": "Mot de passe requis à l’entrée",
         "linkLabel": "Ouvrir Jobber"
       },
@@ -1367,8 +1367,8 @@ export const COPY=Object.freeze({
         "category": "Jeu et découverte historique",
         "tagline": "Cent batailles, des siècles à explorer.",
         "description": "Explorez 100 grandes batailles, de l’Antiquité au XXe siècle. Choisissez une bataille, jouez et découvrez son récit historique. Un musée prolonge l’exploration.",
-        "status": "Jeu en ligne · Accès réservé",
-        "linkLabel": "Découvrir le jeu",
+        "status": "Jeu en accès libre",
+        "linkLabel": "Jouer aux 100 batailles",
         "secondary": "",
         "name": "Les 100 batailles de l’histoire"
       },
@@ -1376,8 +1376,8 @@ export const COPY=Object.freeze({
         "category": "Histoires interactives et création",
         "tagline": "Une histoire. Tes choix.",
         "description": "Une bibliothèque d’histoires illustrées où vos choix changent la suite. Explorez les univers, retrouvez vos favoris et choisissez vos héros. Le studio permet aussi de personnaliser les personnages et les récits.",
-        "status": "Jeu en ligne · Accès réservé",
-        "linkLabel": "Découvrir le jeu",
+        "status": "Jeu en accès libre",
+        "linkLabel": "Jouer à Storia",
         "secondary": ""
       }
     },
@@ -1533,14 +1533,14 @@ export const COPY=Object.freeze({
       "apptiv": {
         "category": "Job-search assistant",
         "tagline": "Advice, search and follow-up for your job hunt.",
-        "description": "APPTIV helps you prepare your CV, set your criteria and search for opportunities. Matching listings and information to check remain separate. Applications, contacts, follow-ups and interviews stay in one workspace, with every send under your control.",
+        "description": "I built APPTIV around one person’s job search. It helps them prepare their CV, set their criteria and track applications, contacts, follow-ups and interviews in one place. The app shows which listings match and flags details to check. They decide what to send.",
         "status": "Free registration · Sign-in required",
         "linkLabel": "Explore APPTIV",
         "secondary": ""
       },
       "jobber": {
         "category": "Gamified job search",
-        "description": "Jobber helps you look for work in Tel Aviv. Browse job openings, choose which ones to pursue and prepare your CV.",
+        "description": "Like APPTIV, Jobber helps with the job search. I built it for a different person, tailoring it to how they look for work. They can browse openings in Tel Aviv, choose which ones to pursue and prepare their CV.",
         "status": "Password required",
         "linkLabel": "Open Jobber"
       },
@@ -1572,8 +1572,8 @@ export const COPY=Object.freeze({
         "category": "Historical game and discovery",
         "tagline": "A hundred battles, centuries to explore.",
         "description": "Explore 100 major battles, from antiquity to the twentieth century. Pick a battle, play and read its historical account, then continue exploring in the museum.",
-        "status": "Online game · Restricted access",
-        "linkLabel": "View the game",
+        "status": "Open to everyone",
+        "linkLabel": "Play 100 Battles in History",
         "secondary": "",
         "name": "100 Battles in History"
       },
@@ -1581,8 +1581,8 @@ export const COPY=Object.freeze({
         "category": "Interactive stories and creation",
         "tagline": "One story. Your choices.",
         "description": "An illustrated story library where your choices shape what happens next. Explore its worlds, find your favourites and choose your heroes. The studio also lets you personalise characters and stories.",
-        "status": "Online game · Restricted access",
-        "linkLabel": "View the game",
+        "status": "Open to everyone",
+        "linkLabel": "Play Storia",
         "secondary": ""
       }
     },
@@ -1738,14 +1738,14 @@ export const COPY=Object.freeze({
       "apptiv": {
         "category": "עוזרת לחיפוש עבודה",
         "tagline": "ייעוץ, חיפוש ומעקב תעסוקתי.",
-        "description": "APPTIV מסייע להכין קורות חיים, להגדיר קריטריונים ולחפש הזדמנויות. משרות מתאימות ומידע שדורש בדיקה מוצגים בנפרד. מועמדויות, אנשי קשר, מעקבים וראיונות נשמרים במקום אחד, וכל שליחה בשליטתכם.",
+        "description": "את APPTIV בניתי בהתאמה אישית לאדם שביקש עזרה בחיפוש עבודה. אפשר להכין בה קורות חיים, להגדיר קריטריונים ולעקוב במקום אחד אחר מועמדויות, אנשי קשר, תזכורות וראיונות. האפליקציה מציגה משרות מתאימות ומסמנת פרטים שכדאי לבדוק. ההחלטה מה לשלוח נשארת בידי המשתמש.",
         "status": "הרשמה בחינם · נדרשת התחברות",
         "linkLabel": "להכיר את APPTIV",
         "secondary": ""
       },
       "jobber": {
         "category": "חיפוש עבודה דרך משחק",
-        "description": "עם Jobber אפשר לחפש משרות בתל אביב, לבחור לאילו משרות להגיש מועמדות ולהכין קורות חיים.",
+        "description": "כמו APPTIV, גם Jobber נועד לסייע בחיפוש עבודה. בניתי אותו בהתאמה אישית לאדם אחר, שיכול לעיין במשרות בתל אביב, לבחור לאילו משרות להגיש מועמדות ולהכין קורות חיים.",
         "status": "הכניסה באמצעות סיסמה",
         "linkLabel": "פתיחת Jobber"
       },
@@ -1777,8 +1777,8 @@ export const COPY=Object.freeze({
         "category": "משחק וגילוי היסטורי",
         "tagline": "מאה קרבות, מאות שנים לגלות.",
         "description": "גלו מאה קרבות גדולים, מהעת העתיקה ועד המאה העשרים. בחרו קרב, שחקו וקראו את הסיפור ההיסטורי שלו. המוזיאון מרחיב את המסע.",
-        "status": "משחק מקוון · הגישה מוגבלת",
-        "linkLabel": "לגלות את המשחק",
+        "status": "המשחק פתוח לכולם",
+        "linkLabel": "לשחק ב־100 קרבות בהיסטוריה",
         "secondary": "",
         "name": "100 קרבות בהיסטוריה"
       },
@@ -1786,8 +1786,8 @@ export const COPY=Object.freeze({
         "category": "סיפורים אינטראקטיביים ויצירה",
         "tagline": "סיפור אחד. הבחירות שלכם.",
         "description": "ספרייה של סיפורים מאוירים שבה הבחירות שלכם משנות את ההמשך. גלו עולמות, חזרו למועדפים ובחרו גיבורים. הסטודיו מאפשר גם להתאים דמויות וסיפורים.",
-        "status": "משחק מקוון · הגישה מוגבלת",
-        "linkLabel": "לגלות את המשחק",
+        "status": "המשחק פתוח לכולם",
+        "linkLabel": "לשחק ב־Storia",
         "secondary": ""
       }
     },
